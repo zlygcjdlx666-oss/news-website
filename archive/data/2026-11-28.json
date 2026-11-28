@@ -1,0 +1,636 @@
+{
+  "date": "2026-11-28",
+  "commentary": "今天这新闻串起来看，简直是一出科技圈大型伦理剧。OpenAI告苹果偷商业机密，华为在纽约被判窃密但敲诈不成立——好家伙，AI时代巨头们抢技术已经抢到法庭上互撕裤衩了。一边是“你偷我模型”，一边是“你敲诈未遂”，合着科技竞争最后都变成律师函大战。我就想问：创新呢？说好的改变世界呢？现在改打官司改变对手了是吧。\n\n更魔幻的是马斯克，百万颗卫星说批就批，Starmind星座计划要“用最低能耗满足AI算力”——翻译成人话就是：我要往天上撒一百万颗服务器，地球装不下我的野心了。环保人士先别急，人家说了“最低能耗”，虽然这“最低”是相对一百颗核电站而言的。黄仁勋那边亚洲股市一哆嗦，市场就怕AI泡沫，可马斯克直接往泡沫上再吹一百万颗卫星。这操作，像极了考试前夜疯狂转发的锦鲤——管它有没有用，阵仗先拉满。\n\n至于Poundland破产、英国房贷每月多还100镑，这些才是普通人真正的“AI冲击”——Artificial Inflation，人工通胀。科技巨头在天上打架，老百姓在地上还贷。\n\n**今日金句：巨头互撕抢专利，卫星上天吹泡沫，只有你的房贷，永远脚踏实地往上涨。**",
+  "news": [
+    {
+      "title": "OpenAI反诉苹果窃取商业机密",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "OpenAI指控苹果通过前员工窃取商业机密，两家AI巨头对簿公堂，引发科技行业广泛关注。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "华为被判窃取美国商业机密但敲诈勒索罪名不成立",
+      "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 9,
+      "summary": "纽约法院经数月审理裁定华为窃取美国商业机密罪名成立，但敲诈勒索指控被驳回。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "马斯克百万颗SpaceX数据卫星计划获批",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 9,
+      "summary": "Starmind星座计划获批，旨在以最低成本和能耗满足AI算力需求，将部署百万颗数据卫星。",
+      "categories": [
+        "科技",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "亚洲重仓英伟达AI押注面临变局",
+      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "黄仁勋意外回归英伟达CEO后亚洲股市剧烈震荡，市场对AI泡沫的担忧持续发酵。",
+      "categories": [
+        "财经",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国折扣连锁Poundland破产 1.1万岗位受威胁",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgdn037z4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "Poundland因所有者未能找到买家而进入破产管理程序，约1.1万个工作岗位面临风险。",
+      "categories": [
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "泽连斯基批评特朗普与普京的'奇怪'友谊",
+      "url": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "乌克兰总统在BBC专访中表达对美方不满，称美国未在和平谈判中对俄罗斯施加足够压力。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国就业与养老金服务遭网络事件后仍瘫痪",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "英国前首席技术官称DWP可能遭黑客攻击，政府尚未确认，养老金与福利服务持续中断。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "北欧大西洋航空暂停所有航班面临倒闭",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "该航空公司正寻求紧急融资，若无资金支持将申请破产，所有航班已暂停运营。",
+      "categories": [
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "以色列空袭加沙医疗诊所致两名无国界医生员工死亡",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "以军称打击目标为'哈马斯恐怖分子'，世卫组织谴责此次袭击，国际社会高度关注。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "数百万人月度房贷还款将平均增加100英镑",
+      "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "更多人在固定利率到期后面临更高的房贷还款，受影响人数超出此前估计。",
+      "categories": [
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "肯尼亚末日邪教头目再被判123项谋杀罪",
+      "url": "https://www.bbc.co.uk/news/articles/cmy49de4xx1zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "Paul Mackenzie在因大规模杀害儿童入狱数周后，又被裁定杀害123名追随者罪名成立。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "阿根廷阻止福克兰群岛石油钻探的请求被驳回",
+      "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "英以合资企业将开始在福克兰群岛勘探油气，阿根廷以主权主张为由寻求阻止但遭驳回。",
+      "categories": [
+        "国际",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "加拿大最高法院基本维持魁北克宗教符号禁令",
+      "url": "https://www.bbc.co.uk/news/articles/cq3dgpy9lem3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "该法律面临多方挑战，包括穆斯林、锡克教和天主教教师的诉讼，称其侵犯基本权利。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "严重感恩节风暴致美国道路被淹树木倒塌",
+      "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "美国东西海岸感恩节假期遭严重天气袭击，数十万人断电，交通受到严重影响。",
+      "categories": [
+        "社会",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "阿富汗爆炸致10名学生死亡百余人受伤",
+      "url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "内政部发言人称爆炸由附近炸药库疏忽引发，造成重大人员伤亡。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "GPT 6.2 Astra破解历史谜团",
+      "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "Hacker News热议GPT 6.2 Astra解决了一个历史悬案，引发对AI推理能力的广泛讨论。",
+      "categories": [
+        "科技",
+        "科学"
+      ],
+      "original_score": 494,
+      "original_comments": 316
+    },
+    {
+      "title": "热门购物网站发现利用WebRTC的信用卡侧录脚本",
+      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "安全研究人员在多个热门购物网站发现利用WebRTC技术的信用卡信息窃取脚本，消费者需警惕。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 578,
+      "original_comments": 319
+    },
+    {
+      "title": "Hugging Face上带隐藏恶意软件的GGUF模型已致2400人受害",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "Hugging Face平台上的GGUF大模型被植入隐藏恶意软件，已影响约2400名用户，供应链安全再敲警钟。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 121,
+      "original_comments": 40
+    },
+    {
+      "title": "谷歌DeepCrossAttention实现同等模型质量最高提速3倍",
+      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "谷歌新注意力机制DeepCrossAttention在保持模型质量的同时实现最高3倍训练提速。",
+      "categories": [
+        "科技",
+        "科学"
+      ],
+      "original_score": 520,
+      "original_comments": 182
+    },
+    {
+      "title": "Audible取消已购有声书的下载选项",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "source": "Hacker News",
+      "score": 6,
+      "summary": "亚马逊旗下Audible移除已购有声书的下载功能，引发用户对数字内容所有权的担忧。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 368,
+      "original_comments": 160
+    },
+    {
+      "title": "秘鲁军用直升机坠毁致8人死亡",
+      "url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 6,
+      "summary": "直升机在执行偏远毒品走私地区救援任务时坠毁，飞行员是唯一幸存者。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "澳大利亚摔角手Bronson Reed去世年仅38岁",
+      "url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 6,
+      "summary": "WWE宣布澳大利亚摔角手Bronson Reed去世，年仅38岁，留下怀孕的妻子和女儿。",
+      "categories": [
+        "娱乐",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "研究：南亚数百万已婚女性不受婚内强奸保护",
+      "url": "https://www.bbc.co.uk/news/articles/cw074p95ye5do?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 6,
+      "summary": "全球超100国已废除婚内强奸豁免，但南亚大部分地区仍未立法保护已婚女性。",
+      "categories": [
+        "社会",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "BBC揭露流氓水管工和电工网络大规模诈骗客户",
+      "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 6,
+      "summary": "BBC调查揭露水管工和电工组成的诈骗网络大规模欺诈消费者，从250英镑小活变成9000英镑账单。",
+      "categories": [
+        "社会",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国计划要求70岁以上驾驶员每三年进行视力测试",
+      "url": "https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 6,
+      "summary": "新规拟要求70岁以上驾驶员每三年接受视力检测，不达标者将被吊销驾照。",
+      "categories": [
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "玩家用AI和泄露文件克隆《GTA 6》",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 6,
+      "summary": "由于官方PC版可能仍需数月，不耐烦的玩家利用AI和泄露文件自行克隆GTA 6。",
+      "categories": [
+        "科技",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "EA在FC 27中加入AI生成的John Motson解说",
+      "url": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 6,
+      "summary": "EA在已故解说员John Motson家属同意下，用AI生成其声音加入FC 27游戏。",
+      "categories": [
+        "科技",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "美国司法部长回避英伟达调查相关问题",
+      "url": "https://www.bbc.co.uk/news/articles/crpdw1qx7jgxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 6,
+      "summary": "英伟达股价下跌7%，议员要求就特朗普介入黄仁勋复职一事作出解释。",
+      "categories": [
+        "财经",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "最强厄尔尼诺将影响我国今冬明春",
+      "url": "https://s.weibo.com/weibo?q=%E6%9C%80%E5%BC%BA%E5%8E%84%E5%B0%94%E5%B0%BC%E8%AF%BA%E5%B0%86%E5%BD%B1%E5%93%8D%E6%88%91%E5%9B%BD%E4%BB%8A%E5%86%AC%E6%98%8E%E6%98%A5&t=31",
+      "source": "微博热搜",
+      "score": 6,
+      "summary": "气象部门预警最强厄尔尼诺现象将影响中国今冬明春气候，需防范极端天气。",
+      "categories": [
+        "社会",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "女子将40万黄金放车顶开一路忘拿",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E5%B0%8640%E4%B8%87%E9%BB%84%E9%87%91%E6%94%BE%E8%BD%A6%E9%A1%B6%E5%BC%80%E4%B8%80%E8%B7%AF%E5%BF%98%E6%8B%BF&t=31",
+      "source": "微博热搜",
+      "score": 5,
+      "summary": "一女子将价值40万元的黄金放在车顶后驾车离开，全程忘记取回，引发网友热议。",
+      "categories": [
+        "社会",
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "户籍工作人员把刘招男改成刘照嫣",
+      "url": "https://s.weibo.com/weibo?q=%E6%88%B7%E7%B1%8D%E5%B7%A5%E4%BD%9C%E4%BA%BA%E5%91%98%E6%8A%8A%E5%88%98%E6%8B%9B%E7%94%B7%E6%94%B9%E6%88%90%E5%88%98%E7%85%A7%E5%AB%A3&t=31",
+      "source": "微博热搜",
+      "score": 5,
+      "summary": "户籍工作人员将市民名字'刘招男'改为'刘照嫣'，引发关于姓名权与行政规范的讨论。",
+      "categories": [
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "minimind：两小时从零训练64M大模型",
+      "url": "https://github.com/jingyaogong/minimind",
+      "source": "GitHub Trending",
+      "score": 5,
+      "summary": "开源项目minimind让开发者两小时内从零训练出64M参数大语言模型，GitHub日增391星。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "firecrawl：让AI代理更智能的知识基础设施",
+      "url": "https://github.com/firecrawl/firecrawl",
+      "source": "GitHub Trending",
+      "score": 5,
+      "summary": "firecrawl通过统一API提供搜索、抓取和550+数据源访问，GitHub日增717星。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Cognition SWE-2.1：超快模式提速10倍的编码模型",
+      "url": "https://www.producthunt.com/products/cognition-swe-2-1",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "Cognition发布长周期编码模型SWE-2.1，Ultrafast模式速度提升10倍。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "微软发布Decision-1.1决策模型",
+      "url": "https://www.producthunt.com/products/microsoft-decision-1-1",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "微软决策模型Decision-1.1正式可用，经过校准且速度提升2倍。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Claude-BugHunter：85项技能的漏洞猎手工具包",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "source": "GitHub Trending",
+      "score": 5,
+      "summary": "开源项目Claude-BugHunter提供85项技能、16个斜杠命令和681个披露报告模式，助力漏洞挖掘。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Unkernel：将真实Linux内核编译为WebAssembly",
+      "url": "https://unkernel.dev",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "开发者将真实Linux内核编译为WebAssembly，在浏览器中运行，引发技术社区热议。",
+      "categories": [
+        "科技",
+        "趣闻"
+      ],
+      "original_score": 488,
+      "original_comments": 130
+    },
+    {
+      "title": "Tabernetes：节点是浏览器标签页的Kubernetes集群",
+      "url": "https://tabernet.es/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "创意项目Tabernetes用浏览器标签页作为Kubernetes集群节点，脑洞大开的技术实验。",
+      "categories": [
+        "科技",
+        "趣闻"
+      ],
+      "original_score": 192,
+      "original_comments": 62
+    },
+    {
+      "title": "bouncemarket：弹跳球的实时预测市场游戏",
+      "url": "https://bouncemarket.minhanhday.com/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "Show HN项目bouncemarket将弹跳球变成实时预测市场游戏，趣味十足。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 405,
+      "original_comments": 137
+    },
+    {
+      "title": "Slopie：浏览器中的免费3D滑雪场地图",
+      "url": "https://www.producthunt.com/products/slopie",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "Slopie提供每个滑雪场的免费3D地图，直接在浏览器中查看，滑雪爱好者福音。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "XKCD：小松鼠之谜",
+      "url": "https://xkcd.com/3330/",
+      "source": "XKCD",
+      "score": 5,
+      "summary": "XKCD漫画调侃为何松鼠如此稀少，真空理论暗示每个角落都应有大量松鼠。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "XKCD：旅行者号坠毁",
+      "url": "https://xkcd.com/3326/",
+      "source": "XKCD",
+      "score": 5,
+      "summary": "XKCD漫画想象旅行者号探测器撞上水晶天球层，新数据证实了这匪夷所思的发现。",
+      "categories": [
+        "趣闻",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "XKCD：象牙塔精英",
+      "url": "https://xkcd.com/3328/",
+      "source": "XKCD",
+      "score": 5,
+      "summary": "XKCD漫画讽刺象牙塔精英同时违反CITES公约和市政建筑规范，幽默犀利。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "《凡人修仙传之慕兰之战》第26集上线",
+      "url": "https://www.bilibili.com/video/BV13n1tzaEfL",
+      "source": "B站热门",
+      "score": 4,
+      "summary": "B站国创《凡人修仙传之慕兰之战》第26集播出，播放量424万，弹幕6.9万。",
+      "categories": [
+        "娱乐"
+      ],
+      "original_score": 4246488,
+      "original_comments": 68977
+    },
+    {
+      "title": "影视飓风揭秘7秒半视频制作一年的幕后",
+      "url": "https://www.bilibili.com/video/BV1Ci1Az5EsP",
+      "source": "B站热门",
+      "score": 4,
+      "summary": "影视飓风发布陶阿狗君幕后制作揭秘，7秒半的视频竟耗时一年制作。",
+      "categories": [
+        "娱乐",
+        "趣闻"
+      ],
+      "original_score": 1521246,
+      "original_comments": 4280
+    },
+    {
+      "title": "老番茄锻造全宇宙最贵的剑",
+      "url": "https://www.bilibili.com/video/BV1tU14zWEkt",
+      "source": "B站热门",
+      "score": 4,
+      "summary": "B站UP主老番茄发布'锻造全宇宙最贵的剑'视频，播放量92.9万。",
+      "categories": [
+        "娱乐",
+        "趣闻"
+      ],
+      "original_score": 929178,
+      "original_comments": 2056
+    },
+    {
+      "title": "GTA6中把鳄鱼运到市中心有多费劲",
+      "url": "https://www.bilibili.com/video/BV1HC1tz2Etn",
+      "source": "B站热门",
+      "score": 4,
+      "summary": "UP主爬爬娘在GTA6中将巨鳄运到市中心，鳄鱼生吞NPC，播放量86万。",
+      "categories": [
+        "娱乐",
+        "趣闻"
+      ],
+      "original_score": 861559,
+      "original_comments": 2152
+    },
+    {
+      "title": "《守护解放西·传承季》第2集播出",
+      "url": "https://www.bilibili.com/video/BV1Uf1Hz3EPC",
+      "source": "B站热门",
+      "score": 4,
+      "summary": "B站纪录片《守护解放西·传承季》第2集'星城奇幻夜'播出，播放量233万。",
+      "categories": [
+        "娱乐",
+        "社会"
+      ],
+      "original_score": 2331726,
+      "original_comments": 8509
+    },
+    {
+      "title": "Steam特卖：《底特律：化身为人》90%折扣",
+      "url": "https://store.steampowered.com/app/1222140",
+      "source": "Steam",
+      "score": 4,
+      "summary": "Steam平台《底特律：化身为人》打1折仅售14美元，《双人成行》80%折扣。",
+      "categories": [
+        "产品",
+        "娱乐"
+      ],
+      "original_score": 9100,
+      "original_comments": 0
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 606.54 📉-0.04(-0.01%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 13290,
+      "summary": "今日 606.54 | 📉 -0.04(-0.01%) | 最高 606.76 最低 606.54 | 连涨 -2天 | 成交额 ¥28万 | 成交量 13290件 | 📈594 ➡6273 📉731"
+    }
+  ]
+}
