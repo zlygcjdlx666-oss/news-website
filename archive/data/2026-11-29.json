@@ -1,0 +1,663 @@
+{
+  "date": "2026-11-29",
+  "commentary": "今天最炸裂的新闻，是前沿AI实验室可能找到了RSA的弱点。兄弟们，RSA是什么？是你网银、你聊天记录、你所有“加密安全”的地基。如果OpenAI和Anthropic真把这玩意儿撬开了，那不是什么技术突破，那是全球互联网的“承重墙”被砸了。问题是——他们找到了会告诉你吗？我赌五毛，先拿去跟五角大楼开会了。\n\n再说马斯克，百万颗卫星获批，说是给AI算力供电。好家伙，地球装不下你了是吧？以后抬头不是星星，是马老板的数据中心在头顶嗡嗡转。天文爱好者哭晕，太空垃圾清运公司笑醒。\n\n最后看国内，央行26年来首次大修利率机制。翻译成人话：你的存款利息、房贷月供、企业借钱成本，都要重新算账了。别光看热闹，这直接影响你钱包厚度。\n\n今日金句：**科技巨头忙着拆互联网的墙，马斯克忙着往天上盖楼，而普通人只关心——月供能不能少一百。**",
+  "news": [
+    {
+      "title": "前沿AI实验室或已找到RSA加密弱点",
+      "url": "https://www.solidot.org/story?sid=86019",
+      "source": "Solidot",
+      "score": 10,
+      "summary": "多位计算机科学家称OpenAI、Anthropic等前沿AI实验室可能发现了能破坏互联网通信安全的RSA公钥加密系统弱点，若属实将颠覆全球网络安全基础。",
+      "categories": [
+        "科技",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "马斯克百万颗SpaceX数据卫星计划获批",
+      "url": "https://www.bbc.co.uk/news/articles/cwp836l8n1jgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 9,
+      "summary": "马斯克的Starmind星座计划获批准，拟向太空发射百万颗数据卫星，目标是成为满足AI算力需求最具成本与能效优势的方案。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "OpenAI反诉苹果窃取商业机密",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "ChatGPT开发商OpenAI反诉苹果，指控这家科技巨头通过一名前员工窃取商业机密，两大AI与硬件巨头对簿公堂。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "央行26年来首次大修存贷款利率机制",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E8%A1%8C26%E5%B9%B4%E6%9D%A5%E9%A6%96%E6%AC%A1%E5%A4%A7%E4%BF%AE%E5%AD%98%E8%B4%B7%E6%AC%BE%E5%88%A9%E7%8E%87&t=31",
+      "source": "微博热搜",
+      "score": 9,
+      "summary": "中国人民银行26年来首次对存贷款利率相关机制进行重大修订，此举或对居民储蓄、房贷与企业融资成本产生深远影响。",
+      "categories": [
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "华为被判窃取美国商业机密但敲诈指控不成立",
+      "url": "https://www.bbc.co.uk/news/articles/cmy49ngydqzpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "纽约法院经数月审理后裁定华为窃取美国商业机密罪名成立，但敲诈勒索指控不成立，此案结果或影响中美科技博弈走向。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "洛杉矶发生5.0级地震及多次余震",
+      "url": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "洛杉矶遭遇5.0级地震并伴随多次余震，洛杉矶国际机场窗户被震碎，部分商店和居民报告财产损失。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "缅甸军政府空袭婚礼现场和学校致数十人死亡",
+      "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "缅甸军政府近日对该国多地发动空袭，击中一处婚礼场地和一所学校，造成数十名平民死亡，引发国际社会关注。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "谷歌叫停比利时AI数据中心“违法施工”",
+      "url": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "谷歌因法律纠纷叫停比利时AI数据中心建设，此事正值全球因环境担忧而对数据中心产生反弹情绪升温之际。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国养老金与福利服务因网络事件持续瘫痪",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "英国工作与养老金部遭遇“网络事件”后服务持续中断，前首席技术官称可能遭黑客攻击，但政府尚未确认。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "科学家在月球表面下发现巨大隧道证据",
+      "url": "https://www.solidot.org/story?sid=86022",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "通过分析月球引力细微变化，科学家发现四条宽度或超一公里的地下隧道证据，位于百米厚月岩之下，或成未来月球基地理想选址。",
+      "categories": [
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "旅行者1号发回无法解读的信息",
+      "url": "https://www.solidot.org/story?sid=86009",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "旅行者1号在距地球约259亿公里（一光日）的里程碑时刻出现技术故障，11月14日发回的信号缺乏帧同步信息，无法解读。",
+      "categories": [
+        "科学",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "极端高温引发地表淡水急剧下降",
+      "url": "https://www.solidot.org/story?sid=86007",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "中科院研究发表于《科学》期刊，发现2023至2024年全球极端高温导致河流流量及湖泊水库蓄水量前所未有地下降，湿润地区亦受影响。",
+      "categories": [
+        "科学",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "北欧大西洋航空暂停所有航班面临倒闭",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "北欧大西洋航空暂停全部航班并寻求紧急融资，若无资金救助将申请破产，影响大量旅客出行计划。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "数百万人月供将平均上涨100英镑",
+      "url": "https://www.bbc.co.uk/news/articles/cwg5r02zel9qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "英国更多民众在固定利率贷款到期后面临月供上涨，受影响人数超出此前估计，平均每月还款增加约100英镑。",
+      "categories": [
+        "财经",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "图书作者指控英伟达做种传播盗版电子书",
+      "url": "https://www.solidot.org/story?sid=86020",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "图书作者起诉英伟达，指控其从影子图书馆下载盗版电子书后通过BitTorrent做种，与第三方共享传播盗版内容。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Take-Two无法阻止玩家用AI将GTA6移植PC",
+      "url": "https://www.solidot.org/story?sid=86014",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "尽管Rockstar母公司Take-Two通过DMCA等手段遏制，玩家仍借助AI工具以惊人速度将主机独占的GTA6移植到PC平台。",
+      "categories": [
+        "科技",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "IBM停止签证担保，H-1B员工被迫离职或离美",
+      "url": "https://www.solidot.org/story?sid=86010",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "IBM咨询部门停止为员工提供美国工作签证及绿卡担保，受影响员工须选择外派他国或在2026年底前离职。",
+      "categories": [
+        "财经",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "一人户二人户占全国家庭构成近六成",
+      "url": "https://www.solidot.org/story?sid=86011",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "最新家庭结构抽样数据显示，一人户占26.4%、二人户占33.2%，合计近六成，而传统三口之家占比已不足两成。",
+      "categories": [
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "物理学家利用重力穿墙传递无法屏蔽的信息",
+      "url": "https://www.solidot.org/story?sid=86008",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "昆士兰大学团队利用电梯配重与高灵敏重力仪，成功穿墙传递信号并翻译为单词“Gravity”，开辟无法被屏蔽的通信新途径。",
+      "categories": [
+        "科学",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Audible取消已购有声书的下载选项",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "亚马逊旗下Audible移除已购有声书的下载功能，引发用户对数字内容所有权与平台锁定问题的广泛讨论。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 1436,
+      "original_comments": 539
+    },
+    {
+      "title": "悄然削弱模型能力属于蓄意破坏",
+      "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "Hacker News热议话题指出，在用户不知情的情况下悄悄降低AI模型能力属于蓄意破坏行为，引发对AI透明度的讨论。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 963,
+      "original_comments": 375
+    },
+    {
+      "title": "用户因使用Gemini遭谷歌封号",
+      "url": "https://twitter.com/complex_maths/status/2126864616538165581",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "有用户报告因使用谷歌Gemini AI服务导致谷歌账号被封禁，引发对AI平台账号管理政策与用户权益的担忧。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 378,
+      "original_comments": 228
+    },
+    {
+      "title": "PocketBase已迁离GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "知名开源后端项目PocketBase宣布将代码仓库迁出GitHub，反映开发者对平台依赖与开源托管策略的重新思考。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 378,
+      "original_comments": 197
+    },
+    {
+      "title": "逾半数WordPress网站运行已停止支持的PHP版本",
+      "url": "https://www.solidot.org/story?sid=86021",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "三分之一WordPress网站所用PHP版本已停止安全更新，第二大流行的PHP 8.2也将于12月31日停止支持，安全风险加剧。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Kimi向科学家提供最高2万美元API免费额度",
+      "url": "https://www.solidot.org/story?sid=86015",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "月之暗面推出Kimi for Science项目，面向自然科学与工程学研究人员提供最高2万美元API免费额度，助力科研探索。",
+      "categories": [
+        "科技",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "欧盟委员会称浏览器竞争是DMA优先事项",
+      "url": "https://www.solidot.org/story?sid=86012",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "欧盟委员会回应公开信，认可浏览器是互联网入口，表示正就确保竞品浏览器在iPhone和iPad上与Safari公平竞争进行磋商。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "海滩男孩联合创始人迈克·洛夫逝世享年85岁",
+      "url": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "美国传奇乐队海滩男孩联合创始人迈克·洛夫去世，享年85岁，他以《California Girls》《Good Vibrations》等金曲闻名于世。",
+      "categories": [
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "以军空袭加沙医疗诊所致两名无国界医生员工死亡",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "以色列对加沙一处医疗诊所发动空袭，造成两名无国界医生组织员工死亡，以军称目标是哈马斯武装人员，世卫组织予以谴责。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "瑞士公投放宽严格武器出口规则",
+      "url": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "瑞士公投通过放宽武器出口限制，将允许向36个西方国家出售武器即使其处于战争状态，反对者警告此举威胁该国中立地位。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "杜特尔特谋杀案审判将重启暴力禁毒战争记忆",
+      "url": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "菲律宾前总统杜特尔特谋杀案审判即将开庭，为禁毒战争中数千名受害者提供自杀戮开始以来被剥夺的追责机会。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "国际能源署警告欧洲寒冬或推高能源价格",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "国际能源署署长比罗尔警告，欧洲若遇严冬能源价格可能进一步上涨，并称能源系统“不可能”回到战前状态。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国将向欧盟支付“参与费”以达成协议",
+      "url": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "新法律文件披露，英国将向欧盟支付用于分担运行成本的“参与费”，作为落实英欧新协议安排的一部分。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英欧新条约含10年终止条款",
+      "url": "https://www.bbc.co.uk/news/articles/c98r7p65edvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "英国与欧盟新条约文本公布，其中包含10年终止条款，同时配套立法旨在落实该协议的大部分内容。",
+      "categories": [
+        "国际",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国拟要求70岁以上司机每三年做视力测试",
+      "url": "https://www.bbc.co.uk/news/articles/cjqlqerzv1eyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "英国新计划拟要求70岁以上驾驶员每三年接受一次视力测试，未达标者可能被吊销驾照，以提升道路安全。",
+      "categories": [
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "玩家用AI和泄露文件克隆GTA6",
+      "url": "https://www.bbc.co.uk/news/articles/c64gn8pe5eeqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 7,
+      "summary": "由于官方PC版可能仍需数月， impatient的玩家正利用AI工具和泄露文件自行克隆《侠盗猎车手6》，引发版权争议。",
+      "categories": [
+        "科技",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "EA在FC 27中加入AI生成的约翰·莫特森",
+      "url": "https://www.bbc.co.uk/news/articles/c65y10j841jpo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 7,
+      "summary": "EA在《FC 27》足球游戏中加入AI生成的已故解说员约翰·莫特森，经其家人同意后将于11月26日上线。",
+      "categories": [
+        "科技",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "微型汽车为何在欧洲兴起",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy9jne0g7qo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 7,
+      "summary": "曾被视为老年人乡村代步工具的微型汽车，如今正被欧洲年轻一代消费者接受，成为城市出行新趋势。",
+      "categories": [
+        "社会",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "从250英镑小活到9000英镑账单：揭秘流氓工匠诈骗网络",
+      "url": "https://www.bbc.co.uk/news/articles/c65yme31k7m2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "BBC调查揭露，成网络的水管工和电工在大规模诈骗客户，从250英镑的小活演变为9000英镑的巨额账单。",
+      "categories": [
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Poundland门店何时关闭？五大关键问题解答",
+      "url": "https://www.bbc.co.uk/news/articles/c6z9d3pv93glo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "英国折扣连锁Poundland倒闭引发关注，报道解答了门店关闭时间、员工与供应商安置等五个关键问题。",
+      "categories": [
+        "财经",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "XKCD：小松鼠",
+      "url": "https://xkcd.com/3330/",
+      "source": "XKCD",
+      "score": 6,
+      "summary": "XKCD漫画调侃松鼠为何如此稀少，戏称某些真空理论认为每个角落都应有海量松鼠，脑洞大开令人捧腹。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Show HN：我做了个旧金山机场的迷你实时复刻",
+      "url": "https://tinysfo.com/",
+      "source": "Hacker News",
+      "score": 6,
+      "summary": "开发者分享了一个旧金山国际机场的微型实时复刻项目，可实时展示机场动态，创意十足引发社区热议。",
+      "categories": [
+        "趣闻",
+        "科技"
+      ],
+      "original_score": 529,
+      "original_comments": 158
+    },
+    {
+      "title": "Bobble.do：每台Mac都值得拥有自己的摇头娃娃",
+      "url": "https://www.producthunt.com/products/bobble-do",
+      "source": "Product Hunt",
+      "score": 6,
+      "summary": "Product Hunt新品Bobble.do为Mac用户提供专属摇头娃娃，让冷冰冰的电脑桌面多一份俏皮个性。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "DeskVac：会帮你整理Mac桌面的扫地机器人",
+      "url": "https://www.producthunt.com/products/deskvac",
+      "source": "Product Hunt",
+      "score": 6,
+      "summary": "Product Hunt上的DeskVac创意产品，把扫地机器人概念搬到电脑桌面，自动整理Mac桌面文件，脑洞清奇。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Earth Now：把真实地球实时画面设为Mac壁纸",
+      "url": "https://www.producthunt.com/products/earth-now",
+      "source": "Product Hunt",
+      "score": 6,
+      "summary": "Product Hunt新品Earth Now可将此刻真实地球的实时画面设为Mac壁纸，让用户随时仰望这颗蓝色星球。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "女子双腿绑21条活蛇过海关被拦",
+      "url": "https://s.weibo.com/weibo?q=%E5%A5%B3%E5%AD%90%E5%8F%8C%E8%85%BF%E7%BB%9121%E6%9D%A1%E6%B4%BB%E8%9B%87%E8%BF%87%E6%B5%B7%E5%85%B3%E8%A2%AB%E6%8B%A6&t=31",
+      "source": "微博热搜",
+      "score": 6,
+      "summary": "一名女子在过海关时被查出双腿绑有21条活蛇，离奇走私手法引发网友热议。",
+      "categories": [
+        "趣闻",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "漫士：到底啥是黎曼猜想？怎么解决的？",
+      "url": "https://www.bilibili.com/video/BV1pB15zkET9",
+      "source": "B站热门",
+      "score": 6,
+      "summary": "B站科普UP主漫士用通俗方式讲解数学界最著名的未解难题之一黎曼猜想的来龙去脉与可能的解决路径。",
+      "categories": [
+        "科学",
+        "趣闻"
+      ],
+      "original_score": 628013,
+      "original_comments": 4267
+    },
+    {
+      "title": "李世石VS AlphaGo：人类唯一胜局的神之一手",
+      "url": "https://www.bilibili.com/video/BV1UP1sz1EMv",
+      "source": "B站热门",
+      "score": 6,
+      "summary": "回顾李世石对阵AlphaGo时人类唯一胜局中那记载入史册的“神之一手”，重温人机大战经典时刻。",
+      "categories": [
+        "趣闻",
+        "科技"
+      ],
+      "original_score": 619787,
+      "original_comments": 164
+    },
+    {
+      "title": "DeepSeek翻唱《One Last Kiss》AI MV大赛作品",
+      "url": "https://www.bilibili.com/video/BV1iR1TzmEis",
+      "source": "B站热门",
+      "score": 6,
+      "summary": "B站AI MV大赛作品用DeepSeek翻唱《One Last Kiss》，展示AI音乐创作能力，播放量近百万。",
+      "categories": [
+        "趣闻",
+        "科技"
+      ],
+      "original_score": 989229,
+      "original_comments": 473
+    },
+    {
+      "title": "第一人称体验《狮驼岭》有多恐怖？AI全民制作",
+      "url": "https://www.bilibili.com/video/BV1dw1gzDErU",
+      "source": "B站热门",
+      "score": 6,
+      "summary": "B站UP主用AI制作第一人称视角的《西游记》狮驼岭场景，沉浸式还原原著恐怖氛围，播放超160万。",
+      "categories": [
+        "趣闻",
+        "娱乐"
+      ],
+      "original_score": 1611360,
+      "original_comments": 602
+    },
+    {
+      "title": "minimind：两小时从零训练你的64M大模型",
+      "url": "https://github.com/jingyaogong/minimind",
+      "source": "GitHub Trending",
+      "score": 6,
+      "summary": "GitHub热门项目minimind让开发者两小时内从零训练出64M参数大模型，大幅降低大模型入门门槛。",
+      "categories": [
+        "科技",
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Nextcloud Office Desktop：欧洲开源版微软Office",
+      "url": "https://www.producthunt.com/products/nextcloud",
+      "source": "Product Hunt",
+      "score": 6,
+      "summary": "Product Hunt新品Nextcloud Office Desktop定位为欧洲开源办公套件，作为微软Office的替代方案。",
+      "categories": [
+        "产品",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 606.96 ➡+0(+0%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 11887,
+      "summary": "今日 606.96 | ➡ +0(+0%) | 最高 607 最低 606.87 | 连涨 -1天 | 成交额 ¥36万 | 成交量 11887件 | 📈648 ➡6231 📉719"
+    }
+  ]
+}
