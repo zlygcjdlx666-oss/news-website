@@ -1,0 +1,614 @@
+{
+  "date": "2026-11-30",
+  "commentary": "好家伙，今天这新闻单子一看，CSGO大盘599.57，跌了0.03%，连涨两天就涨出个这？成交额631万，成交量20万件，我算明白了，这市场现在就跟老大爷遛弯似的——动是动了，但你要说它有多大劲儿，那真没有。涨跌家数1357涨对2024跌，多头们别急着开香槟，这分明是“气氛组”在撑场面。\n\n再看B站，那叫一个热闹。《你大爷还是你大爷》386万播放，弹幕才673条，说明啥？说明大家全在默默点头，连吐槽的力气都省了——大爷确实是大爷，你大爷永远是你大爷，这标题本身就是一句真理。但真正让我瞳孔地震的是《绝区零》知更鸟角色展示，202万播放，弹幕1.1万条，好家伙，这弹幕密度都快赶上春运火车站了。米哈游这是把角色PV当电影预告片拍，玩家拿弹幕当应援棒挥，二次元的钱真好赚，但人家赚得确实有水平。\n\n至于那个“每天一遍，防止抑郁率达99.999%”，133万播放——朋友们，这数据本身就是个黑色幽默，说明大家都在靠同一招自救，看完视频笑一笑，然后继续搬砖。今日金句：**大盘装死，B站蹦迪，这届网友一边防抑郁一边给纸片人打call，精神状态领先经济学十个版本。**",
+  "news": [
+    {
+      "title": "《你大爷还是你大爷》【bilibili次元干杯】",
+      "url": "https://www.bilibili.com/video/BV13f12zEERX",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:386.4万 | 弹幕:673 | UP主:IPx的粉红豹",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3863623,
+      "original_comments": 673
+    },
+    {
+      "title": "《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶",
+      "url": "https://www.bilibili.com/video/BV1Xf1xzoEiG",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:307.6万 | 弹幕:1118 | UP主:少女前线蓝蝶契约",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3076172,
+      "original_comments": 1118
+    },
+    {
+      "title": "《绝区零》知更鸟角色展示 | 幕间飞行",
+      "url": "https://www.bilibili.com/video/BV1oa1SzYESK",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:202.5万 | 弹幕:1.1万 | UP主:绝区零",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2024516,
+      "original_comments": 10998
+    },
+    {
+      "title": "【漫士】所以，到底啥是黎曼猜想？怎么解决的？",
+      "url": "https://www.bilibili.com/video/BV1pB15zkET9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:173.0万 | 弹幕:6151 | UP主:漫士沉思录",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1729707,
+      "original_comments": 6151
+    },
+    {
+      "title": "《毕业是你的谎言》",
+      "url": "https://www.bilibili.com/video/BV1db1VzfEw8",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:140.1万 | 弹幕:793 | UP主:郑凯伦伦伦",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1400777,
+      "original_comments": 793
+    },
+    {
+      "title": "星临者，一起来探寻这世间的因缘吧！",
+      "url": "https://www.bilibili.com/video/BV12h1NzxEM6",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:138.6万 | 弹幕:449 | UP主:蓝色星原旅谣",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1386272,
+      "original_comments": 449
+    },
+    {
+      "title": "“每天一遍，防止抑郁率达99.999%！！！”",
+      "url": "https://www.bilibili.com/video/BV19LykzMEW7",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:133.5万 | 弹幕:457 | UP主:wrizedm",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1335030,
+      "original_comments": 457
+    },
+    {
+      "title": "学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！",
+      "url": "https://www.bilibili.com/video/BV1Ha1gzcEti",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:128.5万 | 弹幕:518 | UP主:卖冰淇淋的容器猫",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1285396,
+      "original_comments": 518
+    },
+    {
+      "title": "玩夏侯惇找到失去的天赋了",
+      "url": "https://www.bilibili.com/video/BV1ej1jzvEzE",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:120.6万 | 弹幕:555 | UP主:流夜一动不动",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1206208,
+      "original_comments": 555
+    },
+    {
+      "title": "《明日方舟》干员「莫菲丝」技能展示PV",
+      "url": "https://www.bilibili.com/video/BV1wJ1SzkESP",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:119.9万 | 弹幕:3473 | UP主:明日方舟",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1199100,
+      "original_comments": 3473
+    },
+    {
+      "title": "我真的只是在徒步而已",
+      "url": "https://www.bilibili.com/video/BV159ykzGECh",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:111.7万 | 弹幕:1025 | UP主:卯月Utsuki",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1117140,
+      "original_comments": 1025
+    },
+    {
+      "title": "影史第三！最强超英片！万字解析《蜘蛛侠4》！",
+      "url": "https://www.bilibili.com/video/BV1Zt1LzME2h",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:98.5万 | 弹幕:1.4万 | UP主:BuriedAlien",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 985454,
+      "original_comments": 14411
+    },
+    {
+      "title": "【星铁校园篇合集1-5】校园生活，怎么全是修罗场？",
+      "url": "https://www.bilibili.com/video/BV1Sy1LztEJ8",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:81.4万 | 弹幕:1252 | UP主:Syoyo-",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 813663,
+      "original_comments": 1252
+    },
+    {
+      "title": "难道大肥鱼真是天才？",
+      "url": "https://www.bilibili.com/video/BV1Co1LzEEpU",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:72.3万 | 弹幕:592 | UP主:星落落_oi",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 723383,
+      "original_comments": 592
+    },
+    {
+      "title": "过日子型霸总第二集，许飞新课件，厉娜新形态。超长七期reaction！",
+      "url": "https://www.bilibili.com/video/BV14t15zJEis",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:70.6万 | 弹幕:3.8万 | UP主:法令纹女王",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 705709,
+      "original_comments": 38487
+    },
+    {
+      "title": "先皇赐我勃朗宁",
+      "url": "https://www.bilibili.com/video/BV1nz12zwEvT",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:68.1万 | 弹幕:692 | UP主:观察员布观察",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 680727,
+      "original_comments": 692
+    },
+    {
+      "title": "为什么网友不心疼厉娜了？后会友期是一部糟糕的《大厉传》",
+      "url": "https://www.bilibili.com/video/BV1sV1LzUEac",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:51.2万 | 弹幕:4942 | UP主:伊凡Irfan",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 511962,
+      "original_comments": 4942
+    },
+    {
+      "title": "当灭世灾异降临修仙世界，文明会如何发展？（1）",
+      "url": "https://www.bilibili.com/video/BV1q91DzMEDw",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:35.8万 | 弹幕:3554 | UP主:末影大黑",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 357972,
+      "original_comments": 3554
+    },
+    {
+      "title": "不要轻易将我埋葬",
+      "url": "https://www.bilibili.com/video/BV1pb1yzcE2Z",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:32.2万 | 弹幕:370 | UP主:polaris1969",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 321643,
+      "original_comments": 370
+    },
+    {
+      "title": "花费上万！真人版弹丸论破处刑！",
+      "url": "https://www.bilibili.com/video/BV1f81QzkEmG",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:31.9万 | 弹幕:642 | UP主:哦呼w",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 319355,
+      "original_comments": 642
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "SILENT HILL f",
+      "url": "https://store.steampowered.com/app/2947440",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-72% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7300,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-56% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5700,
+      "original_comments": 0
+    },
+    {
+      "title": "007 First Light",
+      "url": "https://store.steampowered.com/app/3768760",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $35",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Ghost of Tsushima DIRECTOR'S CUT",
+      "url": "https://store.steampowered.com/app/2215430",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $30",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "url": "https://store.steampowered.com/app/2138330",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "STAR WARS: Galactic Racer™",
+      "url": "https://store.steampowered.com/app/4078430",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $48",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Warhammer 40,000: Dawn of War IV Commander Edition",
+      "url": "https://store.steampowered.com/app/1624417",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-10% | $81",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1100,
+      "original_comments": 0
+    },
+    {
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-10% | $54",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1100,
+      "original_comments": 0
+    },
+    {
+      "title": "Armory Chaos: Tidy Up",
+      "url": "https://store.steampowered.com/app/5088590",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-10% | $3",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1100,
+      "original_comments": 0
+    },
+    {
+      "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 682,
+      "original_comments": 367
+    },
+    {
+      "title": "Sudoku's Hidden Rule",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 439,
+      "original_comments": 200
+    },
+    {
+      "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+      "url": "https://weights-as-code.pages.dev/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 429,
+      "original_comments": 143
+    },
+    {
+      "title": "Roc version 0.1.0, eight years in the making",
+      "url": "https://rtfeldman.com/roc-0.1.0",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 391,
+      "original_comments": 92
+    },
+    {
+      "title": "Cryptanalytic result from Anthropic: paper title leaked",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 325,
+      "original_comments": 449
+    },
+    {
+      "title": "Uncovering Hidden TCP Throttling in the Linux Kernel",
+      "url": "https://www.cdn77.com/blog/debugging-nginx-linux-contribution",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 251,
+      "original_comments": 26
+    },
+    {
+      "title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 220,
+      "original_comments": 390
+    },
+    {
+      "title": "A 5090 has more transistors than existed on the planet in 1972",
+      "url": "https://piyh.github.io/transistor-history-vs-flagship-devices/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 211,
+      "original_comments": 86
+    },
+    {
+      "title": "Georgia Waffle House cuts cooling energy use 40% with new salt-based A/C system",
+      "url": "https://techxplore.com/news/2026-11-georgia-waffle-house-cooling-energy.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 204,
+      "original_comments": 129
+    },
+    {
+      "title": "Philip Emanuel Weidmann, developer of Heretic, found dead",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 173,
+      "original_comments": 55
+    },
+    {
+      "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+      "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 170,
+      "original_comments": 26
+    },
+    {
+      "title": "No WiFi on British Airways today cause their SSL certificate expired 4 days ago",
+      "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 125,
+      "original_comments": 63
+    },
+    {
+      "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+      "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 124,
+      "original_comments": 92
+    },
+    {
+      "title": "US public sector cyberdefenders can find vulnerabilities with Mythos in GovCloud",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 108,
+      "original_comments": 47
+    },
+    {
+      "title": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$399",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1049",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1059",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$99",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "iOS on iPod Nano",
+      "url": "https://github.com/nfzerox/iOSOniPodNano",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 98,
+      "original_comments": 29
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 599.57 📉-0.19(-0.03%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 201716,
+      "summary": "今日 599.57 | 📉 -0.19(-0.03%) | 最高 599.77 最低 599.16 | 连涨 -2天 | 成交额 ¥631万 | 成交量 201716件 | 📈1357 ➡4217 📉2024"
+    }
+  ]
+}
