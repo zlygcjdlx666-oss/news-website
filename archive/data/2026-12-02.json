@@ -1,0 +1,651 @@
+{
+  "date": "2026-12-02",
+  "commentary": "今天最扎眼的，是巴菲特走了。95岁，捐掉几乎全部身家，体面了一辈子。老爷子把“长期主义”活成了信仰，临走还给世界上了一课：赚钱是本事，撒钱是格局。对比某些富豪一边喊慈善一边藏钱进信托，巴菲特的“裸捐”简直像照妖镜。奥马哈先知谢幕了，但“慢慢变富”这四个字，够现在追涨杀跌的韭菜们抄一辈子作业。\n\n再说黄仁勋跑国会“自证清白”。老黄啊，你一个卖显卡的，硬是被逼成地缘政治主角，芯片没卡住中国，倒先卡住了自己的嘴。共和党议员嫌他回避问题——可问题是，证都作了，锅还得背，这哪是听证会，分明是“鸿门宴”科技分宴。英伟达的GPU再快，也快不过华盛顿的猜忌。\n\n还有福特关了德国百年工厂。百年啊，说关就关。不是德国工人不努力，是电动化这班车，福特没赶上。传统巨头转身慢半拍，代价就是连根拔起。别光笑话福特，下一个可能是谁，大家心里都有数。\n\n**今日金句：巴菲特用一辈子证明复利能致富，有些人用一晚上证明杠杆能返贫。**",
+  "news": [
+    {
+      "title": "巴菲特去世",
+      "url": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "source": "Hacker News",
+      "score": 10,
+      "summary": "伯克希尔·哈撒韦公司确认，被誉为“奥马哈先知”的沃伦·巴菲特去世，享年95岁。他生前承诺将绝大部分财富捐给慈善事业。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 1470,
+      "original_comments": 559
+    },
+    {
+      "title": "黄仁勋向美国国会作证：否认向中国间谍泄露敏感信息",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "英伟达CEO黄仁勋在国会闭门听证会上表示，他不认为自己曾向被指控为中国间谍的人员提供敏感信息，共和党议员批评其回避问题。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "习近平会见金正恩，承诺给予“坚定支持”",
+      "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "朝鲜领导人金正恩访华首日与习近平会面，这是两人今年第二次会晤，习近平表示将给予朝方坚定支持。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "俄罗斯对乌克兰发动大规模日间袭击，基辅一关键桥梁被击中",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "俄罗斯向乌克兰发射弹道导弹和巡航导弹，基辅一座重要桥梁被击中，造成至少5人死亡、50余人受伤。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Anthropic称发现加密技术的理论弱点",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "Anthropic表示其模型在基于格的后量子加密算法中发现理论弱点，虽不影响当前安全系统，但引发对未来网络安全的担忧。",
+      "categories": [
+        "科技",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "OpenAI反诉苹果窃取商业机密",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 9,
+      "summary": "ChatGPT开发商OpenAI对苹果提起反诉，指控苹果通过一名前员工窃取商业机密，两家科技巨头法律冲突升级。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "福特将结束在德国逾百年的汽车生产",
+      "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "福特汽车宣布将停止在德国科隆工厂生产汽车，因无法找到使该工厂盈利的途径，百年德国制造史就此终结。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "美国罕见发布在华经商风险警告",
+      "url": "https://www.bbc.co.uk/news/articles/cm8x012rged9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "尽管特朗普宣称与习近平关系良好，美国政府仍发布罕见警告，提示企业在中国经商面临的风险。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "亚马逊发布开源模型Amazon Ergo",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "source": "Hacker News",
+      "score": 8,
+      "summary": "亚马逊推出名为Ergo的开源权重AI模型，主打快速与高性价比，加入开源大模型竞争行列。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 1223,
+      "original_comments": 500
+    },
+    {
+      "title": "亚马逊推AI字处理和电子表格应用，挑战微软",
+      "url": "https://www.solidot.org/story?sid=86038",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "亚马逊透露将推出AI驱动的Quick Docs字处理软件和Quick Sheets电子表格，直接挑战微软Word和Excel。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "联合国称以色列与真主党在黎巴嫩冲突中或犯战争罪",
+      "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "联合国人权办公室报告称以色列和真主党在黎巴嫩冲突中可能犯下战争罪，以色列拒绝该报告并斥其存在偏见。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "毛里塔尼亚海域船只倾覆，逾220名移民死亡",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "一艘载有移民的船只在毛里塔尼亚附近海域倾覆，造成超过220人死亡，这是通往加那利群岛危险航线上最新悲剧。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "加拿大警告AI网络威胁致部分政府网站或下线",
+      "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "渥太华表示上周在一个政府网络系统中检测到未经授权的活动，出于AI网络威胁防范，部分公共网站可能暂时下线。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国就业与养老金部网络攻击或由AI实施",
+      "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "曼彻斯特市长伯纳姆称，英国就业与养老金部遭到的网络攻击很可能由AI实施，养老金和福利在线系统至今仍处离线状态。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "加纳金融系统遭网络攻击后限制取款",
+      "url": "https://www.solidot.org/story?sid=86031",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "加纳金融系统上周末遭网络攻击，央行宣布暂时限制客户从银行账户和移动钱包取款，数字支付服务中断数日。",
+      "categories": [
+        "财经",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "中餐列入联合国教科文组织非遗名录",
+      "url": "https://www.solidot.org/story?sid=86042",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "中国申报的“中餐——中国人关于食物烹饪及享用的知识和实践”通过评审，列入人类非物质文化遗产代表作名录，中国非遗总数居世界第一。",
+      "categories": [
+        "社会",
+        "其他"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "AI垃圾游戏涌入，Valve取消明年2月Steam新品节",
+      "url": "https://www.solidot.org/story?sid=86037",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "由于大量AI生成的劣质游戏涌入导致审核严重积压，Valve宣布取消明年2月的Steam新品节，正努力处理积压请求。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Anthropic模型发现后量子加密算法弱点",
+      "url": "https://www.solidot.org/story?sid=86040",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "Anthropic称其内部模型在NIST批准的基于格的后量子加密和签名算法中发现弱点，对现有安全系统暂无影响。",
+      "categories": [
+        "科技",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "洛杉矶联合学区禁用Google AI功能",
+      "url": "https://www.solidot.org/story?sid=86036",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "拥有约50万名学生的洛杉矶联合学区出于学生安全和AI对学习影响的担忧，在配发设备上禁用Google AI Overviews，并考虑停用Google产品。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Signal将阻止AI助手读取屏幕消息",
+      "url": "https://www.solidot.org/story?sid=86033",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "注重隐私的即时通讯应用Signal宣布将采取措施，阻止手机内置AI助手通过屏幕读取其消息内容。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "牛津2026年度词汇揭晓：slopaganda",
+      "url": "https://www.solidot.org/story?sid=86041",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "牛津语言专家将2026年年度词汇定为“slopaganda”，指利用生成式AI制作、通过社交媒体广泛传播的低质量宣传内容。",
+      "categories": [
+        "社会",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "罕见基因突变对身高影响最多达17厘米",
+      "url": "https://www.solidot.org/story?sid=86032",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "再生元旗下机构分析140万人遗传数据发现，某些罕见基因突变对人类身高影响巨大，最多可达17厘米。",
+      "categories": [
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "研究发现猛禽能猎杀重达20公斤的成年狒狒",
+      "url": "https://www.solidot.org/story?sid=86044",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "科学家在撒哈拉沙漠Ennedi高原发现留有猛禽爪痕的狒狒骨骼，证明猛禽能猎杀体重超20公斤的成年狒狒，颠覆此前认知。",
+      "categories": [
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "研究：室内环境富含微塑料和纳米塑料",
+      "url": "https://www.solidot.org/story?sid=86045",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "研究团队分析荷兰105个家庭的208份灰尘样本，发现室内环境富含微塑料和纳米塑料，人们每天约90%时间在室内度过。",
+      "categories": [
+        "科学",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "火星陨石中首次发现石榴石",
+      "url": "https://www.solidot.org/story?sid=86035",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "科学家在编号NWA 8171的火星陨石微小碎片中首次发现罕见石榴石晶粒，为火星古老地质史提供新线索。",
+      "categories": [
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "泰晤士水务贷款方提交最后救援计划",
+      "url": "https://www.bbc.co.uk/news/articles/cqy4jpx8l1g3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "泰晤士水务的贷款方提出救援方案，愿减免其170亿英镑债务的40%、注入新资金并预留15亿英镑用于支付未来罚款。",
+      "categories": [
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "黑客能否控制你的汽车？",
+      "url": "https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 7,
+      "summary": "汽车安全专家警告，随着汽车智能化程度提高，车辆遭黑客攻击的风险日益增大，可能被远程控制。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "亚洲对英伟达押下重注，黄仁勋回归后何去何从",
+      "url": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 7,
+      "summary": "黄仁勋意外回归英伟达CEO职位后，亚洲股市经历剧烈波动，市场关注亚洲AI押注的前景。",
+      "categories": [
+        "财经",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "广电总局推进微短剧专项治理",
+      "url": "https://s.weibo.com/weibo?q=%E5%B9%BF%E7%94%B5%E6%80%BB%E5%B1%80%E6%8E%A8%E8%BF%9B%E5%BE%AE%E7%9F%AD%E5%89%A7%E4%B8%93%E9%A1%B9%E6%B2%BB%E7%90%86&t=31",
+      "source": "微博热搜",
+      "score": 7,
+      "summary": "国家广播电视总局推进微短剧专项治理工作，加强对这一快速增长的网络视听内容形态的规范管理。",
+      "categories": [
+        "社会",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Ty 1.0发布：快速Python类型检查器与语言服务器",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "source": "Hacker News",
+      "score": 6,
+      "summary": "Ty 1.0正式发布，这是一款用Rust编写的快速Python类型检查器和语言服务器，在开发者社区引发关注。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 520,
+      "original_comments": 122
+    },
+    {
+      "title": "Advent of Code 2026开幕",
+      "url": "https://adventofcode.com/",
+      "source": "Hacker News",
+      "score": 6,
+      "summary": "一年一度的编程挑战活动Advent of Code 2026拉开帷幕，全球开发者参与每日编程谜题，社区讨论热烈。",
+      "categories": [
+        "科技",
+        "趣闻"
+      ],
+      "original_score": 455,
+      "original_comments": 540
+    },
+    {
+      "title": "ATProto私有数据协议进入测试阶段",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "source": "Hacker News",
+      "score": 6,
+      "summary": "Bluesky背后的ATProto协议推出私有数据协议测试版，为去中心化社交网络增加数据隐私保护能力。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 282,
+      "original_comments": 121
+    },
+    {
+      "title": "CellGemma：预测细胞反应助力癌症研究",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "source": "Hacker News",
+      "score": 6,
+      "summary": "研究人员推出CellGemma模型，可预测细胞对外部刺激的反应，有望加速癌症相关研究进程。",
+      "categories": [
+        "科学",
+        "科技"
+      ],
+      "original_score": 214,
+      "original_comments": 60
+    },
+    {
+      "title": "借助玩家力量识别与炎症性肠病相关的细菌",
+      "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "source": "Hacker News",
+      "score": 6,
+      "summary": "科学家借助游戏玩家的参与，成功识别出与炎症性肠病相关的细菌，展示了众包科学的力量。",
+      "categories": [
+        "科学"
+      ],
+      "original_score": 201,
+      "original_comments": 68
+    },
+    {
+      "title": "华为Mate X8上手体验：屏幕表现出色",
+      "url": "https://www.bilibili.com/video/BV1SF1szEEmJ",
+      "source": "B站热门",
+      "score": 6,
+      "summary": "B站UP主小白测评发布华为Mate X8体验视频，播放量超160万，重点称赞其屏幕舒适度。",
+      "categories": [
+        "产品",
+        "科技"
+      ],
+      "original_score": 1601528,
+      "original_comments": 1866
+    },
+    {
+      "title": "11月全球大事回顾：黄仁勋失业又上岗，欧洲难独立",
+      "url": "https://www.bilibili.com/video/BV1181vzBEPD",
+      "source": "B站热门",
+      "score": 6,
+      "summary": "B站UP主小王Albert梳理11月全球要闻：黄仁勋经历离职与回归、欧洲寻求独立受挫、中国为世界提供机遇。",
+      "categories": [
+        "国际",
+        "财经"
+      ],
+      "original_score": 807285,
+      "original_comments": 2361
+    },
+    {
+      "title": "Microcontrôland：7块ESP32模拟的虚构国家",
+      "url": "https://www.microcontroland.org/en/projet.html",
+      "source": "Hacker News",
+      "score": 6,
+      "summary": "一个创意项目用7块ESP32微控制器模拟运行一个虚构国家，展示嵌入式系统的趣味应用，引发技术社区热议。",
+      "categories": [
+        "趣闻",
+        "科技"
+      ],
+      "original_score": 20,
+      "original_comments": 0
+    },
+    {
+      "title": "水流为何自己扭成螺旋？科普视频走红",
+      "url": "https://www.bilibili.com/video/BV1Cv1vzNEVA",
+      "source": "B站热门",
+      "score": 6,
+      "summary": "B站科普UP主毕的二阶导发布视频解释水流自发扭成螺旋的物理现象，播放量超100万，引发网友热议。",
+      "categories": [
+        "趣闻",
+        "科学"
+      ],
+      "original_score": 1006052,
+      "original_comments": 882
+    },
+    {
+      "title": "UP主体验欧洲蓝领工人生活：进厂打工福利如何",
+      "url": "https://www.bilibili.com/video/BV1LP1YzUEYc",
+      "source": "B站热门",
+      "score": 6,
+      "summary": "B站UP主HOLA小测佬分享在欧洲工厂打工体验，介绍一天工作时长、福利待遇和工作餐，播放量超43万。",
+      "categories": [
+        "趣闻",
+        "社会"
+      ],
+      "original_score": 432924,
+      "original_comments": 3719
+    },
+    {
+      "title": "土菜馆碾压高端菜？衡阳美食探店引热议",
+      "url": "https://www.bilibili.com/video/BV1zi1YzdEZ8",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "美食UP主真探唐仁杰探访衡阳土菜馆，发现其水准碾压高端餐厅，视频播放量超60万。",
+      "categories": [
+        "趣闻",
+        "社会"
+      ],
+      "original_score": 604016,
+      "original_comments": 624
+    },
+    {
+      "title": "去纽约旅游但不逛任何景点，还好玩吗？",
+      "url": "https://www.bilibili.com/video/BV19g1vzHEMb",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "B站UP主-LKs-尝试不参观任何景点的纽约之旅，探索城市日常角落的趣味，引发观众讨论。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 80505,
+      "original_comments": 839
+    },
+    {
+      "title": "Mistral发布Clipstral：1.2B多模态检索开源模型",
+      "url": "https://www.producthunt.com/products/mistral-7b",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "Mistral推出Clipstral，一款1.2B参数的开源多模态检索模型，在Product Hunt上线。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Apple Music Replay 2026上线",
+      "url": "https://www.producthunt.com/products/apple",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "Apple Music推出2026年度回顾功能Replay，展示用户今年的音乐收听数据及历年回顾。",
+      "categories": [
+        "产品",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Gander：免提AI导游，看一眼就能问",
+      "url": "https://www.producthunt.com/products/gander",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "Product Hunt上线Gander，一款免提AI导游应用，用户只需看向景物并提问即可获得讲解。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Arcangel：拍张草图即可申请专利并授权获利",
+      "url": "https://www.producthunt.com/products/arcangel-ai",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "Product Hunt上线Arcangel，用户拍摄草图即可借助AI申请专利并将其授权以获得收入。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Chores with Friends：边做家务边和朋友通话",
+      "url": "https://www.producthunt.com/products/chores-with-friends",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "Product Hunt上线Chores with Friends，让用户在做家务时与朋友保持通话，把枯燥劳动变成社交时光。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Show HN：通过拆解部件学习日语汉字",
+      "url": "https://p.migdal.pl/kanly/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "开发者发布一款日语学习工具，通过理解汉字的构成部件来帮助记忆，在Hacker News分享。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 36,
+      "original_comments": 12
+    },
+    {
+      "title": "Show HN：Gully Cricket板球小游戏",
+      "url": "https://varun.ca/gully-cricket/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "开发者在Hacker News分享自制板球小游戏Gully Cricket，唤起街头板球的怀旧乐趣。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 59,
+      "original_comments": 12
+    },
+    {
+      "title": "灭霸吐槽老师，全校都听见了【AI整活】",
+      "url": "https://www.bilibili.com/video/BV1R31vzDEAY",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "B站UP主用AI制作整活视频，让灭霸吐槽老师并被全校听见，播放量超46万，弹幕互动热烈。",
+      "categories": [
+        "趣闻",
+        "娱乐"
+      ],
+      "original_score": 467583,
+      "original_comments": 131
+    },
+    {
+      "title": "CS:GO饰品大盘指数下跌0.66%",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 4,
+      "summary": "CS:GO饰品大盘指数报586.07，下跌0.66%，连续3天下跌，今日成交额2028万元、成交量52.5万件。",
+      "categories": [
+        "趣闻",
+        "财经"
+      ],
+      "original_score": 9,
+      "original_comments": 525566
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 586.07 📉-3.92(-0.66%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 525566,
+      "summary": "今日 586.07 | 📉 -3.92(-0.66%) | 最高 590.02 最低 586.07 | 连涨 -3天 | 成交额 ¥2028万 | 成交量 525566件 | 📈1729 ➡2482 📉3387"
+    }
+  ]
+}
