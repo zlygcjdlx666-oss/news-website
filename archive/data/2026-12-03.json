@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-03",
+  "commentary": "今天这堆新闻里，最扎眼的不是B站那几条百万播放，是CSGO大盘那个-0.51%。连涨四天之后终于软了一下，成交额三千多万，看着热闹，其实就是一堆人在那儿互相递刀子。饰品市场这东西，涨的时候人人都是投资鬼才，跌三天就开始喊“兄弟们我先撤了”。别急，这才哪到哪。\n\nB站那边，女儿被爸爸打扮成非主流那条283万播放，我点进去看了一眼，好家伙，这不是怀旧，这是公开处刑。但说实话，比那些精致到毛孔的亲子vlog真实多了，至少孩子长大后能拿着视频找爹算账，家庭关系主打一个有仇必报。\n\n还有那个烤冷面教程215万播放，我愿称之为当代年轻人的赛博摆摊梦——看的时候热血沸腾，看完关掉视频继续点外卖。教程收藏了等于学会了，学会了等于赚到钱了，逻辑闭环。\n\n今日金句：**这届网友一边看烤冷面教程幻想财务自由，一边在CSGO里被割得明明白白——梦里啥都有，就是钱包没有。**",
+  "news": [
+    {
+      "title": "女儿被爸爸打扮成了那个年代的“非主流”",
+      "url": "https://www.bilibili.com/video/BV1XP1kzzE8q",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:283.4万 | 弹幕:696 | UP主:饭饭麻麻菜菜",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2833947,
+      "original_comments": 696
+    },
+    {
+      "title": "《不完全燃烧》首曝PV | 原爆点",
+      "url": "https://www.bilibili.com/video/BV1Y11kzrEMd",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:278.2万 | 弹幕:1.2万 | UP主:不完全燃烧",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2781975,
+      "original_comments": 11794
+    },
+    {
+      "title": "摆摊卖烤冷面教程，演示一下我是怎么做的。",
+      "url": "https://www.bilibili.com/video/BV1FR1azREJk",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:215.5万 | 弹幕:1411 | UP主:需要一个亿",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2154586,
+      "original_comments": 1411
+    },
+    {
+      "title": "DMSO为什么总是除不掉?",
+      "url": "https://www.bilibili.com/video/BV1es1RzCEHr",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:185.4万 | 弹幕:658 | UP主:马橘英",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1853533,
+      "original_comments": 658
+    },
+    {
+      "title": "《我乘着风飞过来》素不相识的网友一人一句",
+      "url": "https://www.bilibili.com/video/BV1Mr1ezGEva",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:162.6万 | 弹幕:4371 | UP主:别叫我虚哥up",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1626069,
+      "original_comments": 4371
+    },
+    {
+      "title": "电脑界古筝计划，启动！",
+      "url": "https://www.bilibili.com/video/BV15c1QzYE3t",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:120.4万 | 弹幕:618 | UP主:韩宇修机",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1203968,
+      "original_comments": 618
+    },
+    {
+      "title": "《命运扳机》12月11日「双生测试」PV丨梦核撤离×战术竞技，双模式实机公开！",
+      "url": "https://www.bilibili.com/video/BV1FR1azREux",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:113.9万 | 弹幕:2329 | UP主:命运扳机",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1138951,
+      "original_comments": 2329
+    },
+    {
+      "title": "试水伊莫的最佳实机——伊莫S2赛季「鸣海拾音」实机演示",
+      "url": "https://www.bilibili.com/video/BV1tPkBzVEYa",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:98.0万 | 弹幕:621 | UP主:伊莫",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 979686,
+      "original_comments": 621
+    },
+    {
+      "title": "多 动 症 王 子",
+      "url": "https://www.bilibili.com/video/BV1uQ1kzqESx",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:92.7万 | 弹幕:739 | UP主:這麽熊",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 926748,
+      "original_comments": 739
+    },
+    {
+      "title": "探索女coser的家 作弊道具到底能有多离谱！",
+      "url": "https://www.bilibili.com/video/BV1jr1kz5Ee4",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:80.1万 | 弹幕:1304 | UP主:野生鱼白",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 800977,
+      "original_comments": 1304
+    },
+    {
+      "title": "《我的父亲》",
+      "url": "https://www.bilibili.com/video/BV1mE1YzMEiZ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:71.3万 | 弹幕:372 | UP主:海颠酱油",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 712968,
+      "original_comments": 372
+    },
+    {
+      "title": "特厨探店|这是天津第一饼？？",
+      "url": "https://www.bilibili.com/video/BV1bf1vzUEZf",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:49.7万 | 弹幕:1065 | UP主:特厨隋坡",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 497459,
+      "original_comments": 1065
+    },
+    {
+      "title": "如何把4个逻辑谬误塞进一句话里？",
+      "url": "https://www.bilibili.com/video/BV1gQ1kzqE2S",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:46.9万 | 弹幕:440 | UP主:WY的灯塔",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 469094,
+      "original_comments": 440
+    },
+    {
+      "title": "停电啦，还能做生意吗？【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1Fx1SzBEEH",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:45.4万 | 弹幕:352 | UP主:随意饮食店",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 453667,
+      "original_comments": 352
+    },
+    {
+      "title": "【超细拉片】如何只用镜头就把许飞塑造成真凶！拆解芒果台的潜藏杀招！",
+      "url": "https://www.bilibili.com/video/BV1p41kz9EFn",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:41.5万 | 弹幕:2478 | UP主:咸鱼小汉堡",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 415444,
+      "original_comments": 2478
+    },
+    {
+      "title": "《底层代码の冲突》",
+      "url": "https://www.bilibili.com/video/BV1rdkBzqEB9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:34.7万 | 弹幕:277 | UP主:伤心欲茄222",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 347413,
+      "original_comments": 277
+    },
+    {
+      "title": "《来生缘》中式志怪故事#神话故事#来生缘#AI短剧#",
+      "url": "https://www.bilibili.com/video/BV13q1izXEA1",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:31.7万 | 弹幕:988 | UP主:囍庆666",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 316700,
+      "original_comments": 988
+    },
+    {
+      "title": "【九十九由基无伤宿傩】你喜欢什么样的女人？【B站AI创造公开赛】",
+      "url": "https://www.bilibili.com/video/BV1u91kzKEBj",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:31.3万 | 弹幕:387 | UP主:超绝可爱无邪酱",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 313002,
+      "original_comments": 387
+    },
+    {
+      "title": "声乐老师解析侯明昊《One Last Cry》！大招当平A用？高音转音轮番轰炸！！",
+      "url": "https://www.bilibili.com/video/BV1sn1kzZEHA",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:24.0万 | 弹幕:1744 | UP主:椰子老师yez",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 239615,
+      "original_comments": 1744
+    },
+    {
+      "title": "货币战争史上最变态的发现，梦境转的究极应用，开启大梦境时代！！！",
+      "url": "https://www.bilibili.com/video/BV1xUkBzGELe",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:21.4万 | 弹幕:308 | UP主:初冬の暮雨",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 214137,
+      "original_comments": 308
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
+      "url": "https://store.steampowered.com/app/1412913",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-65% | $35",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6600,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-56% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5700,
+      "original_comments": 0
+    },
+    {
+      "title": "007 First Light",
+      "url": "https://store.steampowered.com/app/3768760",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $35",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "url": "https://store.steampowered.com/app/2138330",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2273,
+      "original_comments": 1112
+    },
+    {
+      "title": "SCRAPSCRAP",
+      "url": "https://store.steampowered.com/app/5279840",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $6",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Hela: of Mice & Magic",
+      "url": "https://store.steampowered.com/app/3161310",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-15% | $25",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1600,
+      "original_comments": 0
+    },
+    {
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-10% | $54",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1100,
+      "original_comments": 0
+    },
+    {
+      "title": "Warhammer 40,000: Dawn of War IV Commander Edition",
+      "url": "https://store.steampowered.com/app/1624417",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-10% | $81",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1100,
+      "original_comments": 0
+    },
+    {
+      "title": "Barotrauma - Home & Harbor Expansion",
+      "url": "https://store.steampowered.com/app/3714450",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-10% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1100,
+      "original_comments": 0
+    },
+    {
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 902,
+      "original_comments": 261
+    },
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 799,
+      "original_comments": 176
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 734,
+      "original_comments": 474
+    },
+    {
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 509,
+      "original_comments": 431
+    },
+    {
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 461,
+      "original_comments": 1274
+    },
+    {
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 338,
+      "original_comments": 276
+    },
+    {
+      "title": "Zig gets improved float parser/formatter",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 236,
+      "original_comments": 57
+    },
+    {
+      "title": "Laravel Go",
+      "url": "https://github.com/laravel/go",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 235,
+      "original_comments": 175
+    },
+    {
+      "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 232,
+      "original_comments": 101
+    },
+    {
+      "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+      "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 226,
+      "original_comments": 266
+    },
+    {
+      "title": "After a year of tinkering, my factory is finally running smoothly",
+      "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 217,
+      "original_comments": 286
+    },
+    {
+      "title": "Ask HN: Who is hiring? (December 2026)",
+      "url": "https://news.ycombinator.com/item?id=50716606",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 204,
+      "original_comments": 218
+    },
+    {
+      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+      "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 202,
+      "original_comments": 196
+    },
+    {
+      "title": "The E-ink Computing Challenge",
+      "url": "https://riddle.press/the-e-ink-computing-challenge/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 179,
+      "original_comments": 80
+    },
+    {
+      "title": "AI adoption is an org design problem",
+      "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 164,
+      "original_comments": 140
+    },
+    {
+      "title": "Agent harnesses need their eBPF",
+      "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 159,
+      "original_comments": 36
+    },
+    {
+      "title": "Meta Announces IRL App",
+      "url": "https://irl.meta.com/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 157,
+      "original_comments": 184
+    },
+    {
+      "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+      "url": "https://guitarist.tools",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 138,
+      "original_comments": 42
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 579.53 📉-3(-0.51%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 692483,
+      "summary": "今日 579.53 | 📉 -3(-0.51%) | 最高 583.85 最低 577.55 | 连涨 -4天 | 成交额 ¥3175万 | 成交量 692483件 | 📈1666 ➡1885 📉4047"
+    }
+  ]
+}
