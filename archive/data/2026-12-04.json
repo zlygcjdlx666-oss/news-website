@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-04",
+  "commentary": "今天这盘面，我盯着看了半天，592.63，涨了四分钱，连涨三天——听着挺励志是吧？可成交量一万一千件，成交额三十四万，这哪是CSGO大盘，这是小区门口菜市场的流水。说白了，现在的饰品市场就跟谈了一场没话说的恋爱，谁都不肯先动，就在那儿耗着。不过能连涨三天也算本事，蚊子腿也是肉，别嫌少，隔壁A股还羡慕呢。\n\nB站这边倒挺热闹。《罗小黑战记》46话一上线三百多万播放，弹幕十一万，粉丝憋了多久啊这是，属于是过年了。但更让我服气的是那个\"用抽纸盒做遥控船\"的老哥，两百多万播放，弹幕才九百多条——说明什么？说明大家看得太投入了，忘了发弹幕，全程就在心里喊\"这也能行？\"这才是真·技术流整活。反观《原神》7.3版本PV，一百八十万播放，弹幕一万六，正常发挥，米哈游的钱没白花。\n\n要我说今天最值得琢磨的，是\"觉醒了前世记忆\"这种鬼畜能冲到两百多万。观众不是爱看鬼畜，是爱看那种\"我也不知道我在看什么但就是停不下来\"的放松感。\n\n今日金句：市场连涨三天靠的是四分钱，人生连乐三天靠的是抽纸盒——小确幸这事，从来不看体量，看的是你有没有那份闲心。",
+  "news": [
+    {
+      "title": "【独家】《罗小黑战记》第46话 叮铃当啷噼里啪啦咚锵【10月国创】",
+      "url": "https://www.bilibili.com/video/BV1zukCz5EBX",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:328.3万 | 弹幕:11.1万 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3283402,
+      "original_comments": 110975
+    },
+    {
+      "title": "觉醒了前世记忆",
+      "url": "https://www.bilibili.com/video/BV1hJ1vzjEs9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:219.7万 | 弹幕:472 | UP主:自动鬼畜中的WZ",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2197423,
+      "original_comments": 472
+    },
+    {
+      "title": "用抽纸盒做的遥控船，把自己逗乐了",
+      "url": "https://www.bilibili.com/video/BV1GEkrz8EJo",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:218.5万 | 弹幕:950 | UP主:村知鼠",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2184600,
+      "original_comments": 950
+    },
+    {
+      "title": "挑战那些年我们拍过的写真，还记得当年这些风格吗？",
+      "url": "https://www.bilibili.com/video/BV1AikzzgE7J",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:216.8万 | 弹幕:984 | UP主:李如儒也是李蠕蠕",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2167837,
+      "original_comments": 984
+    },
+    {
+      "title": "《原神》7.3版本PV：「她所眷爱的世界」",
+      "url": "https://www.bilibili.com/video/BV1eTkxzQEo7",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:181.3万 | 弹幕:1.6万 | UP主:原神",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1813153,
+      "original_comments": 15783
+    },
+    {
+      "title": "“绝境之下，放手一搏方有一线生机.”【M3-降调】【龙场悟道の小曲】",
+      "url": "https://www.bilibili.com/video/BV1EJ1ez4E5G",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:175.7万 | 弹幕:280 | UP主:早睡起大王",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1756855,
+      "original_comments": 280
+    },
+    {
+      "title": "买瓜剧组的日常",
+      "url": "https://www.bilibili.com/video/BV1czkzzMEip",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:169.5万 | 弹幕:1805 | UP主:猫屎花生",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1694810,
+      "original_comments": 1805
+    },
+    {
+      "title": "谁能绷住！居然有人在银座唱《渣男之歌》真穿浴袍",
+      "url": "https://www.bilibili.com/video/BV1XFkkzhEaq",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:82.9万 | 弹幕:1304 | UP主:樱萍Apple",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 828599,
+      "original_comments": 1304
+    },
+    {
+      "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
+      "url": "https://www.bilibili.com/video/BV1mVkyz8EvQ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:81.0万 | 弹幕:328 | UP主:星玖交响管乐团",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 810359,
+      "original_comments": 328
+    },
+    {
+      "title": "自制蛋壳脆皮捏捏不用蹲后续版！鸡蛋鹅蛋鹌鹑蛋超级解压#手工 #脆皮捏捏 #声控 #解压",
+      "url": "https://www.bilibili.com/video/BV1utkrzWEgk",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:76.4万 | 弹幕:322 | UP主:暴走朵拉原创手工",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 764225,
+      "original_comments": 322
+    },
+    {
+      "title": "【105分钟/MC大电影】在一个区块生存3000天后，它变成了....",
+      "url": "https://www.bilibili.com/video/BV1XTk2zGEL3",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:71.8万 | 弹幕:3004 | UP主:史蒂猪StevenPig",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 718179,
+      "original_comments": 3004
+    },
+    {
+      "title": "《原神》7.3版本「她所眷爱的世界」前瞻特别节目",
+      "url": "https://www.bilibili.com/video/BV1X4kpz3EHV",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:70.6万 | 弹幕:1.1万 | UP主:原神",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 705779,
+      "original_comments": 10579
+    },
+    {
+      "title": "《重返未来：1999》「众声漫游夜」官方录播",
+      "url": "https://www.bilibili.com/video/BV1Lo1DzKEci",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:67.6万 | 弹幕:3526 | UP主:重返未来1999",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 676136,
+      "original_comments": 3526
+    },
+    {
+      "title": "【婚礼TV】不是！你真的懂结婚吗？？？",
+      "url": "https://www.bilibili.com/video/BV1nbkWzfEZ9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:54.9万 | 弹幕:1196 | UP主:大乾乾是顾乾宇",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 549154,
+      "original_comments": 1196
+    },
+    {
+      "title": "瑞幸咖啡 × 原神联动PV — 「茶会启幕，有幸同路」",
+      "url": "https://www.bilibili.com/video/BV1bLkWzBExi",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:46.3万 | 弹幕:440 | UP主:原神",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 463399,
+      "original_comments": 440
+    },
+    {
+      "title": "黑夜版100人躲猫猫！奖金10万元！",
+      "url": "https://www.bilibili.com/video/BV1UikpzNEa7",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:43.1万 | 弹幕:2375 | UP主:飓多多StormCrew",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 431272,
+      "original_comments": 2375
+    },
+    {
+      "title": "一年一次，墨西哥人为什么在墓地过节？",
+      "url": "https://www.bilibili.com/video/BV1bLkWzBEx3",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:42.2万 | 弹幕:1846 | UP主:影视飓风",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 421893,
+      "original_comments": 1846
+    },
+    {
+      "title": "全球怎么同时陷入国债危机了？",
+      "url": "https://www.bilibili.com/video/BV1SVkHzwEPF",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:40.1万 | 弹幕:1367 | UP主:小Lin说",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 400752,
+      "original_comments": 1367
+    },
+    {
+      "title": "第一次来俄罗斯，被陌生人邀请去家里住？",
+      "url": "https://www.bilibili.com/video/BV1TCkszuECs",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:18.6万 | 弹幕:2023 | UP主:拉宏桑",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 185857,
+      "original_comments": 2023
+    },
+    {
+      "title": "在B站就能玩到的爆破和搜打撤，点击即玩！【B站AI创造公开赛】",
+      "url": "https://www.bilibili.com/video/BV1gYkpzME33",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:10.5万 | 弹幕:298 | UP主:土豆味小哲",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 104945,
+      "original_comments": 298
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-56% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5700,
+      "original_comments": 0
+    },
+    {
+      "title": "007 First Light",
+      "url": "https://store.steampowered.com/app/3768760",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $35",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "url": "https://store.steampowered.com/app/3764200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-43% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4400,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "url": "https://store.steampowered.com/app/2138330",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "PRAGMATA",
+      "url": "https://store.steampowered.com/app/3357650",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-34% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3500,
+      "original_comments": 0
+    },
+    {
+      "title": "Dirt Town",
+      "url": "https://store.steampowered.com/app/5275590",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Dumpster Gang",
+      "url": "https://store.steampowered.com/app/2870790",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-15% | $8",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1600,
+      "original_comments": 0
+    },
+    {
+      "title": "HUNGER",
+      "url": "https://store.steampowered.com/app/1752080",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-10% | $36",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1100,
+      "original_comments": 0
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1006,
+      "original_comments": 350
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 945,
+      "original_comments": 259
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 895,
+      "original_comments": 446
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 891,
+      "original_comments": 218
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 777,
+      "original_comments": 404
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 765,
+      "original_comments": 597
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 549,
+      "original_comments": 189
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 486,
+      "original_comments": 94
+    },
+    {
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 468,
+      "original_comments": 166
+    },
+    {
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 429,
+      "original_comments": 231
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 379,
+      "original_comments": 95
+    },
+    {
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 343,
+      "original_comments": 161
+    },
+    {
+      "title": "Avoiding embarrassment is getting expensive",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 321,
+      "original_comments": 201
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 320,
+      "original_comments": 266
+    },
+    {
+      "title": "US banks are sharing Social Security numbers with advertising giants Reddit, X",
+      "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 294,
+      "original_comments": 95
+    },
+    {
+      "title": "How I almost found the eMudhra d=4 Private Key",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 280,
+      "original_comments": 47
+    },
+    {
+      "title": "Why Aren't We Working Less?",
+      "url": "https://teodordermendzhiev.com/writing/why-arent-we-working-less/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 250,
+      "original_comments": 355
+    },
+    {
+      "title": "Richest 0.01% of Americans now hold their largest share of wealth in US history",
+      "url": "https://bsky.app/profile/steverattner.bsky.social/post/3n3txzafd7s2j",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 237,
+      "original_comments": 146
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 217,
+      "original_comments": 104
+    },
+    {
+      "title": "Future of Software Is Open Source",
+      "url": "https://bexx.io/post/future-of-software-is-open-source/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 187,
+      "original_comments": 148
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 592.63 📈+0.04(+0.01%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 11403,
+      "summary": "今日 592.63 | 📈 +0.04(+0.01%) | 最高 592.75 最低 592.44 | 连涨 3天 | 成交额 ¥34万 | 成交量 11403件 | 📈774 ➡5963 📉861"
+    }
+  ]
+}
