@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-05",
+  "commentary": "今天这盘面，CSGO大盘连涨四天，成交额64万，成交量一万多件，看着挺热闹是吧？但你细品，涨了0.07%，最高最低就差一块钱，这不叫行情，这叫心电图——还是躺着的那种。767涨对860跌，说明啥？说明韭菜们正搁那儿互相递烟呢，“哥你先走”“不不不哥你先走”。饰品市场现在就跟早高峰地铁似的，挤上去的人想下来，没上去的人拼命扒门。\n\n再说B站，凡人修仙传203集439万播放，灵笼前瞻PV才56万播放但弹幕1.1万——这数据太有意思了，说明灵笼观众是那种“我先骂为敬但老子就是爱看”的死忠型，跟凡人这种“下饭刚需”完全两个物种。至于哈基米音乐301万播放，我只能说，当代网友的精神状态，确实需要管乐团来抢救一下。\n\n今日金句：CSGO大盘连涨四天涨了个寂寞，B站热门告诉我——这届网友一边修仙一边吸猫，中间抽空骂两句灵笼，齐活儿。",
+  "news": [
+    {
+      "title": "【独家】《凡人修仙传之慕兰之战》第27集【总第203集】",
+      "url": "https://www.bilibili.com/video/BV1Wgk4zzEPZ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:439.8万 | 弹幕:8.7万 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4397854,
+      "original_comments": 87432
+    },
+    {
+      "title": "【虎纹章鱼】哈基米音乐官方实录来啦！！",
+      "url": "https://www.bilibili.com/video/BV1mVkyz8EvQ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:301.8万 | 弹幕:891 | UP主:星玖交响管乐团",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3017574,
+      "original_comments": 891
+    },
+    {
+      "title": "【纪录片】守护解放西·传承季 第3集 停！越界了",
+      "url": "https://www.bilibili.com/video/BV1awkHzzE9Y",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:201.8万 | 弹幕:1.1万 | UP主:哔哩哔哩纪录片",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2018100,
+      "original_comments": 11356
+    },
+    {
+      "title": "《仙剑奇侠传四：重制》——浮生万象",
+      "url": "https://www.bilibili.com/video/BV1w3kszwEP1",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:136.2万 | 弹幕:2475 | UP主:UPsoftware",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1362492,
+      "original_comments": 2475
+    },
+    {
+      "title": "直播回顾 | 年度前瞻·破界发布会",
+      "url": "https://www.bilibili.com/video/BV1saktzVEHi",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:123.3万 | 弹幕:1234 | UP主:燕云十六声官方",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1233205,
+      "original_comments": 1234
+    },
+    {
+      "title": "这步棋我一定要想出来！",
+      "url": "https://www.bilibili.com/video/BV1fSknzmEx2",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:123.0万 | 弹幕:226 | UP主:凶鸭栗",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1230236,
+      "original_comments": 226
+    },
+    {
+      "title": "全网首发《雨爱》活司凤版⚡现代最燃vs史上最燃⚡【新宿决战完整版】",
+      "url": "https://www.bilibili.com/video/BV1hjkxz1E4x",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:110.1万 | 弹幕:1963 | UP主:BLUE屿蓝",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1101100,
+      "original_comments": 1963
+    },
+    {
+      "title": "第一次来俄罗斯，被陌生人邀请去家里住？",
+      "url": "https://www.bilibili.com/video/BV1TCkszuECs",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:107.9万 | 弹幕:4388 | UP主:拉宏桑",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1079301,
+      "original_comments": 4388
+    },
+    {
+      "title": "怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。",
+      "url": "https://www.bilibili.com/video/BV1Trksz6E3D",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:97.7万 | 弹幕:586 | UP主:有苏可卿",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 977338,
+      "original_comments": 586
+    },
+    {
+      "title": "上线就送十连抽",
+      "url": "https://www.bilibili.com/video/BV1gLkWzzETx",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:75.0万 | 弹幕:3960 | UP主:老番茄",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 750129,
+      "original_comments": 3960
+    },
+    {
+      "title": "灭霸这个臭校尉，打个三国杀口糊一整把（2）",
+      "url": "https://www.bilibili.com/video/BV1Sjkxz1EGt",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:70.5万 | 弹幕:404 | UP主:浅尝一口粥",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 704503,
+      "original_comments": 404
+    },
+    {
+      "title": "你的宠物可能早已经被替换了！小心伪生物！",
+      "url": "https://www.bilibili.com/video/BV188kazcENK",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:70.4万 | 弹幕:3901 | UP主:与山0v0",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 703610,
+      "original_comments": 3901
+    },
+    {
+      "title": "“烂大街的爱 不如妈妈炒的一盘菜 爱你老妈”",
+      "url": "https://www.bilibili.com/video/BV1vkkyz6EN4",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:70.3万 | 弹幕:391 | UP主:我爱吃派大星",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 702953,
+      "original_comments": 391
+    },
+    {
+      "title": "【独家】《灵笼:落子无悔》前瞻PV",
+      "url": "https://www.bilibili.com/video/BV11k1CzaEBZ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:56.9万 | 弹幕:1.1万 | UP主:灵笼",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 569287,
+      "original_comments": 10705
+    },
+    {
+      "title": "我确实拿这卡没办法【水无月菌】",
+      "url": "https://www.bilibili.com/video/BV156kYzVEqB",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:54.5万 | 弹幕:5234 | UP主:水无月菌",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 545044,
+      "original_comments": 5234
+    },
+    {
+      "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
+      "url": "https://www.bilibili.com/video/BV1hMkWzVEXW",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:43.6万 | 弹幕:496 | UP主:富贵平安yyy",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 435728,
+      "original_comments": 496
+    },
+    {
+      "title": "喂刚刚你有在偷看罢！2027年1月新番导视【泛式】",
+      "url": "https://www.bilibili.com/video/BV1VykYz6ETq",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:37.0万 | 弹幕:6251 | UP主:泛式",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 369753,
+      "original_comments": 6251
+    },
+    {
+      "title": "【战双帕弥什】「愿你生于明日」版本PV",
+      "url": "https://www.bilibili.com/video/BV1wg1CzsEAV",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:35.3万 | 弹幕:649 | UP主:战双帕弥什",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 352943,
+      "original_comments": 649
+    },
+    {
+      "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
+      "url": "https://www.bilibili.com/video/BV1GmkWz1EAQ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:19.0万 | 弹幕:392 | UP主:XS王棕棕",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 190063,
+      "original_comments": 392
+    },
+    {
+      "title": "《绝区零》爱若蜉蝣| 原创动画MV",
+      "url": "https://www.bilibili.com/video/BV12CkszME9G",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:15.0万 | 弹幕:50 | UP主:哈米伦的弄笛者",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 150449,
+      "original_comments": 50
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-56% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5700,
+      "original_comments": 0
+    },
+    {
+      "title": "007 First Light",
+      "url": "https://store.steampowered.com/app/3768760",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $35",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "url": "https://store.steampowered.com/app/3764200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-43% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4400,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "url": "https://store.steampowered.com/app/2138330",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "PRAGMATA",
+      "url": "https://store.steampowered.com/app/3357650",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-34% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3500,
+      "original_comments": 0
+    },
+    {
+      "title": "Dirt Town",
+      "url": "https://store.steampowered.com/app/5275590",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Dumpster Gang",
+      "url": "https://store.steampowered.com/app/2870790",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-15% | $8",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1600,
+      "original_comments": 0
+    },
+    {
+      "title": "HUNGER",
+      "url": "https://store.steampowered.com/app/1752080",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-10% | $36",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1100,
+      "original_comments": 0
+    },
+    {
+      "title": "Your Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 765,
+      "original_comments": 356
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 753,
+      "original_comments": 382
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 564,
+      "original_comments": 259
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 453,
+      "original_comments": 273
+    },
+    {
+      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 240,
+      "original_comments": 149
+    },
+    {
+      "title": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 237,
+      "original_comments": 110
+    },
+    {
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 231,
+      "original_comments": 105
+    },
+    {
+      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+      "url": "https://andonlabs.com/evals/mmm-bench",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 222,
+      "original_comments": 155
+    },
+    {
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 201,
+      "original_comments": 71
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 180,
+      "original_comments": 71
+    },
+    {
+      "title": "NSA, NIST, and post-quantum cryptography (2022)",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 175,
+      "original_comments": 19
+    },
+    {
+      "title": "Why not rewrite ESLint in Rust?",
+      "url": "https://github.com/eslint/eslint/discussions/21626",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 116,
+      "original_comments": 108
+    },
+    {
+      "title": "Website where an animated cat generates your password",
+      "url": "https://www.catpassword.com",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 109,
+      "original_comments": 39
+    },
+    {
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$60",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$399",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1049",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$99",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1059",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Making cement in seconds just needs a big microwave",
+      "url": "https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 81,
+      "original_comments": 40
+    },
+    {
+      "title": "OpenEMR Electronic Health Record Platform Under Siege",
+      "url": "https://www.vulncheck.com/blog/openemr-under-siege",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 67,
+      "original_comments": 10
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 594.9 📈+0.41(+0.07%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 10964,
+      "summary": "今日 594.9 | 📈 +0.41(+0.07%) | 最高 594.9 最低 593.99 | 连涨 4天 | 成交额 ¥64万 | 成交量 10964件 | 📈767 ➡5971 📉860"
+    }
+  ]
+}
