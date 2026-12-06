@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-06",
+  "commentary": "好家伙，今天这新闻单子一看，我差点以为打开方式错了。先说CSGO大盘，连涨五天，成交额61万，乍一看挺唬人，仔细一瞅——成交量一万六千件，合着一件均价三十七块钱？兄弟们，这不是大盘，这是菜市场早市啊，白菜都没这么撮堆卖的。饰品市场现在主打一个“气氛组”，涨得热闹，赚得寂寞，别问，问就是信仰充值。\n\n再说B站那俩爆款，一个《GTA：上海》三百多万播放，一个AI穿越回2008抓凶手两百多万。我发现现在网友的口味特别统一：要么想在上海当赛博法外狂徒，要么想回2008当土味神探。说白了，大家不是爱游戏也不是爱AI，是爱“日子还能重开一把”的幻觉。2026年的AI回去抓凶手？它先帮我把2008年没写完的暑假作业抓了吧。\n\n最后瞄一眼“杭州赘婿”一百多万播放，我只能说，当代年轻人的终极幻想已经从“阿姨我不想努力了”进化成“老婆我不想努力了”，还带KPI考核的。\n\n今日金句：**这届网友一边在CSGO里三十七块钱梭哈信仰，一边在B站幻想人生重开——现实里连赘婿都得卷，可见重开这事儿，AI都排不上号。**",
+  "news": [
+    {
+      "title": "《G T A : 上 海》",
+      "url": "https://www.bilibili.com/video/BV1VwkYzuEnY",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:304.5万 | 弹幕:1308 | UP主:册那队长",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3044674,
+      "original_comments": 1308
+    },
+    {
+      "title": "【独家】牧神记 第112集 陷阱",
+      "url": "https://www.bilibili.com/video/BV1B3kazVEEx",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:210.5万 | 弹幕:5926 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2104812,
+      "original_comments": 5926
+    },
+    {
+      "title": "带着2026年的AI穿越回2008，它能帮我抓到凶手吗",
+      "url": "https://www.bilibili.com/video/BV1hMkWzVEXW",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:208.8万 | 弹幕:1600 | UP主:富贵平安yyy",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2087960,
+      "original_comments": 1600
+    },
+    {
+      "title": "【独家】《灵笼:落子无悔》前瞻PV",
+      "url": "https://www.bilibili.com/video/BV11k1CzaEBZ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:190.1万 | 弹幕:2.9万 | UP主:灵笼",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1901105,
+      "original_comments": 29417
+    },
+    {
+      "title": "#手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么",
+      "url": "https://www.bilibili.com/video/BV1GmkWz1EAQ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:179.4万 | 弹幕:1401 | UP主:XS王棕棕",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1794249,
+      "original_comments": 1401
+    },
+    {
+      "title": "当山东话说唱遇到山东炒鸡——《勾芡的炒鸡》【新世代音乐人】",
+      "url": "https://www.bilibili.com/video/BV1nkCwzeE8W",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:151.9万 | 弹幕:268 | UP主:小思孩子啊",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1519493,
+      "original_comments": 268
+    },
+    {
+      "title": "盯着也能被偷光？小偷到底是怎么得手的？",
+      "url": "https://www.bilibili.com/video/BV12FCMz4EsD",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:140.9万 | 弹幕:2675 | UP主:亿点点不一样",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1409485,
+      "original_comments": 2675
+    },
+    {
+      "title": "男人减速带之深度清洁解压专场",
+      "url": "https://www.bilibili.com/video/BV1CkknzpE4t",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:127.0万 | 弹幕:613 | UP主:机械瑞克",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1269792,
+      "original_comments": 613
+    },
+    {
+      "title": "我发明了足以改变FPS历史的新式双拉技巧【Y轴双拉】",
+      "url": "https://www.bilibili.com/video/BV1uNkhzbEDv",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:119.6万 | 弹幕:390 | UP主:一只小查拉",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1195536,
+      "original_comments": 390
+    },
+    {
+      "title": "网络热传生物鉴定 第66期",
+      "url": "https://www.bilibili.com/video/BV1sF1rzWERJ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:119.5万 | 弹幕:9566 | UP主:无穷小亮的科普日常",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1194721,
+      "original_comments": 9566
+    },
+    {
+      "title": "杭州赘婿：天天伺候老婆，住豪宅、领月薪、吃喝不愁，他快乐吗？",
+      "url": "https://www.bilibili.com/video/BV1Q2kYzMEud",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:101.3万 | 弹幕:3682 | UP主:严肃的虾米",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1012609,
+      "original_comments": 3682
+    },
+    {
+      "title": "黄河为什么总改道？",
+      "url": "https://www.bilibili.com/video/BV1FNk8z6EGz",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:90.1万 | 弹幕:656 | UP主:好奇小番茄",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 900863,
+      "original_comments": 656
+    },
+    {
+      "title": "美 式 执 法",
+      "url": "https://www.bilibili.com/video/BV1XDCuz3EkG",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:55.1万 | 弹幕:2124 | UP主:徐大虾咯",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 550508,
+      "original_comments": 2124
+    },
+    {
+      "title": "新工作室搬迁首单！手搓全球限量版黄金 5090，结尾炸了！",
+      "url": "https://www.bilibili.com/video/BV1VyCTzBEsH",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:46.5万 | 弹幕:5829 | UP主:修电脑的张哥",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 464873,
+      "original_comments": 5829
+    },
+    {
+      "title": "多 动 症 王 子 2.0",
+      "url": "https://www.bilibili.com/video/BV1ZYCNzTEVn",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:43.7万 | 弹幕:594 | UP主:這麽熊",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 436865,
+      "original_comments": 594
+    },
+    {
+      "title": "人民的40K——奸奇篇",
+      "url": "https://www.bilibili.com/video/BV1bWCwz2ENy",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:41.8万 | 弹幕:485 | UP主:空气Tair",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 418169,
+      "original_comments": 485
+    },
+    {
+      "title": "【剧情】洛基 第一季（2021）01【汤姆·希德勒斯顿 / 索菲娅·迪·马蒂诺】",
+      "url": "https://www.bilibili.com/video/BV1cm18zQEHL",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:32.4万 | 弹幕:2831 | UP主:迷影社",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 323573,
+      "original_comments": 2831
+    },
+    {
+      "title": "大牙|| 肖四马原分析题精讲带背，一听你就会！",
+      "url": "https://www.bilibili.com/video/BV1vHCMzGE8P",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:31.8万 | 弹幕:1.3万 | UP主:大牙考研",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 318176,
+      "original_comments": 12565
+    },
+    {
+      "title": "最废命的行业 捕蟹人！月薪10万美金 却没人敢干《恶海捕蟹记》",
+      "url": "https://www.bilibili.com/video/BV1XbCMzqEp5",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:26.8万 | 弹幕:3309 | UP主:沫子瞪片",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 267986,
+      "original_comments": 3309
+    },
+    {
+      "title": "【STN快报第8.5季30】R星变软了",
+      "url": "https://www.bilibili.com/video/BV1MFCgzKEcs",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:15.5万 | 弹幕:2102 | UP主:STN工作室",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 154948,
+      "original_comments": 2102
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-56% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5700,
+      "original_comments": 0
+    },
+    {
+      "title": "007 First Light",
+      "url": "https://store.steampowered.com/app/3768760",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $35",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "url": "https://store.steampowered.com/app/3764200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-43% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4400,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "url": "https://store.steampowered.com/app/2138330",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "PRAGMATA",
+      "url": "https://store.steampowered.com/app/3357650",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-34% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3500,
+      "original_comments": 0
+    },
+    {
+      "title": "Dirt Town",
+      "url": "https://store.steampowered.com/app/5275590",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "SCRAPSCRAP",
+      "url": "https://store.steampowered.com/app/5279840",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $6",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1197,
+      "original_comments": 791
+    },
+    {
+      "title": "HUNGER",
+      "url": "https://store.steampowered.com/app/1752080",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-10% | $36",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1100,
+      "original_comments": 0
+    },
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 465,
+      "original_comments": 156
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 456,
+      "original_comments": 144
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 415,
+      "original_comments": 97
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 379,
+      "original_comments": 322
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 345,
+      "original_comments": 109
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 332,
+      "original_comments": 103
+    },
+    {
+      "title": "Snakes can cartwheel, hilarious new slow-motion footage shows",
+      "url": "https://www.sciencefocus.com/news/snakes-cartwheel-footage",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 332,
+      "original_comments": 60
+    },
+    {
+      "title": "Local models are good enough now",
+      "url": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 293,
+      "original_comments": 229
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 291,
+      "original_comments": 110
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 275,
+      "original_comments": 102
+    },
+    {
+      "title": "LLM UI Smells and How to Avoid Them",
+      "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 239,
+      "original_comments": 113
+    },
+    {
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 229,
+      "original_comments": 78
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 224,
+      "original_comments": 108
+    },
+    {
+      "title": "How Hot Are Mitochondria?",
+      "url": "https://matthewleighton.substack.com/p/how-hot-are-mitochondria",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 181,
+      "original_comments": 48
+    },
+    {
+      "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
+      "url": "https://www.youtube.com/watch?v=-1AajkwngqM",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 177,
+      "original_comments": 60
+    },
+    {
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 175,
+      "original_comments": 46
+    },
+    {
+      "title": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 172,
+      "original_comments": 23
+    },
+    {
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 154,
+      "original_comments": 20
+    },
+    {
+      "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off ONE DAY",
+      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 114,
+      "original_comments": 46
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 612.64 📈+2.17(+0.36%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 16633,
+      "summary": "今日 612.64 | 📈 +2.17(+0.36%) | 最高 612.64 最低 610.51 | 连涨 5天 | 成交额 ¥61万 | 成交量 16633件 | 📈996 ➡5903 📉699"
+    }
+  ]
+}
