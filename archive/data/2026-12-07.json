@@ -1,0 +1,745 @@
+{
+  "date": "2026-12-07",
+  "commentary": "好家伙，今天这新闻看得我血压跟英伟达股价似的，一个往下跌一个往上涨，刺激。先说黄仁勋这事儿，走私芯片、财报延期、还扯出个间谍绯闻，这剧本编剧都不敢写，老黄这是把“皮衣刀客”演成“谍战男主”了？英伟达的内部控制要是真漏成筛子，那股价跌得不冤，投资者买的不是芯片股，是盲盒股啊。\n\n再看马斯克，特斯拉和SpaceX的超级合并说黄就黄，老马最近是合并上瘾又戒断反应？一会儿要组党，一会儿要合体，建议他先跟自己的推特账号合并一下，省得天天发癫。不过对比LG新能源被勒索软件干到全球停产，马斯克这算小打小闹——韩国人这回是真·电池没电了，全球供应链给你表演一个当场躺平，网络安全这玩意儿，平时不烧香，出事就火葬场。\n\n最后提一嘴腾讯混元解了65道数学开放题，挺好，但评论区肯定有人问：能帮我算算房贷不？技术再牛，落地到老百姓手里才算数。\n\n**今日金句：大佬们忙着合并、走私和停产，只有数学题在老老实实被解开——这世界果然是越正经的事越没流量。**",
+  "news": [
+    {
+      "title": "英伟达股价续跌：黄仁勋丑闻致财报延期",
+      "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "英伟达因黄仁勋相关丑闻发现财务报告内部控制存在重大缺陷，财报被迫延期，股价进一步下跌。",
+      "categories": [
+        "财经",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "黄仁勋参议院听证会承认AI芯片走私中国",
+      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 9,
+      "summary": "英伟达CEO黄仁勋在参议院听证会上遭严厉质询，承认AI芯片被走私至中国，并涉及与疑似中国间谍的绯闻及国家安全问题。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "OpenAI与Anthropic发现安全漏洞触发美国加密警告",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 9,
+      "summary": "OpenAI和Anthropic称其AI模型发现安全系统弱点并向美国国家安全局披露，由此引发美国官方加密警告。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "以色列反对派领袖艾森科特谈判组阁欲取代内塔尼亚胡",
+      "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "以色列前国防部长艾森科特与内塔尼亚胡前联盟伙伴谈判数周，议会须在七天内对其新政府进行信任投票。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "特斯拉与SpaceX宣布终止超级合并谈判",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "马斯克旗下特斯拉与SpaceX叫停了备受关注的超级合并谈判，该合并本将成为史上最大规模并购之一。",
+      "categories": [
+        "财经",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "LG新能源遭勒索软件攻击全球停产",
+      "url": "https://www.solidot.org/story?sid=86098",
+      "source": "Solidot",
+      "score": 9,
+      "summary": "韩国电池制造商LG新能源12月6日遭网络攻击后关闭网络系统，暂停全球所有生产设施，复产时间待定，韩企全球停产实属罕见。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "腾讯混元Hy4开放权重模型攻克65道数学开放问题",
+      "url": "https://www.solidot.org/story?sid=86095",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "腾讯称其开放权重模型混元Hy4解决了65道数学开放问题并公布原始思维链轨迹，强调成果不依赖闭源内部模型。",
+      "categories": [
+        "科技",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Anthropic投资人警告AI或致人类灭绝",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "Skype联合创始人、Anthropic投资人Jaan Tallinn警告若政府不采取行动，未来几年内可能发生人类灭绝。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "失踪12年马航MH370搜寻工作重启",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "马航MH370失踪12年后搜寻重启，由美国海洋勘探公司Ocean Infinity主导，机上239人家属仍抱希望。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "印度欲成芯片强国面临多重障碍",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "尽管政府大力推动，专家认为印度要追赶台湾或韩国在芯片制造上的领先地位仍需时日。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "纽约地铁华裔厨师梁杰才遇害案三名青少年被起诉",
+      "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "纽约地铁站台华裔移民厨师梁杰才遭殴打致死，三名青少年被控相关罪名，案件引发对华人处境的关注。",
+      "categories": [
+        "社会",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "科技巨头与国王会面后同意AI开发十项原则",
+      "url": "https://www.bbc.co.uk/news/articles/cq4gnw481y3mo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "科技领袖与英国国王会面后达成《邓弗里斯宫原则》，聚焦负责任和以人为本的AI发展十项规则。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "研究显示AI订阅服务用户留存率偏低",
+      "url": "https://www.solidot.org/story?sid=86103",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "哈佛商学院团队分析1.74亿消费者、1140亿笔交易数据，发现生成式AI订阅服务的用户留存率较低。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "考古学家声称发现亚历山大大帝陵墓",
+      "url": "https://www.solidot.org/story?sid=86090",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "一考古团队称在埃及亚历山大港发现亚历山大大帝皇家陵墓建筑群Soma的一部分，其他学者及埃及文物部持谨慎态度。",
+      "categories": [
+        "科学",
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Windows XP默认壁纸《Bliss》摄影师去世",
+      "url": "https://www.solidot.org/story?sid=86094",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "史上观看次数最多的照片、Windows XP默认桌面《Bliss》摄影师Chuck O'Rear因癌症去世，享年84岁。",
+      "categories": [
+        "科技",
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "长三角多地刷新12月最高气温纪录",
+      "url": "https://www.solidot.org/story?sid=86092",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "浙江40个县市区创下当地12月最高气温纪录，安吉达30摄氏度，松阳次日以31.7摄氏度再破全省纪录。",
+      "categories": [
+        "社会",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "欧空局寻求启动自主载人航天计划",
+      "url": "https://www.solidot.org/story?sid=86091",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "ESA将于12月15日召集23个成员国部长，寻求批准重新分配1亿欧元用于欧洲自主载人航天器研究及早期技术开发。",
+      "categories": [
+        "科学",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "比利时女杀人犯与女儿换装越狱",
+      "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "因2019年谋杀前夫被判30年的Jessica Lancini在布鲁塞尔附近监狱与女儿互换衣服后逃脱。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "德国“白虎”网络猎手被判九年多",
+      "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "德国被告涉嫌多项网络犯罪，包括直播胁迫13岁少年自杀，被判处九年以上监禁。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "尼日利亚在42天监测期后宣布消灭埃博拉",
+      "url": "https://www.bbc.co.uk/news/articles/c8e39dwndrelo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "尼日利亚唯一确诊病例为一名随瑞士外交官丈夫旅行的42岁乌干达女性，42天监测期后宣布无埃博拉。",
+      "categories": [
+        "国际",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "美军称霍尔木兹附近被击落战机系友军误伤",
+      "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "一架F-16战机在霍尔木兹附近被另一架美军飞机误击，飞行员弹射后由无人艇救起。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "白宫动用3亿美元和解资金用于特朗普华盛顿项目",
+      "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "副总统万斯称资金用于“造福”美国人民，但专家质疑该做法的合法性。",
+      "categories": [
+        "国际",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "华尔街启动每日23小时交易",
+      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "亚洲主要金融中心投资者现可在本地工作时间更便利地交易美股，覆盖纳斯达克等五家美国交易所。",
+      "categories": [
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "更多廉航倒闭恐推高机票价格",
+      "url": "https://www.bbc.co.uk/news/articles/cklyew7pg22go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "中东冲突引发燃油成本持续大幅上涨，航空公司承压，业界警告更多廉价航空倒闭将推高票价。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国政府要求游戏公司加强保护儿童免受开箱危害",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xjre6jeno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 7,
+      "summary": "英国政府称与游戏公司的协议未奏效，要求加大力度保护儿童免受 loot box 影响，但未推进立法。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国商务大臣警告勿立法放缓AI发展",
+      "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "Jonathan Reynolds表示阻止AI行业进步将使英国无法获得新模型，反对以立法拖慢AI发展。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "古腾堡项目下线两周后重新上线",
+      "url": "https://www.solidot.org/story?sid=86101",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "黑客利用已故CEO凭据在热门书籍页面植入色情链接，历史最悠久的数字图书馆古腾堡项目下线逾两周后恢复。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "LibreOffice周均下载量逾百万",
+      "url": "https://www.solidot.org/story?sid=86100",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "LibreOffice 26.8发布后下载量激增，基金会认为各国正通过拥抱开源软件和数字主权减少对美国公司的依赖。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "TeamViewer客户端存在严重漏洞链",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "安全研究人员披露TeamViewer客户端中的严重漏洞利用链，可能影响大量远程控制用户。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 491,
+      "original_comments": 129
+    },
+    {
+      "title": "21年历史的Linux内核漏洞可绕过防火墙",
+      "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "自4.11版本起存在的Linux内核漏洞允许非特权用户通过构造IPv6数据包劫持TCP端口并绕过防火墙。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 8,
+      "original_comments": 1
+    },
+    {
+      "title": "日本考虑上调高度专门职在留资格收入门槛",
+      "url": "https://www.solidot.org/story?sid=86105",
+      "source": "Solidot",
+      "score": 6,
+      "summary": "日本拟提高面向专业技术外国人的“高度专门职”在留资格门槛，技术类和经营类目前要求最低年收入300万日元。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "研究：巨细胞病毒感染后终生留在大脑",
+      "url": "https://www.solidot.org/story?sid=86104",
+      "source": "Solidot",
+      "score": 6,
+      "summary": "《Nature Neuroscience》小鼠研究显示，休眠状态的巨细胞病毒仍可能导致神经损伤，美国50%-80%成年人携带该病毒。",
+      "categories": [
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Wireshark 5.0发布",
+      "url": "https://www.solidot.org/story?sid=86102",
+      "source": "Solidot",
+      "score": 6,
+      "summary": "开源抓包工具Wireshark发布v5.0，新增记录数据包本地进程、HTTP/3重组解压、字段频率统计及外观自定义等功能。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "FreeCAD 26.3发布并改为每年三版",
+      "url": "https://www.solidot.org/story?sid=86096",
+      "source": "Solidot",
+      "score": 6,
+      "summary": "FreeCAD采用新发布方案，每年发布三个版本，26.3支持多文档同时编辑及独立撤销重做记录。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "巴黎圣母院新彩绘玻璃窗揭幕",
+      "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 6,
+      "summary": "新彩绘玻璃窗替换了1860年代旧窗，后者在2019年大火中未受损，新窗正式亮相巴黎圣母院。",
+      "categories": [
+        "国际",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "最后一批二战纳瓦霍密码员之一去世",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 6,
+      "summary": "Thomas Begay是数百名用纳瓦霍语编制日军无法破译密码的纳瓦霍人之一，近日辞世。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "南非前足球明星在约翰内斯堡遇害",
+      "url": "https://www.bbc.co.uk/news/articles/ckg5r44qr111o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 6,
+      "summary": "前南非足球明星Mngomeni在约翰内斯堡被发现遇害，其妻子因无法联系到他而报警。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "两名英国男子在迪拜监狱服刑18年后获释",
+      "url": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 6,
+      "summary": "Ryan Cornelius和Charles Ridley 2018年已服满10年刑期，但阿联酋当局延长拘留，近日终获自由。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "曼城财务违规案958页判决书细节曝光",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 6,
+      "summary": "独立委员会就曼城财务违规作出958页判决，BBC体育梳理了其中的关键人物与核心细节。",
+      "categories": [
+        "财经",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Gemini 4 Live与实时翻译上线",
+      "url": "https://www.producthunt.com/products/gemini-6",
+      "source": "Product Hunt",
+      "score": 6,
+      "summary": "Product Hunt上线Gemini 4 Live及Live Translate，提供更快的实时语音AI和70多种语言的语音翻译。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "OpenPencil：开源可自托管的Figma兼容设计工具",
+      "url": "https://www.producthunt.com/products/openpencil-2",
+      "source": "Product Hunt",
+      "score": 6,
+      "summary": "OpenPencil是一款开源、可自托管的Figma兼容设计工作区，主打设计文件互操作与数据自主。",
+      "categories": [
+        "产品",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "SubQ Savant：面向长文档与代码的400万token推理模型",
+      "url": "https://www.producthunt.com/products/subq-savant",
+      "source": "Product Hunt",
+      "score": 6,
+      "summary": "SubQ Savant推出支持400万token上下文的推理模型，专为超长文档和代码处理场景设计。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "《无限速》首曝PV与实机演示",
+      "url": "https://www.bilibili.com/video/BV1eh1oz7ETt",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "《无限速》官方发布首支PV和实机演示“飞驰！极光坠落之前”，B站播放量达265万。",
+      "categories": [
+        "娱乐",
+        "趣闻"
+      ],
+      "original_score": 2653406,
+      "original_comments": 2904
+    },
+    {
+      "title": "纪录片揭秘最危险职业捕蟹人：月薪10万美元无人敢干",
+      "url": "https://www.bilibili.com/video/BV1XbCMzqEp5",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "B站视频《恶海捕蟹记》讲述月薪10万美元却极少人敢从事的捕蟹行业，播放量超162万。",
+      "categories": [
+        "趣闻",
+        "社会"
+      ],
+      "original_score": 1624495,
+      "original_comments": 7789
+    },
+    {
+      "title": "生啃牛睾丸、活蟑螂当蛋白棒：奇葩增肌法引热议",
+      "url": "https://www.bilibili.com/video/BV1drCTzzEzk",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "UP主克里斯丧钟盘点生啃牛睾丸增肌、活蟑螂当蛋白棒等极端健身饮食，并提及祖先牌补剂致细菌感染。",
+      "categories": [
+        "趣闻",
+        "社会"
+      ],
+      "original_score": 2177926,
+      "original_comments": 581
+    },
+    {
+      "title": "二十年前儿童饮料广告暗藏玄机",
+      "url": "https://www.bilibili.com/video/BV1k5kSzNEyh",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "UP主某幻君挖掘二十年前儿童饮料广告背后的隐藏故事，播放量超135万。",
+      "categories": [
+        "趣闻",
+        "娱乐"
+      ],
+      "original_score": 1357325,
+      "original_comments": 2544
+    },
+    {
+      "title": "试吃联合国维和部队作战口粮",
+      "url": "https://www.bilibili.com/video/BV1YqCGzmEww",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "UP主杀心成焚酱开箱试吃联合国维和部队作战口粮，引发观众对军粮口味的好奇。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 771313,
+      "original_comments": 2553
+    },
+    {
+      "title": "星光盛典“亿数成分”爆表，鸿蒙生态科技春晚",
+      "url": "https://www.bilibili.com/video/BV135C3zyEzc",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "短的发布会解读星光盛典，称其“亿数成分”爆表，拉开鸿蒙生态新序幕。",
+      "categories": [
+        "科技",
+        "趣闻"
+      ],
+      "original_score": 538370,
+      "original_comments": 542
+    },
+    {
+      "title": "Opaline：为Claude Code等提供本地分析",
+      "url": "https://www.producthunt.com/products/rudel",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "Product Hunt新品Opaline为Claude Code、Codex和Antigravity提供本地化分析功能。",
+      "categories": [
+        "产品",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Cruise：从工单到已审PR的开源软件工厂",
+      "url": "https://www.producthunt.com/products/cruise-2",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "开源项目Cruise定位为软件工厂，可自动将工单转化为经过审查的拉取请求。",
+      "categories": [
+        "产品",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Dimble：macOS 27的另类菜单栏管理器",
+      "url": "https://www.producthunt.com/products/dimble",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "Dimble是一款面向macOS 27的差异化菜单栏管理工具，主打简洁与个性化。",
+      "categories": [
+        "产品",
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Materia-UI：最终幻想VII风格UI组件库",
+      "url": "https://www.materia-ui.com/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "开发者推出Materia-UI，一套致敬《最终幻想VII》视觉风格的UI组件库，在Hacker News引发讨论。",
+      "categories": [
+        "产品",
+        "趣闻"
+      ],
+      "original_score": 660,
+      "original_comments": 133
+    },
+    {
+      "title": "Android 17在浏览器标签页中运行",
+      "url": "https://wasmdroid.dev/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "开发者通过WebAssembly将Android 17编译运行于Linux浏览器标签页中，展示unkernel技术。",
+      "categories": [
+        "科技",
+        "趣闻"
+      ],
+      "original_score": 282,
+      "original_comments": 57
+    },
+    {
+      "title": "无网络也能上网：LoRa助力偏远高山小屋",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "项目展示如何用LoRa无线技术在无网络的阿尔卑斯高山小屋实现通信，引发Hacker News热议。",
+      "categories": [
+        "科技",
+        "趣闻"
+      ],
+      "original_score": 451,
+      "original_comments": 159
+    },
+    {
+      "title": "邓紫棋《任天堂》MV官方4K版发布",
+      "url": "https://www.bilibili.com/video/BV1W3CGziEyk",
+      "source": "B站热门",
+      "score": 4,
+      "summary": "邓紫棋发布《任天堂》官方4K超清MV，B站播放量近30万，弹幕超1800条。",
+      "categories": [
+        "娱乐",
+        "趣闻"
+      ],
+      "original_score": 294754,
+      "original_comments": 1826
+    },
+    {
+      "title": "测测你的大脑能不能反转箭头",
+      "url": "https://s.weibo.com/weibo?q=%E6%B5%8B%E6%B5%8B%E4%BD%A0%E7%9A%84%E5%A4%A7%E8%84%91%E8%83%BD%E4%B8%8D%E8%83%BD%E5%8F%8D%E8%BD%AC%E7%AE%AD%E5%A4%B4&t=31",
+      "source": "微博热搜",
+      "score": 4,
+      "summary": "微博热门话题“测测你的大脑能不能反转箭头”引发网友参与视觉认知小测试。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "喝有糖可乐的才是真赢家",
+      "url": "https://s.weibo.com/weibo?q=%E5%96%9D%E6%9C%89%E7%B3%96%E5%8F%AF%E4%B9%90%E7%9A%84%E6%89%8D%E6%98%AF%E7%9C%9F%E8%B5%A2%E5%AE%B6&t=31",
+      "source": "微博热搜",
+      "score": 4,
+      "summary": "微博话题“喝有糖可乐的才是真赢家”引发关于无糖与有糖可乐口味之争的讨论。",
+      "categories": [
+        "趣闻",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 631.03 📈+3(+0.48%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 226616,
+      "summary": "今日 631.03 | 📈 +3(+0.48%) | 最高 631.04 最低 627.56 | 连涨 6天 | 成交额 ¥1055万 | 成交量 226616件 | 📈1832 ➡3597 📉2169"
+    }
+  ]
+}
