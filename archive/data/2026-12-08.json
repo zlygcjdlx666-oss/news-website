@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-08",
+  "commentary": "今天这新闻单子一看，我差点以为手机拿反了。CSGO大盘连涨七天，成交额六百多万，饰品市场比A股有韧性多了——人家打游戏的是真金白银在护盘，某些基金经理看了得脸红。不过我得泼盆冷水：连涨七天最危险，饰品这东西，涨的时候叫“数字资产”，跌的时候叫“电子骨灰盒”，别到时候对着一仓库皮肤喊“还我血汗钱”。\n\nB站这边，《无限大》586万播放，网易《阴阳师》CG也来凑热闹，二次元厂商卷得跟过年似的。但真正让我破防的是“麻了英国想公投入欧”——135万播放，弹幕全是看乐子的。当年脱欧喊得震天响，现在想回去？欧盟：你当这是菜市场啊，想走就走想回就回？英国人这波操作，属于分手后发现前任做饭好吃，又想复合还不想道歉。\n\n今日金句：饰品连涨别上头，英国回头别当真——这年头，最贵的不是皮肤，是后悔药。",
+  "news": [
+    {
+      "title": "《无限大》游戏内容介绍",
+      "url": "https://www.bilibili.com/video/BV1QWkXzdEAe",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:586.7万 | 弹幕:1.6万 | UP主:无限大",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5867359,
+      "original_comments": 16104
+    },
+    {
+      "title": "《归环》「再日谈测试」招募实机PV",
+      "url": "https://www.bilibili.com/video/BV1gE1Wz7EwV",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:324.5万 | 弹幕:7506 | UP主:归环",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3245424,
+      "original_comments": 7506
+    },
+    {
+      "title": "《阴阳师》刻世命CG丨命局无归（CV：小野友树）",
+      "url": "https://www.bilibili.com/video/BV11hkDzGEZG",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:136.4万 | 弹幕:764 | UP主:网易阴阳师手游",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1364259,
+      "original_comments": 764
+    },
+    {
+      "title": "麻了英国想公投入欧",
+      "url": "https://www.bilibili.com/video/BV1JMkRzyEjW",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:135.6万 | 弹幕:8131 | UP主:燕三嘤嘤嘤",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1356300,
+      "original_comments": 8131
+    },
+    {
+      "title": "这个建筑花了我生命中的7秒",
+      "url": "https://www.bilibili.com/video/BV1W3kSzTE4c",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:118.2万 | 弹幕:209 | UP主:Go1denApple",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1181842,
+      "original_comments": 209
+    },
+    {
+      "title": "真实还原某些mean姐",
+      "url": "https://www.bilibili.com/video/BV1wdkmzbENz",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:117.0万 | 弹幕:465 | UP主:Jessica沙掌柜奢包",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1169529,
+      "original_comments": 465
+    },
+    {
+      "title": "香菇滑鸡焖饭！巨好吃，滑嫩q弹～又简单(〃'▽'〃)",
+      "url": "https://www.bilibili.com/video/BV1jxkSzoEf1",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:108.3万 | 弹幕:290 | UP主:丽丽教做菜-",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1083250,
+      "original_comments": 290
+    },
+    {
+      "title": "用一台电脑开网吧！32人一机大挑战！",
+      "url": "https://www.bilibili.com/video/BV1rXkfzFE9K",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:90.6万 | 弹幕:5281 | UP主:极客湾Geekerwan",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 906219,
+      "original_comments": 5281
+    },
+    {
+      "title": "好朋友见面来一段这个，真是通透啊~",
+      "url": "https://www.bilibili.com/video/BV1nHkQzMES4",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:80.0万 | 弹幕:124 | UP主:颀三73",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 800362,
+      "original_comments": 124
+    },
+    {
+      "title": "【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？",
+      "url": "https://www.bilibili.com/video/BV1WGkSziEtC",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:72.1万 | 弹幕:300 | UP主:宁兴ag",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 721444,
+      "original_comments": 300
+    },
+    {
+      "title": "“原来十几年前的动画，就说过纯爱是无敌的！”",
+      "url": "https://www.bilibili.com/video/BV1EKkXzME6W",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:68.0万 | 弹幕:471 | UP主:向明燃剪",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 679684,
+      "original_comments": 471
+    },
+    {
+      "title": "《癫佬外传2》季终【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1n8kdzEEZk",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:65.8万 | 弹幕:565 | UP主:阿猫阿狗AIGC",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 658346,
+      "original_comments": 565
+    },
+    {
+      "title": "生活不会善待普通人，但是我们可以善待每一份辛苦",
+      "url": "https://www.bilibili.com/video/BV1JFkDzeES7",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:57.9万 | 弹幕:998 | UP主:疯狂路人甲呀",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 579427,
+      "original_comments": 998
+    },
+    {
+      "title": "【独家稿件】航展上的国际法冷知识",
+      "url": "https://www.bilibili.com/video/BV1pWk9zyEp9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:57.7万 | 弹幕:1484 | UP主:小Q不是导盲犬",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 576961,
+      "original_comments": 1484
+    },
+    {
+      "title": "【纪录片】蓝色星球 第三季 06 未来海洋",
+      "url": "https://www.bilibili.com/video/BV1x3CAzyEcH",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:54.6万 | 弹幕:181 | UP主:哔哩哔哩纪录片",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 546202,
+      "original_comments": 181
+    },
+    {
+      "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
+      "url": "https://www.bilibili.com/video/BV1YvkSzDENs",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:52.8万 | 弹幕:708 | UP主:至冬zhidong",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 528394,
+      "original_comments": 708
+    },
+    {
+      "title": "《原神》特别公益行动纪录短片-「信」",
+      "url": "https://www.bilibili.com/video/BV1vjkXzhEKC",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:43.3万 | 弹幕:1195 | UP主:原神",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 432811,
+      "original_comments": 1195
+    },
+    {
+      "title": "行吧",
+      "url": "https://www.bilibili.com/video/BV1TACczGEoD",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:42.7万 | 弹幕:368 | UP主:俊俊和朗朗",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 427395,
+      "original_comments": 368
+    },
+    {
+      "title": "开局出兵，吃水果回血！这就是维京人从黑暗时代开始的黑暗战术！【帝国时代4】",
+      "url": "https://www.bilibili.com/video/BV1NuCczMEnh",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:36.0万 | 弹幕:1858 | UP主:DarkCarrot",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 360198,
+      "original_comments": 1858
+    },
+    {
+      "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
+      "url": "https://www.bilibili.com/video/BV1XRCFzmEkj",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:22.5万 | 弹幕:2529 | UP主:小小佐仓千代",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 225236,
+      "original_comments": 2529
+    },
+    {
+      "title": "Warhammer 40,000: Rogue Trader",
+      "url": "https://store.steampowered.com/app/2186680",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $12",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Red Dead Redemption",
+      "url": "https://store.steampowered.com/app/2668510",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-60% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6100,
+      "original_comments": 0
+    },
+    {
+      "title": "Marathon",
+      "url": "https://store.steampowered.com/app/3065800",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Project Zomboid",
+      "url": "https://store.steampowered.com/app/108600",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "Dirt Town",
+      "url": "https://store.steampowered.com/app/5275590",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "TROLLHEIM: GNOMES",
+      "url": "https://store.steampowered.com/app/4139890",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1279,
+      "original_comments": 207
+    },
+    {
+      "title": "Guns of Eschaton",
+      "url": "https://store.steampowered.com/app/3734220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-10% | $45",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1100,
+      "original_comments": 0
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 746,
+      "original_comments": 168
+    },
+    {
+      "title": "Security Update Regarding HashiCorp CI Systems",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 707,
+      "original_comments": 303
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "url": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 670,
+      "original_comments": 638
+    },
+    {
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 529,
+      "original_comments": 265
+    },
+    {
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 433,
+      "original_comments": 320
+    },
+    {
+      "title": "Ask HN: I'm burned out",
+      "url": "https://news.ycombinator.com/item?id=50808749",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 397,
+      "original_comments": 214
+    },
+    {
+      "title": "The EU is sneaking Chat Control mass surveillance through the backdoor",
+      "url": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 312,
+      "original_comments": 148
+    },
+    {
+      "title": "'War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 278,
+      "original_comments": 196
+    },
+    {
+      "title": "Updates to R2 Pricing in 2027",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 169,
+      "original_comments": 79
+    },
+    {
+      "title": "State of AI 2026 by OpenRouter",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 145,
+      "original_comments": 51
+    },
+    {
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 135,
+      "original_comments": 22
+    },
+    {
+      "title": "Australia Post hacked, data of 5M customers accessed",
+      "url": "https://www.nine.com.au/australia-news/australia-post-hack-cyber-security-incident-5-million-customers-20261208-p61kve.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 132,
+      "original_comments": 66
+    },
+    {
+      "title": "Frank Miller, Comic Book Titan, Dies at 69",
+      "url": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 126,
+      "original_comments": 40
+    },
+    {
+      "title": "Local LLM Development is here?",
+      "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 121,
+      "original_comments": 163
+    },
+    {
+      "title": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$99",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1049",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$399",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Drunken Goddess Reflux",
+      "url": "https://store.steampowered.com/app/4150720",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$5",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1059",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$60",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Warhammer 40,000: Darktide - Sisters Novitiate Class Deluxe Edition",
+      "url": "https://store.steampowered.com/app/5026150",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$19",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 651.11 📈+1.58(+0.24%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 154982,
+      "summary": "今日 651.11 | 📈 +1.58(+0.24%) | 最高 651.51 最低 649.58 | 连涨 7天 | 成交额 ¥676万 | 成交量 154982件 | 📈1613 ➡4432 📉1553"
+    }
+  ]
+}
