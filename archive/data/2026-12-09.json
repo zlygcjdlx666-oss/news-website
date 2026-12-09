@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-09",
+  "commentary": "今天这新闻单子一看，我血压和笑点齐飞。先说B站那俩AI整活——《流浪地球3》\"蚂蚁\"片段弹幕1.6万，郭帆团队自己下场玩梗，这是把预告片拍成了\"催更连续剧\"；转头沈腾演斯内普，250万播放，魔法世界愣是被开心麻花腌入味了。AI现在不是工具，是全民导演，质量参差但架不住热闹，我倒觉得挺好，起码比某些流水线烂片有诚意。\n\n但真正让我坐直的是那条\"全南罐车偷排\"——165万播放，废液从广东拉到江西，直接倒进村旁河里。这哪是偷排，这是跨省投毒！绿水青山喊了多少年，还有人拿农村当垃圾桶，罚酒三杯可不够，得让排污的肉疼到记住。对比之下，CSGO大盘跌0.16%成交957万，玩家该开箱开箱，该骂娘骂娘，虚拟经济的悲欢和现实污染放一块，讽刺得像段子。\n\n最后提一嘴麻枝准的悼念视频，93万播放，评论区估计哭成海。好作品有人记，烂事有人查，这世界还算有救。\n\n今日金句：**AI能生成霍格沃茨，但生成不了干净的河——有些东西，得靠人真刀真枪去管。**",
+  "news": [
+    {
+      "title": "沈腾·斯内普在霍格沃茨的第一堂课",
+      "url": "https://www.bilibili.com/video/BV1uPCvzzEGC",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:250.4万 | 弹幕:3379 | UP主:岩罗Crv",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2503619,
+      "original_comments": 3379
+    },
+    {
+      "title": "【自制ai动画】聊斋系列之《陆判》（上）",
+      "url": "https://www.bilibili.com/video/BV15ikQzZET6",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:204.5万 | 弹幕:3557 | UP主:古卷残灯",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2045432,
+      "original_comments": 3557
+    },
+    {
+      "title": "全南罐车偷排调查：从广东到江西，废液进了村旁的河，绿水青山不该这样被毁",
+      "url": "https://www.bilibili.com/video/BV1SqkfzgELV",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:165.9万 | 弹幕:2273 | UP主:渔猎齐哥",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1658641,
+      "original_comments": 2273
+    },
+    {
+      "title": "【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！",
+      "url": "https://www.bilibili.com/video/BV16XChzJEDN",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:164.1万 | 弹幕:1.6万 | UP主:电影流浪地球",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1641377,
+      "original_comments": 16320
+    },
+    {
+      "title": "《原神》达妮卡角色PV——「冰锋海」",
+      "url": "https://www.bilibili.com/video/BV1sgCczqEZx",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:144.1万 | 弹幕:8277 | UP主:原神",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1440806,
+      "original_comments": 8277
+    },
+    {
+      "title": "被困在失去她的那一天，《她死在分手那天》如果注定要分别，那我们为何要相遇？【B站AI影视片场】",
+      "url": "https://www.bilibili.com/video/BV1YvkSzDENs",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:136.4万 | 弹幕:1970 | UP主:至冬zhidong",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1363628,
+      "original_comments": 1970
+    },
+    {
+      "title": "什么？宗门师兄师姐为守护小师妹，全国各地飞来开启最强形态",
+      "url": "https://www.bilibili.com/video/BV1NNkfzPEdi",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:136.0万 | 弹幕:1441 | UP主:良田田田",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1360478,
+      "original_comments": 1441
+    },
+    {
+      "title": "去了一趟杭州。",
+      "url": "https://www.bilibili.com/video/BV1BUCiztE9z",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:115.8万 | 弹幕:8704 | UP主:影视飓风",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1158374,
+      "original_comments": 8704
+    },
+    {
+      "title": "《宇宙级运动员》",
+      "url": "https://www.bilibili.com/video/BV1SqCYzMEZN",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:107.5万 | 弹幕:704 | UP主:伤心欲茄222",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1075052,
+      "original_comments": 704
+    },
+    {
+      "title": "穿越火线×电影《欢迎来龙餐馆》官方正版联动丨好好CF，好好吃饭！",
+      "url": "https://www.bilibili.com/video/BV1iUCFzQEcc",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:95.9万 | 弹幕:132 | UP主:穿越火线",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 958981,
+      "original_comments": 132
+    },
+    {
+      "title": "天妒英才！日本音乐制作人麻枝准生涯十曲全回顾，享年51岁！（谨以此视频悼念这位把「爱」与「羁绊」带给我们的伟大音乐人）",
+      "url": "https://www.bilibili.com/video/BV1XRCFzmEkj",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:93.5万 | 弹幕:1.1万 | UP主:小小佐仓千代",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 935374,
+      "original_comments": 10856
+    },
+    {
+      "title": "MJ宇宙校园扎啤灭建国整上加攻速的了【全民AI制作人】",
+      "url": "https://www.bilibili.com/video/BV16XCbzrEVr",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:93.1万 | 弹幕:1722 | UP主:MJ宇宙校园",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 930790,
+      "original_comments": 1722
+    },
+    {
+      "title": "谁是2026年最烂的电影？爆笑盘点年度十大烂片！烂出精彩烂出水平！",
+      "url": "https://www.bilibili.com/video/BV1ytCazxEon",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:79.1万 | 弹幕:4421 | UP主:三代鹿人",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 791380,
+      "original_comments": 4421
+    },
+    {
+      "title": "日月双轮弹指改，“扎啤”二字逐家寻",
+      "url": "https://www.bilibili.com/video/BV1BxCcz4EXR",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:78.5万 | 弹幕:512 | UP主:绘梦的Aigc",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 784968,
+      "original_comments": 512
+    },
+    {
+      "title": "《酒鬼女神的酒诡》主题曲「DEMON'S SHOT」百万级录音棚试听",
+      "url": "https://www.bilibili.com/video/BV1AakqzNEGy",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:66.9万 | 弹幕:200 | UP主:JLRS-jayfm",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 668907,
+      "original_comments": 200
+    },
+    {
+      "title": "十五五，中国如何把工业优势变成AI优势？",
+      "url": "https://www.bilibili.com/video/BV16NCizoEcW",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:50.0万 | 弹幕:242 | UP主:小王Albert",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 500010,
+      "original_comments": 242
+    },
+    {
+      "title": "观众苦等10年，9.2分悬疑神剧回归！跨越时空，重写结局！韩剧《信号》续作《第二个信号》",
+      "url": "https://www.bilibili.com/video/BV18pCizLE2N",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:38.1万 | 弹幕:486 | UP主:小片片说大片",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 381160,
+      "original_comments": 486
+    },
+    {
+      "title": "挑战你们说我像谁我就模仿谁！2026年收官之作，必须狠狠整活呀！",
+      "url": "https://www.bilibili.com/video/BV1BTCizxEWj",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:37.1万 | 弹幕:667 | UP主:李如儒也是李蠕蠕",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 370531,
+      "original_comments": 667
+    },
+    {
+      "title": "灭悟空三陪白骨精",
+      "url": "https://www.bilibili.com/video/BV1o7CbzvEvk",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:36.3万 | 弹幕:522 | UP主:只因寄太美哦",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 363439,
+      "original_comments": 522
+    },
+    {
+      "title": "又又又又又又搬家了",
+      "url": "https://www.bilibili.com/video/BV1WBCizNEgk",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:35.8万 | 弹幕:6494 | UP主:杜海皇",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 358492,
+      "original_comments": 6494
+    },
+    {
+      "title": "Dying Light 2: Reloaded Edition",
+      "url": "https://store.steampowered.com/app/129576",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-90% | $6",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 9100,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077: Ultimate Edition",
+      "url": "https://store.steampowered.com/app/32470",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-60% | $33",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6100,
+      "original_comments": 0
+    },
+    {
+      "title": "Red Dead Redemption",
+      "url": "https://store.steampowered.com/app/2668510",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-60% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Project Zomboid",
+      "url": "https://store.steampowered.com/app/108600",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077: Phantom Liberty",
+      "url": "https://store.steampowered.com/app/2138330",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "Hollow Knight: Silksong",
+      "url": "https://store.steampowered.com/app/1030300",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Queen's Domain",
+      "url": "https://store.steampowered.com/app/1799840",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $16",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Quadrillion Carrots",
+      "url": "https://store.steampowered.com/app/5152560",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-15% | $5",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1600,
+      "original_comments": 0
+    },
+    {
+      "title": "Anneal – Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 738,
+      "original_comments": 206
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 585,
+      "original_comments": 173
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 452,
+      "original_comments": 155
+    },
+    {
+      "title": "Anthropic CEO Approved Torrenting Pirated Books for AI Training",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 437,
+      "original_comments": 208
+    },
+    {
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 349,
+      "original_comments": 113
+    },
+    {
+      "title": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 345,
+      "original_comments": 76
+    },
+    {
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 277,
+      "original_comments": 84
+    },
+    {
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 246,
+      "original_comments": 89
+    },
+    {
+      "title": "Ask HN: What are the best resources/examples for writing well?",
+      "url": "https://news.ycombinator.com/item?id=50820868",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 226,
+      "original_comments": 165
+    },
+    {
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "url": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 220,
+      "original_comments": 197
+    },
+    {
+      "title": "SwiftCrossUI",
+      "url": "https://swiftcrossui.dev",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 151,
+      "original_comments": 43
+    },
+    {
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 140,
+      "original_comments": 67
+    },
+    {
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 139,
+      "original_comments": 41
+    },
+    {
+      "title": "Quantum attacks on ECC within the block times of most cryptocurrencies",
+      "url": "https://arxiv.org/abs/2612.13694",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 132,
+      "original_comments": 112
+    },
+    {
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 112,
+      "original_comments": 50
+    },
+    {
+      "title": "Understanding the VP ≠ VNP Proof",
+      "url": "https://www.daniellowengrub.com/blog/2026/11/29/vnp",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 108,
+      "original_comments": 30
+    },
+    {
+      "title": "El profesor Layton y el Nuevo Mundo a vapor",
+      "url": "https://store.steampowered.com/app/3384600",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$65",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "PUKEY GODDESS SHOT TRICK",
+      "url": "https://store.steampowered.com/app/4150720",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$4",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1039",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$99",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 642.39 📉-1.02(-0.16%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 267343,
+      "summary": "今日 642.39 | 📉 -1.02(-0.16%) | 最高 643.45 最低 642.32 | 连涨 -2天 | 成交额 ¥957万 | 成交量 267343件 | 📈1566 ➡3647 📉2385"
+    }
+  ]
+}
