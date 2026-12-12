@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-12",
+  "commentary": "今天这盘面，CSGO大盘跌了0.14%，成交额还有1535万，成交量44万件——兄弟们，这叫跌吗？这叫“横盘装死”。连涨断了一天，多头喘口气，空头也不敢造次，典型的“谁先动谁输”局。要我说，这行情就像相亲，看着热闹，真掏钱的没几个。\n\n再看B站，俩事儿给我整乐了。一个是《考前一晚速通四六级》，139万播放，另一个25分钟速通版也是139万——好家伙，四六级现在都搞“临终关怀”了？平时不烧香，考前抱佛脚，佛都嫌你手凉。晓艳老师这波属于“急救室大夫”，救得了一时救不了一世，但架不住年轻人就吃这套“焚决”。\n\n另一个是白内障手术实拍，80万播放。这届网友是真行，一边看眼球里动刀一边扒饭，赛博下饭属实玩明白了。不过话说回来，敢点进去的都是狠人，看完还敢揉眼睛的，我敬你是条汉子。\n\n今日金句：**考前速通是心理安慰，大盘装死是市场默契，眼球开刀是赛博下饭——这届网友，主打一个又怂又勇。**",
+  "news": [
+    {
+      "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
+      "url": "https://www.bilibili.com/video/BV1EVC7zzEFw",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:551.8万 | 弹幕:3441 | UP主:疯狂AI阁",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5518226,
+      "original_comments": 3441
+    },
+    {
+      "title": "“如果不帮 他妈妈会很难过吧”",
+      "url": "https://www.bilibili.com/video/BV1F8CzzMEyr",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:337.2万 | 弹幕:1152 | UP主:我爱吃派大星",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3372255,
+      "original_comments": 1152
+    },
+    {
+      "title": "尸潮将至｜《喋血复仇2》首曝PV",
+      "url": "https://www.bilibili.com/video/BV16PCiztEJM",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:317.0万 | 弹幕:438 | UP主:喋血复仇2",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3170443,
+      "original_comments": 438
+    },
+    {
+      "title": "【独家】《镇魂街 第五季》第1集 王国行动【12月国创】",
+      "url": "https://www.bilibili.com/video/BV1CWCEzDEHr",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:296.9万 | 弹幕:2.2万 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2969106,
+      "original_comments": 22378
+    },
+    {
+      "title": "《崩坏：星穹铁道》无名底片PV：「终点站：第1场」",
+      "url": "https://www.bilibili.com/video/BV19ECLztELy",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:246.7万 | 弹幕:1.9万 | UP主:崩坏星穹铁道",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2466754,
+      "original_comments": 18582
+    },
+    {
+      "title": "“故事的开始”一眨眼14年过去了",
+      "url": "https://www.bilibili.com/video/BV1tQCAz7EMh",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:215.3万 | 弹幕:684 | UP主:向明燃剪",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2152663,
+      "original_comments": 684
+    },
+    {
+      "title": "【考前一晚速通四六级】蒙题技巧、抢分秘诀",
+      "url": "https://www.bilibili.com/video/BV15WCJz6ESg",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:139.2万 | 弹幕:7813 | UP主:晓艳英语考研",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1391597,
+      "original_comments": 7813
+    },
+    {
+      "title": "【25分钟速通四六级】听读写译⚡️抢分焚决⚡️",
+      "url": "https://www.bilibili.com/video/BV1UDCjzsEaA",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:139.1万 | 弹幕:2028 | UP主:英语老师晓艳",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1391359,
+      "original_comments": 2028
+    },
+    {
+      "title": "【oc/手书】【譬如我】生日作",
+      "url": "https://www.bilibili.com/video/BV1M5CzzEEum",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:119.5万 | 弹幕:9639 | UP主:浮游Flo_",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1195335,
+      "original_comments": 9639
+    },
+    {
+      "title": "《 结 婚 》",
+      "url": "https://www.bilibili.com/video/BV1MBCJzcESP",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:104.7万 | 弹幕:1547 | UP主:伢伢gagako",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1046842,
+      "original_comments": 1547
+    },
+    {
+      "title": "情书",
+      "url": "https://www.bilibili.com/video/BV1STCxz1Evr",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:89.3万 | 弹幕:868 | UP主:安吉-AnJ",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 893115,
+      "original_comments": 868
+    },
+    {
+      "title": "实拍白内障手术，医生在你的眼球里做了什么？",
+      "url": "https://www.bilibili.com/video/BV1rCCszwEzx",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:80.3万 | 弹幕:1433 | UP主:亿点点不一样",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 803036,
+      "original_comments": 1433
+    },
+    {
+      "title": "这天气德爷跟贝爷来了也得喊爸爸",
+      "url": "https://www.bilibili.com/video/BV1LiCtzeE9p",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:73.4万 | 弹幕:3889 | UP主:刘教户外",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 734233,
+      "original_comments": 3889
+    },
+    {
+      "title": "穷人写爽文belike:",
+      "url": "https://www.bilibili.com/video/BV1bKCxzjEKB",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:67.8万 | 弹幕:207 | UP主:进击的金厂长",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 677810,
+      "original_comments": 207
+    },
+    {
+      "title": "把棉花种到世界第一，就是最好的回答",
+      "url": "https://www.bilibili.com/video/BV1rYCnzpE34",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:63.3万 | 弹幕:3585 | UP主:星球研究所",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 632554,
+      "original_comments": 3585
+    },
+    {
+      "title": "当你穿进老钱班41",
+      "url": "https://www.bilibili.com/video/BV13eCHzrEHT",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:55.0万 | 弹幕:376 | UP主:侯绿萝",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 550329,
+      "original_comments": 376
+    },
+    {
+      "title": "《绝区零》绳网热门丨发牌888",
+      "url": "https://www.bilibili.com/video/BV19ZCszQEFD",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:53.9万 | 弹幕:7811 | UP主:绝区零第一可爱兔宝",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 539469,
+      "original_comments": 7811
+    },
+    {
+      "title": "当寄生虫控制身体，别让妈妈发现你的异常！",
+      "url": "https://www.bilibili.com/video/BV1GZCezCEHy",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:41.5万 | 弹幕:2604 | UP主:与山0v0",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 414734,
+      "original_comments": 2604
+    },
+    {
+      "title": "26 版 西 游 记？抽象苏州落地签！【元气旅行团01】",
+      "url": "https://www.bilibili.com/video/BV1wcC4zzEJ4",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:18.8万 | 弹幕:106 | UP主:碳酸熊卡",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 187734,
+      "original_comments": 106
+    },
+    {
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:12.7万 | 弹幕:507 | UP主:土豆味小哲",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 127423,
+      "original_comments": 507
+    },
+    {
+      "title": "Spyro™ Reignited Trilogy",
+      "url": "https://store.steampowered.com/app/996580",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-90% | $4",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 9100,
+      "original_comments": 0
+    },
+    {
+      "title": "BioShock: Legacy Collection",
+      "url": "https://store.steampowered.com/app/1417",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-78% | $8",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7900,
+      "original_comments": 0
+    },
+    {
+      "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "url": "https://store.steampowered.com/app/1888160",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $30",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "007 First Light",
+      "url": "https://store.steampowered.com/app/3768760",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "url": "https://store.steampowered.com/app/3764200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-43% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4400,
+      "original_comments": 0
+    },
+    {
+      "title": "Project Zomboid",
+      "url": "https://store.steampowered.com/app/108600",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "url": "https://store.steampowered.com/app/2288340",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $49",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Witchfire",
+      "url": "https://store.steampowered.com/app/3156770",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $28",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Dirt Town",
+      "url": "https://store.steampowered.com/app/5275590",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1803,
+      "original_comments": 885
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1087,
+      "original_comments": 611
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 866,
+      "original_comments": 178
+    },
+    {
+      "title": "Compromising Global Passport, Visa and Immigration Systems",
+      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 474,
+      "original_comments": 163
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 472,
+      "original_comments": 255
+    },
+    {
+      "title": "A Statement from Cryptography Researchers",
+      "url": "https://cryptography-letter.ai",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 343,
+      "original_comments": 89
+    },
+    {
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 335,
+      "original_comments": 244
+    },
+    {
+      "title": "IBM banning communications about HashiCorp incident",
+      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 296,
+      "original_comments": 77
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 279,
+      "original_comments": 55
+    },
+    {
+      "title": "Radius",
+      "url": "https://earendil.com/posts/radius/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 244,
+      "original_comments": 181
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 213,
+      "original_comments": 83
+    },
+    {
+      "title": "Portable Markdown – A PDF Alternative",
+      "url": "https://portablemarkdown.com",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 185,
+      "original_comments": 90
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 172,
+      "original_comments": 37
+    },
+    {
+      "title": "Crush v1.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 172,
+      "original_comments": 116
+    },
+    {
+      "title": "Lean is cool, but have you heard of Dafny?",
+      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 166,
+      "original_comments": 52
+    },
+    {
+      "title": "Ask HN: Technical books for learning AI?",
+      "url": "https://news.ycombinator.com/item?id=50854831",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 107,
+      "original_comments": 78
+    },
+    {
+      "title": "Drones that land on live power lines and recharge from the magnetic field",
+      "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 103,
+      "original_comments": 52
+    },
+    {
+      "title": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1049",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$419",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1039",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 653.32 📉-0.93(-0.14%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 444836,
+      "summary": "今日 653.32 | 📉 -0.93(-0.14%) | 最高 654.61 最低 653 | 连涨 -1天 | 成交额 ¥1535万 | 成交量 444836件 | 📈1876 ➡3444 📉2278"
+    }
+  ]
+}
