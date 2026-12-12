@@ -1,246 +1,246 @@
 {
   "date": "2026-12-12",
-  "commentary": "今天这盘面，CSGO大盘跌了0.14%，成交额还有1535万，成交量44万件——兄弟们，这叫跌吗？这叫“横盘装死”。连涨断了一天，多头喘口气，空头也不敢造次，典型的“谁先动谁输”局。要我说，这行情就像相亲，看着热闹，真掏钱的没几个。\n\n再看B站，俩事儿给我整乐了。一个是《考前一晚速通四六级》，139万播放，另一个25分钟速通版也是139万——好家伙，四六级现在都搞“临终关怀”了？平时不烧香，考前抱佛脚，佛都嫌你手凉。晓艳老师这波属于“急救室大夫”，救得了一时救不了一世，但架不住年轻人就吃这套“焚决”。\n\n另一个是白内障手术实拍，80万播放。这届网友是真行，一边看眼球里动刀一边扒饭，赛博下饭属实玩明白了。不过话说回来，敢点进去的都是狠人，看完还敢揉眼睛的，我敬你是条汉子。\n\n今日金句：**考前速通是心理安慰，大盘装死是市场默契，眼球开刀是赛博下饭——这届网友，主打一个又怂又勇。**",
+  "commentary": "好家伙，今天这新闻单子一看，我差点以为打开方式错了。CSGO大盘连涨四天，成交额干到一千三百多万，饰品市场比A股还硬气——你说这年头年轻人不炒股改炒皮肤了是吧？枪皮当理财，箱子当定期，V社一更新版本直接给你来个“熔断”，这玩意儿可比基金经理刺激多了，至少亏了还能安慰自己“至少好看”。\n\nB站那边，《凡人修仙传》466万播放一骑绝尘，国创区扛把子实至名归，韩立这老小子修仙修了二百多集还在打，我看他修的不是仙，是观众的耐心——但你还别说，弹幕一开，真香。倒是老番茄那“逃离最恐怖监狱”才103万播放，放两年前这数据得翻三倍，番茄哥是不是也该琢磨琢磨，观众到底是看腻了监狱，还是看腻了“逃离”这套模板？\n\n最逗的是内塔尼亚胡那条，78万播放挤进热门，说明啥？说明大家刷B站刷着刷着突然想关心一下中东局势，属于是娱乐学习两不误，当代年轻人的知识焦虑全写在推荐算法里了。\n\n今日金句：**皮肤涨了别急着喊财富自由，说不定明天V社一个补丁，你的“传家宝”就变成“传家丑”了。**",
   "news": [
     {
-      "title": "《无礼治无理》1-4合集【AI月月抢位赛】",
-      "url": "https://www.bilibili.com/video/BV1EVC7zzEFw",
+      "title": "【独家】《凡人修仙传之慕兰之战》第28集【总第204集】",
+      "url": "https://www.bilibili.com/video/BV1fwCozJEgq",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:551.8万 | 弹幕:3441 | UP主:疯狂AI阁",
+      "summary": "播放:466.9万 | 弹幕:5.6万 | UP主:哔哩哔哩国创",
       "categories": [
         "其他"
       ],
-      "original_score": 5518226,
-      "original_comments": 3441
-    },
-    {
-      "title": "“如果不帮 他妈妈会很难过吧”",
-      "url": "https://www.bilibili.com/video/BV1F8CzzMEyr",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:337.2万 | 弹幕:1152 | UP主:我爱吃派大星",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 3372255,
-      "original_comments": 1152
-    },
-    {
-      "title": "尸潮将至｜《喋血复仇2》首曝PV",
-      "url": "https://www.bilibili.com/video/BV16PCiztEJM",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:317.0万 | 弹幕:438 | UP主:喋血复仇2",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 3170443,
-      "original_comments": 438
-    },
-    {
-      "title": "【独家】《镇魂街 第五季》第1集 王国行动【12月国创】",
-      "url": "https://www.bilibili.com/video/BV1CWCEzDEHr",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:296.9万 | 弹幕:2.2万 | UP主:哔哩哔哩国创",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 2969106,
-      "original_comments": 22378
-    },
-    {
-      "title": "《崩坏：星穹铁道》无名底片PV：「终点站：第1场」",
-      "url": "https://www.bilibili.com/video/BV19ECLztELy",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:246.7万 | 弹幕:1.9万 | UP主:崩坏星穹铁道",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 2466754,
-      "original_comments": 18582
-    },
-    {
-      "title": "“故事的开始”一眨眼14年过去了",
-      "url": "https://www.bilibili.com/video/BV1tQCAz7EMh",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:215.3万 | 弹幕:684 | UP主:向明燃剪",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 2152663,
-      "original_comments": 684
-    },
-    {
-      "title": "【考前一晚速通四六级】蒙题技巧、抢分秘诀",
-      "url": "https://www.bilibili.com/video/BV15WCJz6ESg",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:139.2万 | 弹幕:7813 | UP主:晓艳英语考研",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 1391597,
-      "original_comments": 7813
-    },
-    {
-      "title": "【25分钟速通四六级】听读写译⚡️抢分焚决⚡️",
-      "url": "https://www.bilibili.com/video/BV1UDCjzsEaA",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:139.1万 | 弹幕:2028 | UP主:英语老师晓艳",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 1391359,
-      "original_comments": 2028
-    },
-    {
-      "title": "【oc/手书】【譬如我】生日作",
-      "url": "https://www.bilibili.com/video/BV1M5CzzEEum",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:119.5万 | 弹幕:9639 | UP主:浮游Flo_",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 1195335,
-      "original_comments": 9639
-    },
-    {
-      "title": "《 结 婚 》",
-      "url": "https://www.bilibili.com/video/BV1MBCJzcESP",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:104.7万 | 弹幕:1547 | UP主:伢伢gagako",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 1046842,
-      "original_comments": 1547
+      "original_score": 4669130,
+      "original_comments": 56157
     },
     {
       "title": "情书",
       "url": "https://www.bilibili.com/video/BV1STCxz1Evr",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:89.3万 | 弹幕:868 | UP主:安吉-AnJ",
+      "summary": "播放:251.1万 | 弹幕:1405 | UP主:安吉-AnJ",
       "categories": [
         "其他"
       ],
-      "original_score": 893115,
-      "original_comments": 868
+      "original_score": 2511244,
+      "original_comments": 1405
     },
     {
-      "title": "实拍白内障手术，医生在你的眼球里做了什么？",
-      "url": "https://www.bilibili.com/video/BV1rCCszwEzx",
+      "title": "假如你一天只需要睡1分钟，会怎样？",
+      "url": "https://www.bilibili.com/video/BV1RoCLzhEJT",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:80.3万 | 弹幕:1433 | UP主:亿点点不一样",
+      "summary": "播放:227.2万 | 弹幕:830 | UP主:永恒世界服务器",
       "categories": [
         "其他"
       ],
-      "original_score": 803036,
-      "original_comments": 1433
+      "original_score": 2272335,
+      "original_comments": 830
     },
     {
-      "title": "这天气德爷跟贝爷来了也得喊爸爸",
-      "url": "https://www.bilibili.com/video/BV1LiCtzeE9p",
+      "title": "我发现了动画中的奇葩细节？",
+      "url": "https://www.bilibili.com/video/BV1bTCxz1EwZ",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:73.4万 | 弹幕:3889 | UP主:刘教户外",
+      "summary": "播放:215.8万 | 弹幕:1890 | UP主:大福咕咕",
       "categories": [
         "其他"
       ],
-      "original_score": 734233,
-      "original_comments": 3889
+      "original_score": 2158477,
+      "original_comments": 1890
     },
     {
-      "title": "穷人写爽文belike:",
-      "url": "https://www.bilibili.com/video/BV1bKCxzjEKB",
+      "title": "《猫咪代码解析》",
+      "url": "https://www.bilibili.com/video/BV1AECxzTEbv",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:67.8万 | 弹幕:207 | UP主:进击的金厂长",
+      "summary": "播放:213.2万 | 弹幕:492 | UP主:龙馍馍",
       "categories": [
         "其他"
       ],
-      "original_score": 677810,
-      "original_comments": 207
+      "original_score": 2132395,
+      "original_comments": 492
     },
     {
-      "title": "把棉花种到世界第一，就是最好的回答",
-      "url": "https://www.bilibili.com/video/BV1rYCnzpE34",
+      "title": "我用10000张卡纸，做星月夜",
+      "url": "https://www.bilibili.com/video/BV1J8CtzBE6k",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:63.3万 | 弹幕:3585 | UP主:星球研究所",
+      "summary": "播放:211.4万 | 弹幕:665 | UP主:我叫尼克王尔德",
       "categories": [
         "其他"
       ],
-      "original_score": 632554,
-      "original_comments": 3585
+      "original_score": 2113798,
+      "original_comments": 665
     },
     {
-      "title": "当你穿进老钱班41",
-      "url": "https://www.bilibili.com/video/BV13eCHzrEHT",
+      "title": "【纪录片】守护解放西·传承季 第4集 角落的微痕",
+      "url": "https://www.bilibili.com/video/BV1g6CWzLEQ3",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:55.0万 | 弹幕:376 | UP主:侯绿萝",
+      "summary": "播放:205.7万 | 弹幕:4390 | UP主:哔哩哔哩纪录片",
       "categories": [
         "其他"
       ],
-      "original_score": 550329,
-      "original_comments": 376
+      "original_score": 2056692,
+      "original_comments": 4390
     },
     {
-      "title": "《绝区零》绳网热门丨发牌888",
-      "url": "https://www.bilibili.com/video/BV19ZCszQEFD",
+      "title": "我逃离了全世界最恐怖的监狱",
+      "url": "https://www.bilibili.com/video/BV1oMCozLEPz",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:53.9万 | 弹幕:7811 | UP主:绝区零第一可爱兔宝",
+      "summary": "播放:103.1万 | 弹幕:1351 | UP主:老番茄",
       "categories": [
         "其他"
       ],
-      "original_score": 539469,
-      "original_comments": 7811
+      "original_score": 1030882,
+      "original_comments": 1351
     },
     {
-      "title": "当寄生虫控制身体，别让妈妈发现你的异常！",
-      "url": "https://www.bilibili.com/video/BV1GZCezCEHy",
+      "title": "特厨探店|标准，好吃，好看的天津菜！",
+      "url": "https://www.bilibili.com/video/BV1gpCfzyEzN",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:41.5万 | 弹幕:2604 | UP主:与山0v0",
+      "summary": "播放:88.6万 | 弹幕:1249 | UP主:特厨隋坡",
       "categories": [
         "其他"
       ],
-      "original_score": 414734,
-      "original_comments": 2604
+      "original_score": 885938,
+      "original_comments": 1249
     },
     {
-      "title": "26 版 西 游 记？抽象苏州落地签！【元气旅行团01】",
-      "url": "https://www.bilibili.com/video/BV1wcC4zzEJ4",
+      "title": "内塔尼亚胡下台！还存在政治复活的风险嘛？",
+      "url": "https://www.bilibili.com/video/BV1ABCfzeEbq",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:18.8万 | 弹幕:106 | UP主:碳酸熊卡",
+      "summary": "播放:78.2万 | 弹幕:2507 | UP主:麻薯波比呀",
       "categories": [
         "其他"
       ],
-      "original_score": 187734,
-      "original_comments": 106
+      "original_score": 782322,
+      "original_comments": 2507
+    },
+    {
+      "title": "非洲的资源富国，还能越挖越穷？【东非07丨莫桑比克】",
+      "url": "https://www.bilibili.com/video/BV14jCtz7EPP",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:68.5万 | 弹幕:1059 | UP主:小王Albert",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 684769,
+      "original_comments": 1059
+    },
+    {
+      "title": "大肥鱼适合做女朋友吗？（5）",
+      "url": "https://www.bilibili.com/video/BV18fCpzVEma",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:63.1万 | 弹幕:498 | UP主:学姐圆",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 631056,
+      "original_comments": 498
+    },
+    {
+      "title": "【音乐剧】\"我们早就是共犯了啊\"|刻绫同人",
+      "url": "https://www.bilibili.com/video/BV1gACxzJE6T",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:60.2万 | 弹幕:295 | UP主:孙熙然",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 602449,
+      "original_comments": 295
+    },
+    {
+      "title": "作者饿坏了做出来的游戏",
+      "url": "https://www.bilibili.com/video/BV13HCLzxEBG",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:57.7万 | 弹幕:3618 | UP主:某幻君",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 577289,
+      "original_comments": 3618
+    },
+    {
+      "title": "考研政治抄材料（2小时速成大题）",
+      "url": "https://www.bilibili.com/video/BV1EUCfzoEmC",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:54.7万 | 弹幕:1.2万 | UP主:澄潇宇",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 546917,
+      "original_comments": 11743
+    },
+    {
+      "title": "新番时光机！太逆天了！十年前的观众都在看什么？「2016年10月篇」泛式",
+      "url": "https://www.bilibili.com/video/BV15kywztEF9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:43.7万 | 弹幕:3478 | UP主:泛式",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 436897,
+      "original_comments": 3478
+    },
+    {
+      "title": "历时3个月，17分钟，《野火与风》大结局呈上",
+      "url": "https://www.bilibili.com/video/BV1AdCZzAEX6",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:41.8万 | 弹幕:1727 | UP主:星有野",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 417819,
+      "original_comments": 1727
+    },
+    {
+      "title": "为什么美国宁可逼出中国自研，也要卡死英伟达？｜脱下皮衣的黄仁勋是英伟达 2.0 的启幕",
+      "url": "https://www.bilibili.com/video/BV11EyFzKEWv",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:39.9万 | 弹幕:1101 | UP主:喵工智能KONG",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 399396,
+      "original_comments": 1101
+    },
+    {
+      "title": "异 界 处 地",
+      "url": "https://www.bilibili.com/video/BV1KuCWzqEhZ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:37.7万 | 弹幕:990 | UP主:敲萌豹风党",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 376904,
+      "original_comments": 990
     },
     {
       "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
       "url": "https://www.bilibili.com/video/BV1AcC4zzEhA",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:12.7万 | 弹幕:507 | UP主:土豆味小哲",
+      "summary": "播放:35.0万 | 弹幕:660 | UP主:土豆味小哲",
       "categories": [
         "其他"
       ],
-      "original_score": 127423,
-      "original_comments": 507
+      "original_score": 349924,
+      "original_comments": 660
     },
     {
       "title": "Spyro™ Reignited Trilogy",
@@ -279,18 +279,6 @@
       "original_comments": 0
     },
     {
-      "title": "Grand Theft Auto V Enhanced",
-      "url": "https://store.steampowered.com/app/3240220",
-      "source": "Steam",
-      "score": 5,
-      "summary": "-50% | $15",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 5100,
-      "original_comments": 0
-    },
-    {
       "title": "007 First Light",
       "url": "https://store.steampowered.com/app/3768760",
       "source": "Steam",
@@ -315,15 +303,15 @@
       "original_comments": 0
     },
     {
-      "title": "Project Zomboid",
-      "url": "https://store.steampowered.com/app/108600",
+      "title": "Witchfire",
+      "url": "https://store.steampowered.com/app/3156770",
       "source": "Steam",
       "score": 5,
-      "summary": "-40% | $15",
+      "summary": "-30% | $28",
       "categories": [
         "其他"
       ],
-      "original_score": 4100,
+      "original_score": 3100,
       "original_comments": 0
     },
     {
@@ -339,15 +327,15 @@
       "original_comments": 0
     },
     {
-      "title": "Witchfire",
-      "url": "https://store.steampowered.com/app/3156770",
+      "title": "Big Walk",
+      "url": "https://store.steampowered.com/app/1478500",
       "source": "Steam",
       "score": 5,
-      "summary": "-30% | $28",
+      "summary": "-25% | $15",
       "categories": [
         "其他"
       ],
-      "original_score": 3100,
+      "original_score": 2600,
       "original_comments": 0
     },
     {
@@ -363,212 +351,164 @@
       "original_comments": 0
     },
     {
-      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
-      "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-      "source": "Hacker News",
+      "title": "Abyssal Lapidary",
+      "url": "https://store.steampowered.com/app/3797790",
+      "source": "Steam",
       "score": 5,
-      "summary": "",
+      "summary": "-12% | $16",
       "categories": [
         "其他"
       ],
-      "original_score": 1803,
-      "original_comments": 885
+      "original_score": 1300,
+      "original_comments": 0
     },
     {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "title": "Stop the STOP CSAM Act",
+      "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 1087,
-      "original_comments": 611
+      "original_score": 871,
+      "original_comments": 271
     },
     {
-      "title": "OpenFace – A permanent archive for open-source AI models",
-      "url": "https://openface.co/",
+      "title": "How Diplomats See the World",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 866,
-      "original_comments": 178
+      "original_score": 622,
+      "original_comments": 160
     },
     {
-      "title": "Compromising Global Passport, Visa and Immigration Systems",
-      "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+      "title": "The abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 474,
-      "original_comments": 163
+      "original_score": 452,
+      "original_comments": 438
     },
     {
-      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 472,
-      "original_comments": 255
+      "original_score": 255,
+      "original_comments": 64
     },
     {
-      "title": "A Statement from Cryptography Researchers",
-      "url": "https://cryptography-letter.ai",
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 343,
-      "original_comments": 89
+      "original_score": 246,
+      "original_comments": 52
     },
     {
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "title": "Show HN: Building a peer to peer \"internet\"",
+      "url": "https://github.com/plainprince/pwb",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 335,
-      "original_comments": 244
+      "original_score": 204,
+      "original_comments": 120
     },
     {
-      "title": "IBM banning communications about HashiCorp incident",
-      "url": "https://twitter.com/GergelyOrosz/status/2131474363119800642",
+      "title": "Ask HN: What are your favorite niche books?",
+      "url": "https://news.ycombinator.com/item?id=50865757",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 296,
-      "original_comments": 77
+      "original_score": 197,
+      "original_comments": 254
     },
     {
-      "title": "Jank is being renamed to ClojureNative",
-      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 279,
+      "original_score": 187,
+      "original_comments": 86
+    },
+    {
+      "title": "Where we live, and where we don't",
+      "url": "https://wherewelive.bogachev.fr/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 146,
+      "original_comments": 58
+    },
+    {
+      "title": "Critical security update in Home Assistant 2026.12.2",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 130,
+      "original_comments": 117
+    },
+    {
+      "title": "Acorn Computers co-founder Chris Curry dies aged 80",
+      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 126,
+      "original_comments": 31
+    },
+    {
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 125,
       "original_comments": 55
     },
     {
-      "title": "Radius",
-      "url": "https://earendil.com/posts/radius/",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 244,
-      "original_comments": 181
-    },
-    {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 213,
-      "original_comments": 83
-    },
-    {
-      "title": "Portable Markdown – A PDF Alternative",
-      "url": "https://portablemarkdown.com",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 185,
-      "original_comments": 90
-    },
-    {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 172,
-      "original_comments": 37
-    },
-    {
-      "title": "Crush v1.0",
-      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 172,
-      "original_comments": 116
-    },
-    {
-      "title": "Lean is cool, but have you heard of Dafny?",
-      "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 166,
-      "original_comments": 52
-    },
-    {
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 107,
-      "original_comments": 78
-    },
-    {
-      "title": "Drones that land on live power lines and recharge from the magnetic field",
-      "url": "https://blog.adafruit.com/2026/11/18/drones-that-land-on-live-power-lines-and-recharge-from-the-magnetic-field/",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 103,
-      "original_comments": 52
-    },
-    {
-      "title": "Steam Frame",
-      "url": "https://store.steampowered.com/app/4165890",
+      "title": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910",
       "source": "Steam",
       "score": 5,
       "summary": "$1049",
@@ -583,7 +523,7 @@
       "url": "https://store.steampowered.com/app/1675200",
       "source": "Steam",
       "score": 5,
-      "summary": "$419",
+      "summary": "$399",
       "categories": [
         "其他"
       ],
@@ -591,11 +531,11 @@
       "original_comments": 0
     },
     {
-      "title": "Steam Machine",
-      "url": "https://store.steampowered.com/app/4165910",
+      "title": "Warhammer 40,000: Dawn of War IV",
+      "url": "https://store.steampowered.com/app/2272360",
       "source": "Steam",
       "score": 5,
-      "summary": "$1039",
+      "summary": "$60",
       "categories": [
         "其他"
       ],
@@ -603,12 +543,72 @@
       "original_comments": 0
     },
     {
-      "title": "🔫 CS:GO 大盘指数 653.32 📉-0.93(-0.14%)",
+      "title": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1059",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$99",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 92,
+      "original_comments": 27
+    },
+    {
+      "title": "Show HN: No Slop UI",
+      "url": "https://no-slop-ui.dev/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 85,
+      "original_comments": 60
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 72,
+      "original_comments": 38
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 658.47 📈+3.46(+0.53%)",
       "url": "https://firepulse.com.cn/#/home",
       "source": "CSGO大盘",
       "score": 9,
-      "comments": 444836,
-      "summary": "今日 653.32 | 📉 -0.93(-0.14%) | 最高 654.61 最低 653 | 连涨 -1天 | 成交额 ¥1535万 | 成交量 444836件 | 📈1876 ➡3444 📉2278"
+      "comments": 342622,
+      "summary": "今日 658.47 | 📈 +3.46(+0.53%) | 最高 658.48 最低 654.99 | 连涨 4天 | 成交额 ¥1352万 | 成交量 342622件 | 📈2187 ➡3707 📉1704"
     }
   ]
 }
