@@ -1,0 +1,616 @@
+{
+  "date": "2026-12-15",
+  "commentary": "甘肃地震61条命没了，救援队在严寒里刨人，这是今天唯一值得认真对待的新闻。61不是数字，是61个家庭的天塌了。别的地儿还在忙着握手、停火、签协议，我总感觉世界像个分屏直播间——这边有人在雪里挖亲人，那边有人在海湖庄园迎宾寒暄，普京在G20讲完话，俄方就确认圣诞停火六天。六天，够干嘛？够乌克兰人喘口气，也够各方摆个姿态说“我们要和平了”。和平要是靠日历上的六天来撑，那这和平也太脆了。\n\n再看黄仁勋，跑去国会作证，承认AI芯片被走私到中国，议员气得拍桌子。老黄这波属于“我卖了，但我不知道它怎么跑过去的”，跟Anthropic那位CEO说“我们不知道AI模型怎么运作”凑一对儿了——一个不知道货去哪了，一个不知道自己在卖啥。科技圈现在最大的共识，居然是“我们不知道”。\n\n今日金句：世界在分屏，一边挖人，一边握手；芯片在走私，模型在玄学。",
+  "news": [
+    {
+      "title": "甘肃地震致61人遇难，救援人员在严寒中搜救",
+      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 10,
+      "summary": "甘肃发生地震，已造成61人死亡，数十人疑似被埋，救援人员在严寒天气中全力搜救幸存者。",
+      "categories": [
+        "社会",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "特朗普称结束乌克兰战争“需要双方配合”，普京在G20发表讲话",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "特朗普在迈阿密G20峰会最后一天表示结束乌克兰战争需要双方共同努力，普京此前在G20发表讲话。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "美国在G20与越南和印度签署贸易协议",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "特朗普宣布与越南和印度达成贸易协议，将降低美国出口商品关税，提振农业、国防和航空航天业。",
+      "categories": [
+        "国际",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "中美元首在海湖庄园再次会晤",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E7%BE%8E%E5%85%83%E9%A6%96%E6%B5%B7%E6%B9%96%E5%BA%84%E5%9B%AD%E5%86%8D%E7%9B%B8%E8%81%9A&t=31",
+      "source": "微博热搜",
+      "score": 9,
+      "summary": "中美元首在海湖庄园举行会晤，特朗普夫妇在下车处热情迎接，引发广泛关注。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "中央经济工作会议权威解读",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E7%BB%8F%E6%B5%8E%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E6%9D%83%E5%A8%81%E8%A7%A3%E8%AF%BB&t=31",
+      "source": "微博热搜",
+      "score": 9,
+      "summary": "中央经济工作会议召开，权威解读释放重要经济政策信号，引发社会各界高度关注。",
+      "categories": [
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "俄罗斯确认乌克兰圣诞和新年停火",
+      "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "俄罗斯确认将在12月和1月实施停火，若得到遵守，乌克兰将获得总计六天的喘息时间。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "以色列新内阁批准对2023年10月7日袭击事件展开调查",
+      "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "以色列新内阁批准对2023年10月7日哈马斯袭击事件展开调查，这是首次追究当局失误责任。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "联合国秘书长古特雷斯告别演讲，哀叹冲突与分裂加剧",
+      "url": "https://www.bbc.co.uk/news/articles/c615e85zzq7lo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "联合国秘书长古特雷斯在告别演讲中哀叹全球冲突与分裂加深，其继任者尚未确定。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "黄仁勋国会作证激怒美国议员，承诺整顿英伟达芯片销售",
+      "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "英伟达CEO黄仁勋向美国议员作证，承认AI芯片被走私至中国，引发国家安全担忧和议员愤怒。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "《时代》年度人物达里奥·阿莫代伊是谁？",
+      "url": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "Anthropic CEO达里奥·阿莫代伊获评《时代》年度人物，AI技术进步引发越来越多担忧。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Anthropic CEO称“我们不知道”AI模型如何运作",
+      "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "Anthropic首席执行官阿莫代伊表示AI模型运作方式更像种植植物而非设计桥梁，业界对其机制仍知之甚少。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214发布",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "source": "Hacker News",
+      "score": 8,
+      "summary": "DeepSeek发布v4.1-Flash-1214版本，在Hacker News引发近2000热度讨论，成为AI领域焦点。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 1981,
+      "original_comments": 852
+    },
+    {
+      "title": "巴菲特为长期员工留下数百万美元遗产",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "亿万富翁巴菲特遗嘱曝光，妻子获1亿美元，三名子女各继承2000万美元，同时为长期员工留下丰厚遗产。",
+      "categories": [
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "BP达成36亿美元协议退出北海业务",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "英国石油公司BP达成36亿美元交易退出经营60年的北海业务，或将引发英国能源战略新争论。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "美伊战争和平希望推动油价跌至8月以来最低",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "受美伊战争和平希望影响，基准油价跌至8月以来最低水平，市场对中东局势缓和抱有期待。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "印度煤矿爆炸数十人被困，救援争分夺秒",
+      "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "印度西孟加拉邦一煤矿发生爆炸，50多名工人恐被困井下，救援人员正全力搜寻幸存者。",
+      "categories": [
+        "社会",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "瑞安航空和Jet2遭数据泄露，57.5万乘客受影响",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "瑞安航空约50万乘客和Jet2约7.5万客户个人数据遭泄露，两家航空公司已通报相关情况。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "哈里、梅根及前首相护照疑在数据泄露中曝光",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "安全研究员曝光六国移民系统漏洞，可访问数百万护照信息，哈里、梅根及多位前首相护照疑遭泄露。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Meta解决Instagram、Facebook和WhatsApp宕机问题",
+      "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 7,
+      "summary": "Meta旗下Instagram、Facebook和WhatsApp出现全球性宕机，公司表示已尽快修复并向用户致歉。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英伟达丑闻会否助力竞争对手芯片厂商？",
+      "url": "https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 7,
+      "summary": "英伟达CEO陷入丑闻之际，竞争对手芯片制造商能否趁机抢占市场份额成为业界关注焦点。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "布莱尔称英国须建更多数据中心支持AI",
+      "url": "https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 7,
+      "summary": "英国前首相布莱尔表示AI没有数据中心就像工业革命没有煤炭，呼吁英国加大数据中心建设。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "GPT-6.3 Astra在视频创作和3D建模方面表现惊艳",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "GPT-6.3 Astra在视频创作和3D建模领域展现强大能力，在Hacker News引发热议。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 311,
+      "original_comments": 144
+    },
+    {
+      "title": "MacBook可通过内置运动传感器读取击键",
+      "url": "https://github.com/ds-kimi/keytremor",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "研究人员发现MacBook内置运动传感器可感知用户击键内容，引发隐私安全担忧。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 237,
+      "original_comments": 75
+    },
+    {
+      "title": "美国网络安全公司Kryptos Logic为Predator间谍软件提供代码",
+      "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "报道称美国网络安全公司Kryptos Logic提供的代码被用于驱动Predator间谍软件，引发行业震动。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 234,
+      "original_comments": 26
+    },
+    {
+      "title": "法国财政部信息系统遭未授权访问",
+      "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "法国财政部信息系统遭到未授权访问，事件性质和影响范围正在调查中。",
+      "categories": [
+        "国际",
+        "科技"
+      ],
+      "original_score": 163,
+      "original_comments": 40
+    },
+    {
+      "title": "NIH院长称“哈瓦那综合征”研究被操纵且不道德",
+      "url": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "美国国立卫生研究院院长表示“哈瓦那综合征”相关研究存在操纵和不道德行为，引发争议。",
+      "categories": [
+        "科学",
+        "国际"
+      ],
+      "original_score": 146,
+      "original_comments": 115
+    },
+    {
+      "title": "HashiCorp HCP Terraform周末后仍处宕机状态",
+      "url": "https://status.hashicorp.com",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "HashiCorp旗下HCP Terraform服务在周末过后仍未恢复，引发大量开发者关注和讨论。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 594,
+      "original_comments": 366
+    },
+    {
+      "title": "欧元纸币首次重大改版设计揭晓",
+      "url": "https://www.bbc.co.uk/news/articles/cxdd1v8p9844o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "欧元纸币迎来首次重大改版，以鸟类和河流为主题，预计将于2030年代初投入流通。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "报告称尼日利亚为全球第二致命冲突国家",
+      "url": "https://www.bbc.co.uk/news/articles/crvg2yvdxqx8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "报告显示尼日利亚暴力冲突严重程度仅次于乌克兰，2027年总统选举前安全形势引发担忧。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "卫星图像揭示塞尔维亚爆炸破坏规模",
+      "url": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "BBC核实分析显示，塞尔维亚炸药厂爆炸已造成2000多栋建筑受损或损毁，破坏规模巨大。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "投资公司AJ Bell疑遭网络攻击",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgez27zp9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "英国投资公司AJ Bell成为最新疑似网络攻击受害者，表示已发现安全事件并联系受影响客户。",
+      "categories": [
+        "财经",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "MH370搜寻重启，找到残骸能否解开谜团？",
+      "url": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "马航MH370失踪十余年后搜寻工作重启，但即使找到残骸，能否揭开真相仍是未知数。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "苹果国行Siri界面变为跑马灯样式",
+      "url": "https://s.weibo.com/weibo?q=%E8%8B%B9%E6%9E%9C%E5%9B%BD%E8%A1%8CSiri%E5%8F%98%E8%B7%91%E9%A9%AC%E7%81%AF&t=31",
+      "source": "微博热搜",
+      "score": 6,
+      "summary": "苹果国行版Siri界面更新为跑马灯样式，引发用户热议和讨论。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "问界新M7正式上市",
+      "url": "https://s.weibo.com/weibo?q=%E9%97%AE%E7%95%8C%E6%96%B0M7%E6%AD%A3%E5%BC%8F%E4%B8%8A%E5%B8%82&t=31",
+      "source": "微博热搜",
+      "score": 6,
+      "summary": "华为与赛力斯合作打造的问界新M7正式上市，引发汽车市场和消费者广泛关注。",
+      "categories": [
+        "产品",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "王菲发布新专辑",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%8B%E8%8F%B2%E5%8F%91%E5%B8%83%E6%96%B0%E4%B8%93%E8%BE%91&t=31",
+      "source": "微博热搜",
+      "score": 6,
+      "summary": "歌手王菲发布全新专辑，在听人数迅速攀升，成为音乐圈热门话题。",
+      "categories": [
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "1.3万件中央救灾物资运抵地震灾区",
+      "url": "https://s.weibo.com/weibo?q=1.3%E4%B8%87%E4%BB%B6%E4%B8%AD%E5%A4%AE%E6%95%91%E7%81%BE%E7%89%A9%E8%B5%84%E8%BF%90%E6%8A%B5%E7%81%BE%E5%8C%BA&t=31",
+      "source": "微博热搜",
+      "score": 6,
+      "summary": "1.3万件中央救灾物资紧急运抵甘肃地震灾区，保障受灾群众基本生活需求。",
+      "categories": [
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "央媒五问师生互扇耳光事件",
+      "url": "https://s.weibo.com/weibo?q=%E5%A4%AE%E5%AA%92%E4%BA%94%E9%97%AE%E5%B8%88%E7%94%9F%E4%BA%92%E6%89%87%E8%80%B3%E5%85%89%E4%BA%8B%E4%BB%B6&t=31",
+      "source": "微博热搜",
+      "score": 6,
+      "summary": "央媒就师生互扇耳光事件提出五个追问，引发社会对校园师生关系和教育的广泛讨论。",
+      "categories": [
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "供出两硕士一博士的母亲遇害案开庭",
+      "url": "https://s.weibo.com/weibo?q=%E4%BE%9B%E5%87%BA%E4%B8%A4%E7%A1%95%E5%A3%AB%E4%B8%80%E5%8D%9A%E5%A3%AB%E7%9A%84%E6%AF%8D%E4%BA%B2%E9%81%87%E5%AE%B3%E6%A1%88%E5%BC%80%E5%BA%AD&t=31",
+      "source": "微博热搜",
+      "score": 6,
+      "summary": "一位培养出两名硕士和一名博士的母亲遇害案开庭审理，案件细节引发社会关注。",
+      "categories": [
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "HeyGen开源AI视频编辑器hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "source": "GitHub Trending",
+      "score": 6,
+      "summary": "HeyGen推出开源AI视频编辑器hyperframes，支持用Claude Code等工具编辑和重制视频，单日获1500星。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Shannon：AI渗透测试工具可自动发现并利用漏洞",
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "source": "GitHub Trending",
+      "score": 6,
+      "summary": "开源项目Shannon是面向Web应用和API的AI渗透测试工具，可分析源码并执行真实漏洞利用。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "如何造假一件国宝？",
+      "url": "https://www.bilibili.com/video/BV1vzCtzaECm",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "UP主南翔展示如何仿制国宝级文物，播放量超333万，引发对文物造假技艺的热议。",
+      "categories": [
+        "趣闻",
+        "社会"
+      ],
+      "original_score": 3337286,
+      "original_comments": 2084
+    },
+    {
+      "title": "同一套提示词交给GPT和Claude做动画，谁更胜一筹？",
+      "url": "https://www.bilibili.com/video/BV1kVCyzWEAd",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "UP主用相同提示词分别让GPT和Claude制作动画，对比两者创作能力，播放量超72万。",
+      "categories": [
+        "趣闻",
+        "科技"
+      ],
+      "original_score": 723630,
+      "original_comments": 542
+    },
+    {
+      "title": "荒废游乐场里的动物园：园长日复一日坚持照顾动物",
+      "url": "https://www.bilibili.com/video/BV1NWCXzSEBT",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "探访荒废游乐场中的动物园，园长在无人问津中仍按时喂食打扫，用心照顾每只小动物。",
+      "categories": [
+        "趣闻",
+        "社会"
+      ],
+      "original_score": 875655,
+      "original_comments": 1274
+    },
+    {
+      "title": "一个人去锦州溜达，3天吃3顿烧烤认识10个人",
+      "url": "https://www.bilibili.com/video/BV1okCXziEv2",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "UP主独自前往锦州旅行，三天吃了三顿烧烤并结识十位当地人，展现东北人情味。",
+      "categories": [
+        "趣闻",
+        "社会"
+      ],
+      "original_score": 476467,
+      "original_comments": 5140
+    },
+    {
+      "title": "XKCD漫画：直升机修剪树枝",
+      "url": "https://xkcd.com/3337/",
+      "source": "XKCD",
+      "score": 5,
+      "summary": "XKCD漫画调侃用直升机进行“眼科手术”的荒诞设想，延续其脑洞大开的幽默风格。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "XKCD漫画：银行兑换",
+      "url": "https://xkcd.com/3336/",
+      "source": "XKCD",
+      "score": 5,
+      "summary": "XKCD漫画调侃银行兑换业务，称法规禁止接受闲置游戏但其他兑换覆盖范围不错。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "own.page 2.0：粘贴一个链接，AI生成个人主页",
+      "url": "https://www.producthunt.com/products/own-page",
+      "source": "Product Hunt",
+      "score": 5,
+      "summary": "Product Hunt新品own.page 2.0，只需粘贴一个链接，AI即可生成精美的个人简介页面。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "每天品尝50种奶酪的男子",
+      "url": "https://www.bbc.com/news/articles/ckvg2zlezq97o",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "一位男子每天品尝50种不同奶酪，以独特职业展现奶酪世界的丰富多样。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 31,
+      "original_comments": 6
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 647.09 📉-3.75(-0.58%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 529518,
+      "summary": "今日 647.09 | 📉 -3.75(-0.58%) | 最高 652.08 最低 645.36 | 连涨 -2天 | 成交额 ¥2404万 | 成交量 529518件 | 📈1837 ➡2517 📉3244"
+    }
+  ]
+}
