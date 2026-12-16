@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-16",
+  "commentary": "家人们，今天这新闻单子我扫了一眼，差点以为走错片场了。先说CSGO大盘，638点涨了0.47，成交额一千七百万——兄弟们，这点波动还不如我早上买煎饼果子涨得痛快。涨一天就叫“连涨”，统计口径是跟谁学的？跌三天涨一天，搁这儿玩心电图呢？\n\n再瞅B站热门，卫青传实机首曝350万播放，弹幕才947条。这数据比例很诚实：大家冲着“实机”俩字点进来，瞄一眼发现是宣传片，弹幕都懒得发就退了。真正有意思的是那个“证明黎曼猜想的莱文特，一夜从巨星变 小丑”——66万播放，才是今天最狠的一条。数学圈造神和毁神的速度，比币圈还快，昨天还“人类之光”，今天就成“学术诈骗”，吃瓜群众连草稿都不用打。\n\n还有那个“一人只能说一个字”，72万播放、3600多条弹幕，说明啥？说明大家不是爱看内容，是爱看别人憋死。这年头，克制比才华值钱。\n\n今日金句：流量这东西，涨0.07%都敢叫“连涨”，跌99%才叫“回归理性”——双标，是互联网唯一的硬通货。",
+  "news": [
+    {
+      "title": "《卫青传》实机首曝宣传片",
+      "url": "https://www.bilibili.com/video/BV11sCRzdEA2",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:350.4万 | 弹幕:947 | UP主:卫青传",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3504037,
+      "original_comments": 947
+    },
+    {
+      "title": "《大通透时代》《看完视频整个人都通透了》",
+      "url": "https://www.bilibili.com/video/BV1g1CxzSE8Y",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:254.9万 | 弹幕:467 | UP主:人类早期纪录片",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2548558,
+      "original_comments": 467
+    },
+    {
+      "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
+      "url": "https://www.bilibili.com/video/BV1qPCFzQEBR",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:251.7万 | 弹幕:1.9万 | UP主:高坂大芥末",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2517463,
+      "original_comments": 18744
+    },
+    {
+      "title": "《原神》角色预告-「达妮卡：锚刃旋游」",
+      "url": "https://www.bilibili.com/video/BV1WBUAz9ERF",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:181.7万 | 弹幕:1.3万 | UP主:原神",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1817491,
+      "original_comments": 12748
+    },
+    {
+      "title": "新 宿 决 战 E01",
+      "url": "https://www.bilibili.com/video/BV1zPUczuEFq",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:128.0万 | 弹幕:476 | UP主:熟练丶",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1279520,
+      "original_comments": 476
+    },
+    {
+      "title": "《异环》妮夏角色短片丨朋友",
+      "url": "https://www.bilibili.com/video/BV1VSkZzVEPt",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:101.6万 | 弹幕:1710 | UP主:异环",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1015763,
+      "original_comments": 1710
+    },
+    {
+      "title": "你管这叫观赏鱼???",
+      "url": "https://www.bilibili.com/video/BV1aWUAzPEc2",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:94.7万 | 弹幕:1334 | UP主:超果果mc",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 947316,
+      "original_comments": 1334
+    },
+    {
+      "title": "“起初人们以为只是一场普通的雪...”",
+      "url": "https://www.bilibili.com/video/BV1GwUPzuE2a",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:90.3万 | 弹幕:740 | UP主:唯美风景线",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 903278,
+      "original_comments": 740
+    },
+    {
+      "title": "兵不厌诈，声东击西，将计就计",
+      "url": "https://www.bilibili.com/video/BV1tBUTzgEP9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:88.7万 | 弹幕:329 | UP主:战五喳k",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 887061,
+      "original_comments": 329
+    },
+    {
+      "title": "“全球审美大统一”后，我决定向30年前求救……",
+      "url": "https://www.bilibili.com/video/BV1CFUNztEfE",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:72.6万 | 弹幕:866 | UP主:塑料叉FOKU",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 725753,
+      "original_comments": 866
+    },
+    {
+      "title": "本期规则：一人只能说一个字！！！",
+      "url": "https://www.bilibili.com/video/BV1eBUPzCEfz",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:72.4万 | 弹幕:3637 | UP主:雨哥到处跑",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 723802,
+      "original_comments": 3637
+    },
+    {
+      "title": "证明黎曼猜想的莱文特，一夜间从巨星变为小丑",
+      "url": "https://www.bilibili.com/video/BV1wbUMzKEy6",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:66.5万 | 弹幕:847 | UP主:分析学爱好者",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 664702,
+      "original_comments": 847
+    },
+    {
+      "title": "她每天都来杀我【AI全民创作人】",
+      "url": "https://www.bilibili.com/video/BV15KCCzgEbN",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:56.5万 | 弹幕:236 | UP主:哼我超凶的哦",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 565230,
+      "original_comments": 236
+    },
+    {
+      "title": "💲如果有一天我变得很有钱...💲",
+      "url": "https://www.bilibili.com/video/BV1vSCRzzEvg",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:54.2万 | 弹幕:148 | UP主:Dream貘",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 541615,
+      "original_comments": 148
+    },
+    {
+      "title": "以后，人们不再为了效率，去牺牲艺术。",
+      "url": "https://www.bilibili.com/video/BV1cVUTztEFq",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:52.9万 | 弹幕:252 | UP主:何大爷课堂",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 528558,
+      "original_comments": 252
+    },
+    {
+      "title": "元旦休假请4休9，大家怎么都不放啊？",
+      "url": "https://www.bilibili.com/video/BV1kDUTzwEoa",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:40.9万 | 弹幕:569 | UP主:汤师傅ヽ",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 409377,
+      "original_comments": 569
+    },
+    {
+      "title": "我高先生一尺身，先生高我一昆仑",
+      "url": "https://www.bilibili.com/video/BV1h8UTz1ENd",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:38.2万 | 弹幕:406 | UP主:李炮炮儿",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 382112,
+      "original_comments": 406
+    },
+    {
+      "title": "【零基础学中餐】第一课：刀工入门！厨房小白也能听懂的基本功",
+      "url": "https://www.bilibili.com/video/BV1v6CDzFExM",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:33.5万 | 弹幕:541 | UP主:北京唐人美食学校",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 335252,
+      "original_comments": 541
+    },
+    {
+      "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
+      "url": "https://www.bilibili.com/video/BV12cUTzvEWa",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:29.7万 | 弹幕:498 | UP主:时命AIGC",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 297172,
+      "original_comments": 498
+    },
+    {
+      "title": "新三国up锐评老三国33：关将军，你刀咋比脑子快这么多？",
+      "url": "https://www.bilibili.com/video/BV179UNzHE6K",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:7.7万 | 弹幕:1885 | UP主:吃蛋挞的折棒",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 76666,
+      "original_comments": 1885
+    },
+    {
+      "title": "Overcooked",
+      "url": "https://store.steampowered.com/app/448510",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-90% | $7",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 9100,
+      "original_comments": 0
+    },
+    {
+      "title": "ASTRONEER",
+      "url": "https://store.steampowered.com/app/361420",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-90% | $11",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 9100,
+      "original_comments": 0
+    },
+    {
+      "title": "Dying Light 2: Reloaded Edition",
+      "url": "https://store.steampowered.com/app/129576",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-90% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 9100,
+      "original_comments": 0
+    },
+    {
+      "title": "Mount & Blade II: Bannerlord",
+      "url": "https://store.steampowered.com/app/261550",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-60% | $99",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6100,
+      "original_comments": 0
+    },
+    {
+      "title": "MONSTER HUNTER SERIES PACK",
+      "url": "https://store.steampowered.com/app/78134",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-58% | $150",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5900,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $74",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "url": "https://store.steampowered.com/app/3764200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-43% | $198",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4400,
+      "original_comments": 0
+    },
+    {
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "url": "https://store.steampowered.com/app/2288340",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $209",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Palworld",
+      "url": "https://store.steampowered.com/app/1623730",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $76",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Big Walk",
+      "url": "https://store.steampowered.com/app/1478500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $58",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Monster Hunter Wilds",
+      "url": "https://store.steampowered.com/app/2246340",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $148",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Stuck On Me",
+      "url": "https://store.steampowered.com/app/5589670",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1867,
+      "original_comments": 955
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 643,
+      "original_comments": 248
+    },
+    {
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 414,
+      "original_comments": 187
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 354,
+      "original_comments": 120
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 344,
+      "original_comments": 100
+    },
+    {
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 271,
+      "original_comments": 52
+    },
+    {
+      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+      "url": "https://news.ycombinator.com/item?id=50908326",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 251,
+      "original_comments": 229
+    },
+    {
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 249,
+      "original_comments": 85
+    },
+    {
+      "title": "ZRuby: A Ruby Implementation in Zig",
+      "url": "https://github.com/tenderlove/zruby",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 213,
+      "original_comments": 41
+    },
+    {
+      "title": "Ask HN: Is Hacker News getting slower?",
+      "url": "https://news.ycombinator.com/item?id=50910683",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 209,
+      "original_comments": 115
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 175,
+      "original_comments": 105
+    },
+    {
+      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
+      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 155,
+      "original_comments": 111
+    },
+    {
+      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 151,
+      "original_comments": 45
+    },
+    {
+      "title": "This weight does not spark joy",
+      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 118,
+      "original_comments": 16
+    },
+    {
+      "title": "Sprites 2",
+      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 117,
+      "original_comments": 78
+    },
+    {
+      "title": "AI was cheap until we couldn't work without it",
+      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 112,
+      "original_comments": 162
+    },
+    {
+      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
+      "url": "https://github.com/cleett/amda",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 111,
+      "original_comments": 28
+    },
+    {
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 102,
+      "original_comments": 54
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 638.08 📈+0.47(+0.07%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 454059,
+      "summary": "今日 638.08 | 📈 +0.47(+0.07%) | 最高 638.19 最低 636.7 | 连涨 1天 | 成交额 ¥1744万 | 成交量 454059件 | 📈2069 ➡2948 📉2581"
+    }
+  ]
+}
