@@ -1,289 +1,253 @@
 {
   "date": "2026-12-16",
-  "commentary": "家人们，今天这新闻单子我扫了一眼，差点以为走错片场了。先说CSGO大盘，638点涨了0.47，成交额一千七百万——兄弟们，这点波动还不如我早上买煎饼果子涨得痛快。涨一天就叫“连涨”，统计口径是跟谁学的？跌三天涨一天，搁这儿玩心电图呢？\n\n再瞅B站热门，卫青传实机首曝350万播放，弹幕才947条。这数据比例很诚实：大家冲着“实机”俩字点进来，瞄一眼发现是宣传片，弹幕都懒得发就退了。真正有意思的是那个“证明黎曼猜想的莱文特，一夜从巨星变 小丑”——66万播放，才是今天最狠的一条。数学圈造神和毁神的速度，比币圈还快，昨天还“人类之光”，今天就成“学术诈骗”，吃瓜群众连草稿都不用打。\n\n还有那个“一人只能说一个字”，72万播放、3600多条弹幕，说明啥？说明大家不是爱看内容，是爱看别人憋死。这年头，克制比才华值钱。\n\n今日金句：流量这东西，涨0.07%都敢叫“连涨”，跌99%才叫“回归理性”——双标，是互联网唯一的硬通货。",
+  "commentary": "今天这新闻单子一看就乐了——CSGO大盘647.93，涨了0.21%，连涨两天，成交额360万。兄弟们，这玩意儿现在比A股还稳，涨得跟蜗牛爬似的，但好歹是红的，比某些人钱包强。不过这成交量100623件，我寻思着是不是全中国就这十万个箱子在来回倒手，击鼓传花传到谁手里谁接盘。\n\nB站那边更热闹，《复联5》直接成了大型翻车现场。一个说“无剧透点评哈哈”，一个说“49分拉胯开局”，还有一个干脆“失望……”——好家伙，三部视频加起来快300万播放，全是来骂的。漫威这波属于是花钱请人集体吐槽，票房没准还能靠“到底有多烂”的好奇心回点血。倒是那个“甲贺忍蛙VS喷火龙”181万播放，说明大家宁愿看两只宝可梦打架，也不想看复仇者联盟开会。\n\n最绝的是考研政治“抄材料教程”，弹幕8万条——这才是真刚需，比什么大片实在多了。\n\n今日金句：大盘涨0.21%叫牛市，复联5被骂上热搜叫流量，考研抄材料8万弹幕叫人间真实。",
   "news": [
     {
-      "title": "《卫青传》实机首曝宣传片",
-      "url": "https://www.bilibili.com/video/BV11sCRzdEA2",
+      "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
+      "url": "https://www.bilibili.com/video/BV12cUTzvEWa",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:350.4万 | 弹幕:947 | UP主:卫青传",
+      "summary": "播放:181.4万 | 弹幕:1725 | UP主:时命AIGC",
       "categories": [
         "其他"
       ],
-      "original_score": 3504037,
-      "original_comments": 947
+      "original_score": 1814132,
+      "original_comments": 1725
     },
     {
-      "title": "《大通透时代》《看完视频整个人都通透了》",
-      "url": "https://www.bilibili.com/video/BV1g1CxzSE8Y",
+      "title": "《复联5》无剧透点评！哈哈！",
+      "url": "https://www.bilibili.com/video/BV1xNm2zGEAD",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:254.9万 | 弹幕:467 | UP主:人类早期纪录片",
+      "summary": "播放:169.6万 | 弹幕:1.5万 | UP主:BuriedAlien",
       "categories": [
         "其他"
       ],
-      "original_score": 2548558,
-      "original_comments": 467
+      "original_score": 1695619,
+      "original_comments": 15071
     },
     {
-      "title": "b 站 热 度 年 度 总 结 ★【年度套娃2026】",
-      "url": "https://www.bilibili.com/video/BV1qPCFzQEBR",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:251.7万 | 弹幕:1.9万 | UP主:高坂大芥末",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 2517463,
-      "original_comments": 18744
-    },
-    {
-      "title": "《原神》角色预告-「达妮卡：锚刃旋游」",
-      "url": "https://www.bilibili.com/video/BV1WBUAz9ERF",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:181.7万 | 弹幕:1.3万 | UP主:原神",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 1817491,
-      "original_comments": 12748
-    },
-    {
-      "title": "新 宿 决 战 E01",
-      "url": "https://www.bilibili.com/video/BV1zPUczuEFq",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:128.0万 | 弹幕:476 | UP主:熟练丶",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 1279520,
-      "original_comments": 476
-    },
-    {
-      "title": "《异环》妮夏角色短片丨朋友",
-      "url": "https://www.bilibili.com/video/BV1VSkZzVEPt",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:101.6万 | 弹幕:1710 | UP主:异环",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 1015763,
-      "original_comments": 1710
-    },
-    {
-      "title": "你管这叫观赏鱼???",
-      "url": "https://www.bilibili.com/video/BV1aWUAzPEc2",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:94.7万 | 弹幕:1334 | UP主:超果果mc",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 947316,
-      "original_comments": 1334
-    },
-    {
-      "title": "“起初人们以为只是一场普通的雪...”",
-      "url": "https://www.bilibili.com/video/BV1GwUPzuE2a",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:90.3万 | 弹幕:740 | UP主:唯美风景线",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 903278,
-      "original_comments": 740
-    },
-    {
-      "title": "兵不厌诈，声东击西，将计就计",
-      "url": "https://www.bilibili.com/video/BV1tBUTzgEP9",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:88.7万 | 弹幕:329 | UP主:战五喳k",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 887061,
-      "original_comments": 329
-    },
-    {
-      "title": "“全球审美大统一”后，我决定向30年前求救……",
-      "url": "https://www.bilibili.com/video/BV1CFUNztEfE",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:72.6万 | 弹幕:866 | UP主:塑料叉FOKU",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 725753,
-      "original_comments": 866
-    },
-    {
-      "title": "本期规则：一人只能说一个字！！！",
-      "url": "https://www.bilibili.com/video/BV1eBUPzCEfz",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:72.4万 | 弹幕:3637 | UP主:雨哥到处跑",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 723802,
-      "original_comments": 3637
-    },
-    {
-      "title": "证明黎曼猜想的莱文特，一夜间从巨星变为小丑",
-      "url": "https://www.bilibili.com/video/BV1wbUMzKEy6",
-      "source": "B站热门",
-      "score": 5,
-      "summary": "播放:66.5万 | 弹幕:847 | UP主:分析学爱好者",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 664702,
-      "original_comments": 847
-    },
-    {
-      "title": "她每天都来杀我【AI全民创作人】",
+      "title": "她每天都来杀我【AI全民制作人】",
       "url": "https://www.bilibili.com/video/BV15KCCzgEbN",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:56.5万 | 弹幕:236 | UP主:哼我超凶的哦",
+      "summary": "播放:157.6万 | 弹幕:587 | UP主:哼我超凶的哦",
       "categories": [
         "其他"
       ],
-      "original_score": 565230,
-      "original_comments": 236
+      "original_score": 1575827,
+      "original_comments": 587
     },
     {
-      "title": "💲如果有一天我变得很有钱...💲",
-      "url": "https://www.bilibili.com/video/BV1vSCRzzEvg",
+      "title": "精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】",
+      "url": "https://www.bilibili.com/video/BV1cCUAzHEua",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:54.2万 | 弹幕:148 | UP主:Dream貘",
+      "summary": "播放:143.6万 | 弹幕:149 | UP主:综艺哔哔机",
       "categories": [
         "其他"
       ],
-      "original_score": 541615,
-      "original_comments": 148
+      "original_score": 1435661,
+      "original_comments": 149
     },
     {
-      "title": "以后，人们不再为了效率，去牺牲艺术。",
-      "url": "https://www.bilibili.com/video/BV1cVUTztEFq",
+      "title": "混乱稀碎！《复联5》看完主观评价！电影到底如何？",
+      "url": "https://www.bilibili.com/video/BV1nGm2zqEL9",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:52.9万 | 弹幕:252 | UP主:何大爷课堂",
+      "summary": "播放:117.3万 | 弹幕:5937 | UP主:超英队长",
       "categories": [
         "其他"
       ],
-      "original_score": 528558,
-      "original_comments": 252
+      "original_score": 1173121,
+      "original_comments": 5937
     },
     {
-      "title": "元旦休假请4休9，大家怎么都不放啊？",
-      "url": "https://www.bilibili.com/video/BV1kDUTzwEoa",
+      "title": "吴一把！",
+      "url": "https://www.bilibili.com/video/BV1ZZUNzUEPu",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:40.9万 | 弹幕:569 | UP主:汤师傅ヽ",
+      "summary": "播放:100.5万 | 弹幕:779 | UP主:卖萌惯犯_",
       "categories": [
         "其他"
       ],
-      "original_score": 409377,
-      "original_comments": 569
+      "original_score": 1004985,
+      "original_comments": 779
     },
     {
-      "title": "我高先生一尺身，先生高我一昆仑",
-      "url": "https://www.bilibili.com/video/BV1h8UTz1ENd",
+      "title": "我超威！《复联5》49分拉胯开局！真的那么烂？",
+      "url": "https://www.bilibili.com/video/BV1nJmUz6EvR",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:38.2万 | 弹幕:406 | UP主:李炮炮儿",
+      "summary": "播放:89.7万 | 弹幕:3646 | UP主:努力的Lorre",
       "categories": [
         "其他"
       ],
-      "original_score": 382112,
-      "original_comments": 406
+      "original_score": 896657,
+      "original_comments": 3646
     },
     {
       "title": "【零基础学中餐】第一课：刀工入门！厨房小白也能听懂的基本功",
       "url": "https://www.bilibili.com/video/BV1v6CDzFExM",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:33.5万 | 弹幕:541 | UP主:北京唐人美食学校",
+      "summary": "播放:78.7万 | 弹幕:844 | UP主:北京唐人美食学校",
       "categories": [
         "其他"
       ],
-      "original_score": 335252,
-      "original_comments": 541
+      "original_score": 787296,
+      "original_comments": 844
     },
     {
-      "title": "这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！",
-      "url": "https://www.bilibili.com/video/BV12cUTzvEWa",
+      "title": "大牙 || 27考研政治——分析题抄材料教程！",
+      "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:29.7万 | 弹幕:498 | UP主:时命AIGC",
+      "summary": "播放:61.4万 | 弹幕:8.0万 | UP主:大牙考研",
       "categories": [
         "其他"
       ],
-      "original_score": 297172,
-      "original_comments": 498
+      "original_score": 613786,
+      "original_comments": 79703
     },
     {
-      "title": "新三国up锐评老三国33：关将军，你刀咋比脑子快这么多？",
-      "url": "https://www.bilibili.com/video/BV179UNzHE6K",
+      "title": "难道还有我不知道的线索！【水无月菌】",
+      "url": "https://www.bilibili.com/video/BV1o6m1zbEzT",
       "source": "B站热门",
       "score": 5,
-      "summary": "播放:7.7万 | 弹幕:1885 | UP主:吃蛋挞的折棒",
+      "summary": "播放:59.7万 | 弹幕:231 | UP主:水无月菌",
       "categories": [
         "其他"
       ],
-      "original_score": 76666,
-      "original_comments": 1885
+      "original_score": 596564,
+      "original_comments": 231
     },
     {
-      "title": "Overcooked",
-      "url": "https://store.steampowered.com/app/448510",
-      "source": "Steam",
+      "title": "【萌黄一槽】弥彦[青年]全技能爆料！少年执刃，水起惊澜！",
+      "url": "https://www.bilibili.com/video/BV1nWmDz1Eb8",
+      "source": "B站热门",
       "score": 5,
-      "summary": "-90% | $7",
+      "summary": "播放:59.1万 | 弹幕:3536 | UP主:火影忍者手游情报君",
       "categories": [
         "其他"
       ],
-      "original_score": 9100,
-      "original_comments": 0
+      "original_score": 591468,
+      "original_comments": 3536
     },
     {
-      "title": "ASTRONEER",
-      "url": "https://store.steampowered.com/app/361420",
-      "source": "Steam",
+      "title": "齐 天 大 圣【astra6.3＋kling4.5】",
+      "url": "https://www.bilibili.com/video/BV1E5UTzoEoC",
+      "source": "B站热门",
       "score": 5,
-      "summary": "-90% | $11",
+      "summary": "播放:55.2万 | 弹幕:242 | UP主:鹿幸lu",
       "categories": [
         "其他"
       ],
-      "original_score": 9100,
-      "original_comments": 0
+      "original_score": 551905,
+      "original_comments": 242
     },
     {
-      "title": "Dying Light 2: Reloaded Edition",
-      "url": "https://store.steampowered.com/app/129576",
-      "source": "Steam",
+      "title": "穷人写爽文 VS 穷人写落魄",
+      "url": "https://www.bilibili.com/video/BV1MkmUzREtw",
+      "source": "B站热门",
       "score": 5,
-      "summary": "-90% | $20",
+      "summary": "播放:46.3万 | 弹幕:210 | UP主:进击的金厂长",
       "categories": [
         "其他"
       ],
-      "original_score": 9100,
-      "original_comments": 0
+      "original_score": 462542,
+      "original_comments": 210
     },
     {
-      "title": "Mount & Blade II: Bannerlord",
-      "url": "https://store.steampowered.com/app/261550",
+      "title": "《复联5》看完了，失望……",
+      "url": "https://www.bilibili.com/video/BV1gjmmz9EKc",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:41.7万 | 弹幕:926 | UP主:小片片说大片",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 417267,
+      "original_comments": 926
+    },
+    {
+      "title": "☝🤓 左右为男⚡⚡⚡",
+      "url": "https://www.bilibili.com/video/BV1PxUMzME67",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:39.1万 | 弹幕:201 | UP主:去码头整点薯条vv",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 390903,
+      "original_comments": 201
+    },
+    {
+      "title": "须鲸：独属此生此世的奇观",
+      "url": "https://www.bilibili.com/video/BV16VUTz4E5g",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:34.8万 | 弹幕:1798 | UP主:芳斯塔芙",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 347589,
+      "original_comments": 1798
+    },
+    {
+      "title": "【多多poi】《破晓》翻唱｜真相，会站在童话的最后【白银之城】",
+      "url": "https://www.bilibili.com/video/BV11HCDzGEcU",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:33.3万 | 弹幕:19 | UP主:多多poi丶",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 333238,
+      "original_comments": 19
+    },
+    {
+      "title": "毁灭博士喝大了！非得跟他们打",
+      "url": "https://www.bilibili.com/video/BV16EmUz3EH1",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:32.4万 | 弹幕:639 | UP主:特效小哥studio",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 324272,
+      "original_comments": 639
+    },
+    {
+      "title": "完美的时间线",
+      "url": "https://www.bilibili.com/video/BV16nU3zME8q",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:24.6万 | 弹幕:187 | UP主:爱维Q",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 246236,
+      "original_comments": 187
+    },
+    {
+      "title": "所有人，立即观察乳头！",
+      "url": "https://www.bilibili.com/video/BV1f9CQzuEy8",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:16.1万 | 弹幕:389 | UP主:这个月-",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 160523,
+      "original_comments": 389
+    },
+    {
+      "title": "Red Dead Redemption",
+      "url": "https://store.steampowered.com/app/2668510",
       "source": "Steam",
       "score": 5,
-      "summary": "-60% | $99",
+      "summary": "-60% | $20",
       "categories": [
         "其他"
       ],
@@ -291,15 +255,27 @@
       "original_comments": 0
     },
     {
-      "title": "MONSTER HUNTER SERIES PACK",
-      "url": "https://store.steampowered.com/app/78134",
+      "title": "Marathon",
+      "url": "https://store.steampowered.com/app/3065800",
       "source": "Steam",
       "score": 5,
-      "summary": "-58% | $150",
+      "summary": "-50% | $20",
       "categories": [
         "其他"
       ],
-      "original_score": 5900,
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "url": "https://store.steampowered.com/app/1888160",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $30",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
       "original_comments": 0
     },
     {
@@ -307,7 +283,7 @@
       "url": "https://store.steampowered.com/app/3240220",
       "source": "Steam",
       "score": 5,
-      "summary": "-50% | $74",
+      "summary": "-50% | $15",
       "categories": [
         "其他"
       ],
@@ -319,7 +295,7 @@
       "url": "https://store.steampowered.com/app/3764200",
       "source": "Steam",
       "score": 5,
-      "summary": "-43% | $198",
+      "summary": "-43% | $40",
       "categories": [
         "其他"
       ],
@@ -327,11 +303,23 @@
       "original_comments": 0
     },
     {
+      "title": "Witchfire",
+      "url": "https://store.steampowered.com/app/3156770",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $28",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
       "title": "ACE COMBAT 8: WINGS OF THEVE",
       "url": "https://store.steampowered.com/app/2288340",
       "source": "Steam",
       "score": 5,
-      "summary": "-30% | $209",
+      "summary": "-30% | $49",
       "categories": [
         "其他"
       ],
@@ -339,47 +327,11 @@
       "original_comments": 0
     },
     {
-      "title": "Palworld",
-      "url": "https://store.steampowered.com/app/1623730",
+      "title": "Dirt Town",
+      "url": "https://store.steampowered.com/app/5275590",
       "source": "Steam",
       "score": 5,
-      "summary": "-30% | $76",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 3100,
-      "original_comments": 0
-    },
-    {
-      "title": "Big Walk",
-      "url": "https://store.steampowered.com/app/1478500",
-      "source": "Steam",
-      "score": 5,
-      "summary": "-25% | $58",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 2600,
-      "original_comments": 0
-    },
-    {
-      "title": "Monster Hunter Wilds",
-      "url": "https://store.steampowered.com/app/2246340",
-      "source": "Steam",
-      "score": 5,
-      "summary": "-25% | $148",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 2600,
-      "original_comments": 0
-    },
-    {
-      "title": "Stuck On Me",
-      "url": "https://store.steampowered.com/app/5589670",
-      "source": "Steam",
-      "score": 5,
-      "summary": "-20% | $15",
+      "summary": "-20% | $20",
       "categories": [
         "其他"
       ],
@@ -387,64 +339,28 @@
       "original_comments": 0
     },
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g",
-      "source": "Hacker News",
+      "title": "Abyssal Lapidary",
+      "url": "https://store.steampowered.com/app/3797790",
+      "source": "Steam",
       "score": 5,
-      "summary": "",
+      "summary": "-12% | $16",
       "categories": [
         "其他"
       ],
-      "original_score": 1867,
-      "original_comments": 955
+      "original_score": 1300,
+      "original_comments": 0
     },
     {
-      "title": "OpenPilot 1.0",
-      "url": "https://blog.comma.ai/openpilot1.0/",
-      "source": "Hacker News",
+      "title": "Standard Procedures",
+      "url": "https://store.steampowered.com/app/3585490",
+      "source": "Steam",
       "score": 5,
-      "summary": "",
+      "summary": "-10% | $9",
       "categories": [
         "其他"
       ],
-      "original_score": 643,
-      "original_comments": 248
-    },
-    {
-      "title": "We call upon Congress to protect open source and open-weight A.I.",
-      "url": "https://openintelligence.foundation/protect-open-models/",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 414,
-      "original_comments": 187
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 354,
-      "original_comments": 120
-    },
-    {
-      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-      "url": "https://www.health100.com/phr_privacy_policy",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 344,
-      "original_comments": 100
+      "original_score": 1100,
+      "original_comments": 0
     },
     {
       "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
@@ -455,20 +371,8 @@
       "categories": [
         "其他"
       ],
-      "original_score": 271,
-      "original_comments": 52
-    },
-    {
-      "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-      "url": "https://news.ycombinator.com/item?id=50908326",
-      "source": "Hacker News",
-      "score": 5,
-      "summary": "",
-      "categories": [
-        "其他"
-      ],
-      "original_score": 251,
-      "original_comments": 229
+      "original_score": 962,
+      "original_comments": 300
     },
     {
       "title": "Gemini Decision 2",
@@ -479,136 +383,232 @@
       "categories": [
         "其他"
       ],
-      "original_score": 249,
-      "original_comments": 85
+      "original_score": 585,
+      "original_comments": 173
     },
     {
-      "title": "ZRuby: A Ruby Implementation in Zig",
-      "url": "https://github.com/tenderlove/zruby",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 213,
-      "original_comments": 41
+      "original_score": 442,
+      "original_comments": 264
     },
     {
-      "title": "Ask HN: Is Hacker News getting slower?",
-      "url": "https://news.ycombinator.com/item?id=50910683",
+      "title": "Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 209,
-      "original_comments": 115
+      "original_score": 407,
+      "original_comments": 193
     },
     {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 175,
-      "original_comments": 105
+      "original_score": 383,
+      "original_comments": 75
     },
     {
-      "title": "Owl attacks persist outside Boston, despite capture of top suspect",
-      "url": "https://www.nytimes.com/2026/12/10/us/owl-attacks-brookline-massachusetts.html",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 155,
-      "original_comments": 111
+      "original_score": 332,
+      "original_comments": 113
     },
     {
-      "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-      "url": "https://github.com/rfgplk/fibmalloc",
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 151,
-      "original_comments": 45
+      "original_score": 268,
+      "original_comments": 101
     },
     {
-      "title": "This weight does not spark joy",
-      "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/",
+      "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+      "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 118,
-      "original_comments": 16
+      "original_score": 246,
+      "original_comments": 101
     },
     {
-      "title": "Sprites 2",
-      "url": "https://docs.fly.io/sprites/sprites-2/overview",
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 117,
-      "original_comments": 78
+      "original_score": 235,
+      "original_comments": 71
     },
     {
-      "title": "AI was cheap until we couldn't work without it",
-      "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+      "title": "Ubiquiti Introduces UniFi Remote and Hardware KVM",
+      "url": "https://blog.ui.com/article/introducing-unifi-remote",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 112,
-      "original_comments": 162
+      "original_score": 221,
+      "original_comments": 87
     },
     {
-      "title": "Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)",
-      "url": "https://github.com/cleett/amda",
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 111,
-      "original_comments": 28
+      "original_score": 218,
+      "original_comments": 150
     },
     {
-      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
-      "url": "https://news.ycombinator.com/item?id=50905886",
+      "title": "Myths of Maths: The Golden Ratio",
+      "url": "https://plus.maths.org/myths-maths-golden-ratio",
       "source": "Hacker News",
       "score": 5,
       "summary": "",
       "categories": [
         "其他"
       ],
-      "original_score": 102,
-      "original_comments": 54
+      "original_score": 190,
+      "original_comments": 62
     },
     {
-      "title": "🔫 CS:GO 大盘指数 638.08 📈+0.47(+0.07%)",
+      "title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "url": "https://arxiv.org/abs/2612.23815",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 163,
+      "original_comments": 55
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 101,
+      "original_comments": 44
+    },
+    {
+      "title": "Pwned Rewind: Your Data Breach History in Review",
+      "url": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 101,
+      "original_comments": 25
+    },
+    {
+      "title": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1059",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1049",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$399",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Defilade",
+      "url": "https://store.steampowered.com/app/5246700",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$19",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Controller",
+      "url": "https://store.steampowered.com/app/4165870",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$99",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 647.93 📈+1.33(+0.21%)",
       "url": "https://firepulse.com.cn/#/home",
       "source": "CSGO大盘",
       "score": 9,
-      "comments": 454059,
-      "summary": "今日 638.08 | 📈 +0.47(+0.07%) | 最高 638.19 最低 636.7 | 连涨 1天 | 成交额 ¥1744万 | 成交量 454059件 | 📈2069 ➡2948 📉2581"
+      "comments": 100623,
+      "summary": "今日 647.93 | 📈 +1.33(+0.21%) | 最高 647.94 最低 646.53 | 连涨 2天 | 成交额 ¥360万 | 成交量 100623件 | 📈1470 ➡4961 📉1167"
     }
   ]
 }
