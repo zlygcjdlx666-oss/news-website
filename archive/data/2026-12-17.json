@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-17",
+  "commentary": "先聊CSGO大盘，657点、成交额五千多万，看着挺热闹对吧？但我劝各位冷静——连涨两天就喊“抄底上车”的，跟考研政治抄材料的那帮人本质上是同一个物种，都指望两小时速成，结果一个亏钱一个背锅。说到考研，359万播放的“抄材料速成大题”，弹幕6.5万，这数据说明什么？说明大家不是想学政治，是想学怎么用最短时间糊弄过去——行吧，至少诚实。\n\n再看B站热门，日食记那条“回应”248万播放、2941条弹幕，这弹幕密度低得离谱，说明观众不是来看热闹的，是来听解释的，信不信另说。还有“蜈蚣船”90万播放，我点进去之前以为是恐怖片，出来发现是海鲜市场，B站观众的口味，我是真服。\n\n今日金句：速成的东西，除了泡面，都别信。",
+  "news": [
+    {
+      "title": "考研政治抄材料（2小时速成大题）",
+      "url": "https://www.bilibili.com/video/BV1EUCfzoEmC",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:359.3万 | 弹幕:6.5万 | UP主:澄潇宇",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3593150,
+      "original_comments": 65474
+    },
+    {
+      "title": "点击看我的回应。",
+      "url": "https://www.bilibili.com/video/BV1zYCXzkEX9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:248.3万 | 弹幕:2941 | UP主:日食记",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2482513,
+      "original_comments": 2941
+    },
+    {
+      "title": "【独家】《第一序列 第二季》第1集 滴水之恩【12月国创】",
+      "url": "https://www.bilibili.com/video/BV1SZCRzPEk5",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:231.9万 | 弹幕:8420 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2318507,
+      "original_comments": 8420
+    },
+    {
+      "title": "大牙 || 27考研政治——分析题抄材料教程！",
+      "url": "https://www.bilibili.com/video/BV1R9mSzKET1",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:199.5万 | 弹幕:23.8万 | UP主:大牙考研",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1995480,
+      "original_comments": 238067
+    },
+    {
+      "title": "毁灭博士喝大了！非得跟他们打",
+      "url": "https://www.bilibili.com/video/BV16EmUz3EH1",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:192.1万 | 弹幕:3094 | UP主:特效小哥studio",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1920727,
+      "original_comments": 3094
+    },
+    {
+      "title": "逆 天 复 联 5",
+      "url": "https://www.bilibili.com/video/BV1immmzaEm4",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:116.7万 | 弹幕:481 | UP主:瑄羽猫",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1167284,
+      "original_comments": 481
+    },
+    {
+      "title": "蜈 ！蚣 ！船 ！！！",
+      "url": "https://www.bilibili.com/video/BV1DAmDzFEtQ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:90.1万 | 弹幕:1809 | UP主:江肥肠",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 900633,
+      "original_comments": 1809
+    },
+    {
+      "title": "《洛克王国：世界》S6赛季「共绘祈愿」PV首曝，12月31日一起梦回童年！",
+      "url": "https://www.bilibili.com/video/BV1mxmSzsEW2",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:89.6万 | 弹幕:461 | UP主:洛克王国世界",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 895777,
+      "original_comments": 461
+    },
+    {
+      "title": "女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1tPmUzDEVi",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:86.6万 | 弹幕:350 | UP主:真誠最高",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 866083,
+      "original_comments": 350
+    },
+    {
+      "title": "这女NPC是真顶啊！",
+      "url": "https://www.bilibili.com/video/BV16gUTzbEUF",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:71.5万 | 弹幕:278 | UP主:国电武术馆馆长",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 715372,
+      "original_comments": 278
+    },
+    {
+      "title": "不用谢我 举手之劳",
+      "url": "https://www.bilibili.com/video/BV1NxmmzmEa6",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:70.7万 | 弹幕:441 | UP主:大雄哥Dxg",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 707047,
+      "original_comments": 441
+    },
+    {
+      "title": "《长官我不想干了》",
+      "url": "https://www.bilibili.com/video/BV1ogmQzVERc",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:70.2万 | 弹幕:1133 | UP主:伤心欲茄222",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 702007,
+      "original_comments": 1133
+    },
+    {
+      "title": "22岁没工作但能看到怪物？！《除秽少女》第一集【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1BPUczuEJc",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:64.6万 | 弹幕:179 | UP主:少年白与花",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 646366,
+      "original_comments": 179
+    },
+    {
+      "title": "我四级听力就这么听的",
+      "url": "https://www.bilibili.com/video/BV1XFCUzUE77",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:63.0万 | 弹幕:828 | UP主:苹果今夜不乡",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 629834,
+      "original_comments": 828
+    },
+    {
+      "title": "【纪录片】人生一串 第四季 07 八仙串店",
+      "url": "https://www.bilibili.com/video/BV1L8U3zAE4d",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:61.9万 | 弹幕:619 | UP主:哔哩哔哩纪录片",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 619050,
+      "original_comments": 619
+    },
+    {
+      "title": "厄什栗！没有你我怎么办QAQ",
+      "url": "https://www.bilibili.com/video/BV16nmDzmEXJ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:56.3万 | 弹幕:266 | UP主:棉花大哥哥",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 562818,
+      "original_comments": 266
+    },
+    {
+      "title": "这才是我想看到的链锯人电次和蕾塞的结局",
+      "url": "https://www.bilibili.com/video/BV1m8mQz8EXo",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:51.6万 | 弹幕:160 | UP主:鲁鲁修之梦",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 515921,
+      "original_comments": 160
+    },
+    {
+      "title": "【萌黄一槽】我爱罗[冬日限定]全技能爆料，比雪花先落到你身上的是...",
+      "url": "https://www.bilibili.com/video/BV1FFmfzNEqG",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:36.2万 | 弹幕:1501 | UP主:火影忍者手游情报君",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 361504,
+      "original_comments": 1501
+    },
+    {
+      "title": "剑网3 ×道诡异仙×火旺|嘘！祂们来了！联动主题曲MV《信假为真》上映",
+      "url": "https://www.bilibili.com/video/BV1cGmdzbEsN",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:34.9万 | 弹幕:726 | UP主:剑网3",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 349098,
+      "original_comments": 726
+    },
+    {
+      "title": "谁给黑粉说我死了的",
+      "url": "https://www.bilibili.com/video/BV1fcmfzYEoR",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:33.6万 | 弹幕:1488 | UP主:逗比的雀巢",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 336140,
+      "original_comments": 1488
+    },
+    {
+      "title": "Dying Light 2: Reloaded Edition",
+      "url": "https://store.steampowered.com/app/129576",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-90% | $159",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 9100,
+      "original_comments": 0
+    },
+    {
+      "title": "ASTRONEER",
+      "url": "https://store.steampowered.com/app/361420",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-90% | $60",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 9100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $674",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "ARMORED CORE™ VI FIRES OF RUBICON™",
+      "url": "https://store.steampowered.com/app/1888160",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $899",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Marathon",
+      "url": "https://store.steampowered.com/app/3065800",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $574",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "url": "https://store.steampowered.com/app/3764200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-43% | $1139",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4400,
+      "original_comments": 0
+    },
+    {
+      "title": "The end of Anna's Archive",
+      "url": "https://annas-archive.gl/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3587,
+      "original_comments": 908
+    },
+    {
+      "title": "ACE COMBAT 8: WINGS OF THEVE",
+      "url": "https://store.steampowered.com/app/2288340",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $1399",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Big Walk",
+      "url": "https://store.steampowered.com/app/1478500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $336",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "url": "https://news.ycombinator.com/item?id=50927980",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2137,
+      "original_comments": 856
+    },
+    {
+      "title": "Dirt Town",
+      "url": "https://store.steampowered.com/app/5275590",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $464",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Stuck On Me",
+      "url": "https://store.steampowered.com/app/5589670",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $104",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1510,
+      "original_comments": 427
+    },
+    {
+      "title": "Windscribe Is Leaving Canada",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 653,
+      "original_comments": 143
+    },
+    {
+      "title": "Opensky – Open-source alternative to OpenAI Skydive",
+      "url": "https://github.com/saadkamal/opensky",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 568,
+      "original_comments": 149
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 563,
+      "original_comments": 234
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 545,
+      "original_comments": 226
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "url": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 534,
+      "original_comments": 389
+    },
+    {
+      "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 533,
+      "original_comments": 142
+    },
+    {
+      "title": "Micron and Apple expand partnership with American-made memory",
+      "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 502,
+      "original_comments": 245
+    },
+    {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "url": "https://news.ycombinator.com/item?id=50933107",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 409,
+      "original_comments": 184
+    },
+    {
+      "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 404,
+      "original_comments": 99
+    },
+    {
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "url": "https://wisdomtable.ai/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 387,
+      "original_comments": 111
+    },
+    {
+      "title": "Upcoming Critical PHP Security Release",
+      "url": "https://www.php.net/archive/2026.php",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 347,
+      "original_comments": 212
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 340,
+      "original_comments": 130
+    },
+    {
+      "title": "What's using all my System Data on iOS?",
+      "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 274,
+      "original_comments": 82
+    },
+    {
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 256,
+      "original_comments": 77
+    },
+    {
+      "title": "2027 is prime year",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 225,
+      "original_comments": 53
+    },
+    {
+      "title": "FreeBSD 15.2",
+      "url": "https://www.freebsd.org/releases/15.2R/relnotes/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 192,
+      "original_comments": 51
+    },
+    {
+      "title": "Typography of Neon Genesis Evangelion (2019)",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 156,
+      "original_comments": 21
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 657.09 📈+10.49(+1.62%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 1057276,
+      "summary": "今日 657.09 | 📈 +10.49(+1.62%) | 最高 659.55 最低 646.53 | 连涨 2天 | 成交额 ¥5671万 | 成交量 1057276件 | 📈3286 ➡1556 📉2756"
+    }
+  ]
+}
