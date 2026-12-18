@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-18",
+  "commentary": "CSGO大盘指数663.51，连涨三天，成交额五千多万，看着挺热闹是吧？但我劝各位别急着上头——成交量100万件，涨跌家数2758比3177，跌的比涨的多，这叫什么？这叫“指数在跳舞，韭菜在挨刀”。饰品市场跟股市一个德行，追涨杀跌的人永远在给庄家抬轿子。\n\n再说B站那考研政治抄材料，600万播放，10万弹幕，我直接笑出声。两小时速成大题，合着考研政治从“背多分”进化成“抄多分”了？当年我们背肖四背到凌晨三点，现在的小孩直接Ctrl+C、Ctrl+V上考场，时代确实变了，但变的不是考试难度，是人的胆子。\n\n最让我绷不住的是那个“伪人能不能上电梯得看我心情”，334万播放。这届网友的精神状态已经抽象到这种程度了，一个电梯都能整出哲学命题。挺好，至少比看荣梓杉那条强——从朱朝阳到刑拘，这剧本比《隐秘的角落》还隐秘，建议编剧都不敢这么写。\n\n今日金句：指数连涨三天不代表你账户回血，播放量破百万不代表内容有脑子——这年头，热闹和门道，永远是两码事。",
+  "news": [
+    {
+      "title": "考研政治抄材料（2小时速成大题）",
+      "url": "https://www.bilibili.com/video/BV1EUCfzoEmC",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:603.0万 | 弹幕:10.5万 | UP主:澄潇宇",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6029691,
+      "original_comments": 105168
+    },
+    {
+      "title": "《五条悟の小曲》《新宿决战の小曲》认真的雪DJ",
+      "url": "https://www.bilibili.com/video/BV1q4U3zPEfL",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:404.7万 | 弹幕:677 | UP主:XFinds寻宝",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4046685,
+      "original_comments": 677
+    },
+    {
+      "title": "伪人能不能上电梯得看我心情",
+      "url": "https://www.bilibili.com/video/BV1dEm9z1EPZ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:334.5万 | 弹幕:695 | UP主:拧不动啊真拧不动",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3345068,
+      "original_comments": 695
+    },
+    {
+      "title": "沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！",
+      "url": "https://www.bilibili.com/video/BV1WEmXzoEGc",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:240.0万 | 弹幕:1144 | UP主:Crazy-face",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2399815,
+      "original_comments": 1144
+    },
+    {
+      "title": "《我家闹人了》",
+      "url": "https://www.bilibili.com/video/BV1XAmRz1EQy",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:231.5万 | 弹幕:1406 | UP主:Flicker2045",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2315216,
+      "original_comments": 1406
+    },
+    {
+      "title": "代驾迎来最憋屈的一集",
+      "url": "https://www.bilibili.com/video/BV1fzmozfEYt",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:161.9万 | 弹幕:579 | UP主:粤知一二",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1619375,
+      "original_comments": 579
+    },
+    {
+      "title": "【独家】《第一序列 第二季》第2集 齐天大圣【12月国创】",
+      "url": "https://www.bilibili.com/video/BV1xNCdzbEz8",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:135.1万 | 弹幕:1396 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1351173,
+      "original_comments": 1396
+    },
+    {
+      "title": "苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随",
+      "url": "https://www.bilibili.com/video/BV1oxmZz4EPL",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:128.2万 | 弹幕:1118 | UP主:时命AIGC",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1281674,
+      "original_comments": 1118
+    },
+    {
+      "title": "下雪天宅家的快乐，是巧克力草莓蛋糕给的，懒人快乐“解药”",
+      "url": "https://www.bilibili.com/video/BV1oEmdzWEJS",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:127.7万 | 弹幕:338 | UP主:留意炫饭吖",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1276947,
+      "original_comments": 338
+    },
+    {
+      "title": "聚众银乱？荣梓杉涉嫌强奸罪被刑拘！从朱朝阳到荣某某，荣梓杉经历了什么？",
+      "url": "https://www.bilibili.com/video/BV1yUmZzrEgh",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:108.5万 | 弹幕:2218 | UP主:达芬奇矩阵",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1084514,
+      "original_comments": 2218
+    },
+    {
+      "title": "【深渊的呼唤Ⅹ】宣传视频——《狱城狂欢-Chrome Rebellion》首发： —— “你，对就是你！你对周遭感到憎恶吗？”",
+      "url": "https://www.bilibili.com/video/BV1D6UezXEco",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:90.1万 | 弹幕:2631 | UP主:网易第五人格手游",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 901211,
+      "original_comments": 2631
+    },
+    {
+      "title": "《复联5》剧透点评！漫威的绝望！哈哈！",
+      "url": "https://www.bilibili.com/video/BV1SEUhz3ERy",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:87.7万 | 弹幕:7076 | UP主:BuriedAlien",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 876685,
+      "original_comments": 7076
+    },
+    {
+      "title": "一口气跳完2026年热门舞蹈！",
+      "url": "https://www.bilibili.com/video/BV1sFUtzoErg",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:64.9万 | 弹幕:952 | UP主:伢伢gagako",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 649178,
+      "original_comments": 952
+    },
+    {
+      "title": "欧洲为何迷恋暗黑童话?原著隐藏了哪些历史真相",
+      "url": "https://www.bilibili.com/video/BV16omZzKERN",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:56.9万 | 弹幕:636 | UP主:一万也",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 568822,
+      "original_comments": 636
+    },
+    {
+      "title": "Gut Genug⚡《你已足够废》废废已废废⚡【AI 音乐】",
+      "url": "https://www.bilibili.com/video/BV1ymmdzeEcu",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:48.5万 | 弹幕:392 | UP主:青时晚",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 485241,
+      "original_comments": 392
+    },
+    {
+      "title": "命运让他们彼此对立，也让他们彼此靠近【2】",
+      "url": "https://www.bilibili.com/video/BV1K6Utz8ECj",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:43.9万 | 弹幕:4966 | UP主:Foyege弗曳哥",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 439254,
+      "original_comments": 4966
+    },
+    {
+      "title": "罗天♂大醮",
+      "url": "https://www.bilibili.com/video/BV1inUTzQEJN",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:29.7万 | 弹幕:255 | UP主:泽野螳螂",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 296547,
+      "original_comments": 255
+    },
+    {
+      "title": "当我们迷恋“港风”，到底在迷恋什么？",
+      "url": "https://www.bilibili.com/video/BV1xuUazTEKA",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:25.7万 | 弹幕:660 | UP主:狂阿弥_",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 256823,
+      "original_comments": 660
+    },
+    {
+      "title": "【官営投稿】何にもできない！！！ ft.重音テト",
+      "url": "https://www.bilibili.com/video/BV1ZxUezAEjF",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:9.5万 | 弹幕:4639 | UP主:花生p_official",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 94618,
+      "original_comments": 4639
+    },
+    {
+      "title": "在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】",
+      "url": "https://www.bilibili.com/video/BV1TUUezEE2P",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:6.5万 | 弹幕:244 | UP主:土豆味小哲",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 64856,
+      "original_comments": 244
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Kingdom Come: Deliverance II",
+      "url": "https://store.steampowered.com/app/1771300",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "007 First Light",
+      "url": "https://store.steampowered.com/app/3768760",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $35",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "url": "https://store.steampowered.com/app/4435490",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $49",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Bodycam",
+      "url": "https://store.steampowered.com/app/2406770",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $25",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Forza Horizon 6",
+      "url": "https://store.steampowered.com/app/2483190",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $52",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Dirt Town",
+      "url": "https://store.steampowered.com/app/5275590",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Crimson Desert Enhanced",
+      "url": "https://store.steampowered.com/app/3321460",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $56",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Own Your Phone",
+      "url": "https://www.ownyourphone.org/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1887,
+      "original_comments": 536
+    },
+    {
+      "title": "Bill C-22's passage is a generational mistake",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1572,
+      "original_comments": 442
+    },
+    {
+      "title": "Mistral 5 Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1520,
+      "original_comments": 365
+    },
+    {
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 982,
+      "original_comments": 570
+    },
+    {
+      "title": "Unshredding the Epstein Files",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 803,
+      "original_comments": 293
+    },
+    {
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 636,
+      "original_comments": 376
+    },
+    {
+      "title": "The Hacker News community in your city",
+      "url": "https://meet.hn",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 602,
+      "original_comments": 219
+    },
+    {
+      "title": "Show HN: Everything Is Shit Now",
+      "url": "https://enshittification.peng.ly/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 576,
+      "original_comments": 288
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 521,
+      "original_comments": 250
+    },
+    {
+      "title": "UK House of Lords to be scrapped in Burnham's 10-year plan",
+      "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 432,
+      "original_comments": 499
+    },
+    {
+      "title": "Magnolia, a free post-quantum CA operated in Europe",
+      "url": "https://blog.magnolia-ca.eu/hello/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 431,
+      "original_comments": 63
+    },
+    {
+      "title": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 421,
+      "original_comments": 121
+    },
+    {
+      "title": "Keycloak authentication bypass/account takeover vulnerability",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 421,
+      "original_comments": 130
+    },
+    {
+      "title": "Gmail \"Send as\" for third-party accounts is staying",
+      "url": "https://support.google.com/mail/answer/17101213?hl=en",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 385,
+      "original_comments": 161
+    },
+    {
+      "title": "IP address retention by ISPs approved in Germany",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 283,
+      "original_comments": 202
+    },
+    {
+      "title": "Pangram Bounty Claimed",
+      "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 272,
+      "original_comments": 213
+    },
+    {
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 242,
+      "original_comments": 92
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "url": "https://github.com/web-casa/divemakeup",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 187,
+      "original_comments": 92
+    },
+    {
+      "title": "My first hardware project in Shenzhen",
+      "url": "https://livingmechanisms.com/blog/piaf-in-shenzhen/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 175,
+      "original_comments": 72
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 663.51 📈+6.75(+1.03%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 1008505,
+      "summary": "今日 663.51 | 📈 +6.75(+1.03%) | 最高 663.51 最低 656.09 | 连涨 3天 | 成交额 ¥5089万 | 成交量 1008505件 | 📈2758 ➡1663 📉3177"
+    }
+  ]
+}
