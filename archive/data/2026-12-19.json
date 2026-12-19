@@ -1,0 +1,647 @@
+{
+  "date": "2026-12-19",
+  "commentary": "今天这几条新闻放一块儿看，味儿太冲了。先说枪杀医保CEO那个，35年起底，道歉、家属含泪，流程走得很感动——但你琢磨琢磨，一个美国人的命，判了个顶格，可美国医保系统每年“合法”送走多少人？杀人偿命没毛病，但大伙儿真正愤怒的是那套让人看不上病、付不起账单的烂账，判一个杀手能治好这病根吗？\n\n再把日本和芯片那两条拼起来看，更绝。日本一边喊中国“最大战略挑战”，军费猛加；特朗普转头说“不卖芯片给中国相当荒唐”。一个在东亚磨刀，一个在硅谷数钱，嘴上喊得凶，生意照做。这就是国际政治的真面目——盟友是盟友，算盘是算盘。\n\n最提神的其实是欧盟罚TikTok 19亿，罪名是“成瘾性设计”。得了吧，家长都管不住孩子刷手机，指望罚单治瘾头？真要治，先把自己那边游戏公司收一收。\n\n今日金句：这世界最不缺的，就是一边骂人一边数钱的手。",
+  "news": [
+    {
+      "title": "枪杀医保CEO的路易吉·曼吉奥内被判35年以上监禁",
+      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 9,
+      "summary": "美国联合健康保险CEO布赖恩·汤普森遇害案宣判，凶手路易吉·曼吉奥内被判处35年以上监禁，庭审中其详细道歉，受害者家属含泪作证。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "TikTok被罚19亿欧元并被要求停止“成瘾性设计”",
+      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 9,
+      "summary": "欧盟对TikTok开出19亿欧元巨额罚单，指其存在成瘾性功能设计，TikTok表示强烈反对并将提起上诉。",
+      "categories": [
+        "科技",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "美国多州起诉OpenAI、Anthropic和谷歌，要求约束“超危险”AI",
+      "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 9,
+      "summary": "美国多州联合起诉三大AI公司，要求强制实施安全措施，包括让AI企业为其模型造成的损害承担责任。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "加密货币盗窃金额突破90亿美元创历史新高",
+      "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "研究人员称加密货币盗窃案激增，其中币安交易所遭63亿美元史上最大规模盗窃，成为主要推手。",
+      "categories": [
+        "财经",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "日本批准大幅增加国防开支，称中国为“最大战略挑战”",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "日本通过国防开支大幅增长计划，将中国列为最大战略挑战，北京指责东京威胁地区和平。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "日本央行再度加息，全年加息次数创1989年以来最多",
+      "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "日本央行年内第三次加息以应对通胀，全年加息次数为1989年以来最多，结束本年度货币政策。",
+      "categories": [
+        "财经",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "特朗普最后一刻否决爱泼斯坦法案",
+      "url": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "特朗普在法案即将生效前20分钟致信众议院予以否决，新爱泼斯坦档案公开前景因此变得不确定。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "特朗普称不卖芯片给中国“相当荒唐”",
+      "url": "https://s.weibo.com/weibo?q=%E7%89%B9%E6%9C%97%E6%99%AE%E8%AF%B4%E4%B8%8D%E5%8D%96%E7%BB%99%E4%B8%AD%E5%9B%BD%E8%8A%AF%E7%89%87%E7%9B%B8%E5%BD%93%E8%8D%92%E5%94%90&t=31",
+      "source": "微博热搜",
+      "score": 8,
+      "summary": "特朗普就芯片出口中国发表最新表态，称不卖给中国芯片相当荒唐，引发广泛关注。",
+      "categories": [
+        "国际",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "美商务部长卢特尼克因英伟达芯片走私丑闻面临辞职呼声",
+      "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "卢特尼克在激烈听证会上拒绝为英伟达芯片流入中国担责，称参议员引用“假新闻”，遭共和党人批评。",
+      "categories": [
+        "国际",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Redis确认GitHub遭入侵：被劫持账号攻击签名密钥",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "source": "Hacker News",
+      "score": 8,
+      "summary": "Redis证实其GitHub仓库遭入侵，攻击者利用被劫持账号攻击签名密钥，引发开源供应链安全担忧。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 310,
+      "original_comments": 121
+    },
+    {
+      "title": "思科CVSS 10.0防火墙高危漏洞正被利用",
+      "url": "https://www.solidot.org/story?sid=86209",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "思科披露Secure Firewall ASA和FTD存在CVSS 10.0满分漏洞，允许未认证攻击者执行任意代码，目前正被利用。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "乌克兰袭击俄罗斯通往克里米亚的桥梁",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "乌方袭击俄通往克里米亚的桥梁，俄交通部称列车服务一度暂停，但损害程度尚不明确。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Anthropic公布数百项潜在生物学AI发现",
+      "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "Anthropic公布数百项AI生成的生物学假说，并提供最高1亿美元资助科学家进行实验验证。",
+      "categories": [
+        "科技",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Anthropic出资1亿美元验证AI生成的生物学猜想",
+      "url": "https://www.solidot.org/story?sid=86206",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "Claude智能体团队两个月内生成数万个新生物学假说，Anthropic设1亿美元基金支持独立研究者实验验证。",
+      "categories": [
+        "科技",
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国首相伯纳姆十年计划拟废除上议院",
+      "url": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "英国首相伯纳姆公布十年改革计划，拟以间接选举的参议院取代上议院，白金汉宫就细节寻求保证。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "英国央行以微弱票数维持利率4%，2月或加息",
+      "url": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "英国央行意外维持利率在4%，投票结果胶着，分析师此前多预期加息以抑制物价上涨。",
+      "categories": [
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Poundland获最后一刻救援交易，保住逾万个岗位",
+      "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "英国折扣零售商Poundland在最后时刻达成救援协议，保住逾1万个工作岗位，其在英爱约有600家门店。",
+      "categories": [
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "智利消防员和林业工人因纵火致138人死亡获重刑",
+      "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "智利7名被告因2024年纵火致138人死亡，分别被判处20至38年监禁。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "网络攻击数量前所未有，专家解析背后原因",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "近两个月黑客攻击激增，波及多项服务和知名品牌，专家分析这一前所未有的攻击潮成因。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "微软和亚马逊加入特朗普AI协议，科技高管警告网络攻击加剧",
+      "url": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 8,
+      "summary": "微软总裁布拉德·史密斯称科技业正“艰难应对网络攻击”，微软与亚马逊加入特朗普的AI协议。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "CockroachDB新版本将转为闭源",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "source": "Hacker News",
+      "score": 8,
+      "summary": "分布式数据库CockroachDB宣布新版本将不再开源，引发开发者社区对开源商业模式的热议。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 392,
+      "original_comments": 244
+    },
+    {
+      "title": "DeepSeek-V4.1-Flash-1214发布：开放权重、百万上下文",
+      "url": "https://www.producthunt.com/products/deepseek",
+      "source": "Product Hunt",
+      "score": 8,
+      "summary": "DeepSeek推出V4.1-Flash-1214开放权重模型，支持100万token上下文和并行工具调用。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "谷歌开始限制未登录用户查看搜索结果",
+      "url": "https://www.solidot.org/story?sid=86202",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "谷歌对未登录桌面用户仅展示搜索结果前三页，继续翻页需登录验证，被视为遏制网页抓取之举。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "加州警方破获价值逾2亿美元的英伟达芯片盗窃案",
+      "url": "https://www.solidot.org/story?sid=86204",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "南加州高速追捕行动中查获约2亿美元被盗英伟达计算芯片，另发现第二辆被盗卡车，两人被捕。",
+      "categories": [
+        "社会",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Windows 11更新KB5135566安装失败，或需重装系统",
+      "url": "https://www.solidot.org/story?sid=86205",
+      "source": "Solidot",
+      "score": 8,
+      "summary": "大量用户报告Windows 11累积更新KB5135566安装失败返回0x800f081f错误，微软称解决或需重装系统。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "伊丽莎白·霍姆斯寻求推翻欺诈定罪",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 8,
+      "summary": "Theranos前CEO霍姆斯的律师称检方隐瞒了对其辩护至关重要的证据，请求推翻欺诈定罪。",
+      "categories": [
+        "财经",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "专家称即便有新法，爱泼斯坦档案公开仍面临不确定路径",
+      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "特朗普政府威胁就新爱泼斯坦法案展开法律战，法律专家称这可能推迟案件新信息的披露。",
+      "categories": [
+        "国际",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "美国称数千名索马里难民可能被驱逐",
+      "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "美国国务院声称索马里难民构成“持续恐怖威胁”，数千名索马里难民可能面临驱逐。",
+      "categories": [
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "蕾哈娜作证详述洛杉矶住所遭枪击时爬行逃生",
+      "url": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 8,
+      "summary": "新解封法庭文件披露蕾哈娜住所枪击案细节，嫌疑人动机及当局称其用ChatGPT策划袭击的证据曝光。",
+      "categories": [
+        "社会",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "玛莎拉蒂跌破35万元",
+      "url": "https://s.weibo.com/weibo?q=%E7%8E%9B%E8%8E%8E%E6%8B%89%E8%92%82%E8%B7%8C%E7%A0%B435%E4%B8%87%E5%85%83&t=31",
+      "source": "微博热搜",
+      "score": 7,
+      "summary": "豪华品牌玛莎拉蒂价格跌破35万元引发热议，反映高端车市竞争加剧与价格下探趋势。",
+      "categories": [
+        "财经",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "中央农村工作会议释放三大信号",
+      "url": "https://s.weibo.com/weibo?q=%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%E4%B8%89%E5%A4%A7%E4%BF%A1%E5%8F%B7&t=31",
+      "source": "微博热搜",
+      "score": 7,
+      "summary": "中央农村工作会议召开，释放关于粮食安全、乡村振兴等三大政策信号，备受关注。",
+      "categories": [
+        "社会",
+        "财经"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "40.9%员工自费购买AI工具",
+      "url": "https://s.weibo.com/weibo?q=40.9%25%E5%91%98%E5%B7%A5%E8%87%AA%E8%B4%B9%E4%B9%B0AI%E5%B7%A5%E5%85%B7&t=31",
+      "source": "微博热搜",
+      "score": 7,
+      "summary": "调查显示40.9%的员工自掏腰包购买AI工具用于工作，反映AI办公普及与职场新趋势。",
+      "categories": [
+        "科技",
+        "社会"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "一名女性在冬天会进入类冬眠状态",
+      "url": "https://www.solidot.org/story?sid=86210",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "阿姆斯特丹大学报告罕见病例：一名女性每逢冬季反复出现体温过低和活动量减少的类冬眠综合征。",
+      "categories": [
+        "科学"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "苹果限制账号换区，新增90天等待期",
+      "url": "https://www.solidot.org/story?sid=86208",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "苹果中国官网发布账户换区新规，自2027年1月起增加90天等待期，影响跨区使用习惯。",
+      "categories": [
+        "科技",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "美国影迷迎来“沙丘日”：两部大片同日上映",
+      "url": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "《复仇者联盟：末日》与《沙丘3》同日上映，票房对决被比作2023年的“芭比海默”现象。",
+      "categories": [
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "《沙丘》因服装设计师言论致中国首映取消并道歉",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "score": 7,
+      "summary": "《沙丘》片方就服装设计师言论道歉，中国多城取消点映，中国首映礼被取消。",
+      "categories": [
+        "娱乐",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Meta就Ofcom《在线安全法》罚款诉讼败诉",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "score": 7,
+      "summary": "Meta挑战英国监管机构按全球营收罚款的权力失败，法院认定Ofcom处罚权限合法。",
+      "categories": [
+        "科技",
+        "国际"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "《GTA6》需求火爆推高商店销售",
+      "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Business",
+      "score": 7,
+      "summary": "《GTA6》巨大需求叠加黑五折扣，推动11月零售销量环比增长0.3%。",
+      "categories": [
+        "财经",
+        "娱乐"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "《GTA6》在Linux上以30帧可玩",
+      "url": "https://portwatch-vi.xyz/",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "Hacker News热议《GTA6》在Linux平台以30FPS运行，引发对游戏兼容性与性能的讨论。",
+      "categories": [
+        "科技",
+        "娱乐"
+      ],
+      "original_score": 546,
+      "original_comments": 462
+    },
+    {
+      "title": "《赛博朋克2077》在M5 Max MacBook的Linux上以70帧运行",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "source": "Hacker News",
+      "score": 7,
+      "summary": "苹果M5 Max芯片MacBook运行Linux可70帧畅玩《赛博朋克2077》，展示新芯片图形性能。",
+      "categories": [
+        "科技"
+      ],
+      "original_score": 314,
+      "original_comments": 177
+    },
+    {
+      "title": "男子从电竞酒店盗窃逾70根内存条",
+      "url": "https://www.solidot.org/story?sid=86200",
+      "source": "Solidot",
+      "score": 7,
+      "summary": "湖北宜城警方破获电竞酒店内存条盗窃案，AI热潮致内存价格飙升成为作案动机。",
+      "categories": [
+        "社会",
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "2026年的3D打印进化成什么样了？",
+      "url": "https://www.bilibili.com/video/BV1Y5UYzQErF",
+      "source": "B站热门",
+      "score": 7,
+      "summary": "影视飓风探访2026年3D打印技术现状，展示消费级与工业级打印的最新突破。",
+      "categories": [
+        "科技",
+        "趣闻"
+      ],
+      "original_score": 3087415,
+      "original_comments": 3994
+    },
+    {
+      "title": "UP主自制裸眼3D体感游戏，对战DeepSeek大肥鱼",
+      "url": "https://www.bilibili.com/video/BV16QU8zfEDL",
+      "source": "B站热门",
+      "score": 7,
+      "summary": "B站UP主打造裸眼3D体感游戏并与DeepSeek AI对战，创意十足获百万播放。",
+      "categories": [
+        "科技",
+        "趣闻"
+      ],
+      "original_score": 1335973,
+      "original_comments": 390
+    },
+    {
+      "title": "XKCD：月度备份",
+      "url": "https://xkcd.com/3339/",
+      "source": "XKCD",
+      "score": 6,
+      "summary": "漫画调侃为何总被要求做备份恢复测试：很多时候恢复失败，结果什么都丢了。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "XKCD：网友",
+      "url": "https://xkcd.com/3338/",
+      "source": "XKCD",
+      "score": 6,
+      "summary": "漫画以“你好，网友”为题，幽默描绘网络友谊的微妙与温暖。",
+      "categories": [
+        "趣闻"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "source": "Hacker News",
+      "score": 6,
+      "summary": "Hacker News热议Bongo Cat互动小工具，敲键盘时猫咪同步拍打，萌趣十足。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 334,
+      "original_comments": 63
+    },
+    {
+      "title": "Space World '96：任天堂1996年展会沉浸式重现",
+      "url": "https://www.producthunt.com/products/space-world-96",
+      "source": "Product Hunt",
+      "score": 6,
+      "summary": "Product Hunt上线项目沉浸式重现任天堂1996年Space World展会，唤起复古游戏记忆。",
+      "categories": [
+        "趣闻",
+        "产品"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "用ESP32打造大男孩的电子书阅读器",
+      "url": "https://calmpilot.ink/",
+      "source": "Hacker News",
+      "score": 6,
+      "summary": "开发者用ESP32自制电子书阅读器，展示低成本硬件的创意玩法。",
+      "categories": [
+        "趣闻",
+        "科技"
+      ],
+      "original_score": 12,
+      "original_comments": 5
+    },
+    {
+      "title": "英国手语新增100个AI相关词汇",
+      "url": "https://www.solidot.org/story?sid=86201",
+      "source": "Solidot",
+      "score": 6,
+      "summary": "英国手语新增Deepfake、AI slop、机器学习等100个AI术语，填补表达空白。",
+      "categories": [
+        "趣闻",
+        "科技"
+      ],
+      "original_score": 0,
+      "original_comments": 0
+    },
+    {
+      "title": "AI MV大赛：赵本山巡演美国场《新念诗之王》",
+      "url": "https://www.bilibili.com/video/BV1FLU8zsEkD",
+      "source": "B站热门",
+      "score": 6,
+      "summary": "B站AI MV大赛作品《新念诗之王》以赵本山美国巡演为题材，创意混剪获百万播放。",
+      "categories": [
+        "趣闻",
+        "娱乐"
+      ],
+      "original_score": 1350798,
+      "original_comments": 2172
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 685.25 📈+22.79(+3.44%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 1057056,
+      "summary": "今日 685.25 | 📈 +22.79(+3.44%) | 最高 685.32 最低 662.46 | 连涨 4天 | 成交额 ¥6222万 | 成交量 1057056件 | 📈3930 ➡1667 📉2001"
+    }
+  ]
+}
