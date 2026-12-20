@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-20",
+  "commentary": "今儿个娱乐圈没什么大新闻，倒是B站热门里藏着点门道。最戳我的是那个“宿舍举办校运会”，660万播放，说明啥？说明现在的年轻人是真会玩，也是真没地儿玩。你细品，一个宿舍运动会能火成这样，本质上就是大家在用自娱自乐对抗无聊，这比那些硬凹出来的综艺强一百倍。\n\n再说CSGO大盘，连涨五天，成交额五千多万，嘴上喊着“电子竞技菜是原罪”，身体倒是很诚实嘛，指数比某些人的工资涨得都稳。还有那个“县城环球旅行被狂加微信”，97万播放，这标题我直接笑出声——现在连旅游博主都卷到县城了，主打一个“反向消费降级”，但流量一点没降级。\n\nB站这波热门榜单，说白了就是当代年轻人的精神切片：一半在宿舍里造梦，一半在县城里找乐子，中间还夹着一堆游戏和AI音乐。\n\n今日金句：**别嫌世界小，会玩的人在哪都能办奥运会。**",
+  "news": [
+    {
+      "title": "在宿舍举办了一场校运会！",
+      "url": "https://www.bilibili.com/video/BV1sYUvz7EyQ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:660.7万 | 弹幕:790 | UP主:小叮当的伙伴们",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6607229,
+      "original_comments": 790
+    },
+    {
+      "title": "2026年全球总决赛LPL纪录片《风起今朝》",
+      "url": "https://www.bilibili.com/video/BV1EkUYzYEko",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:320.2万 | 弹幕:3.0万 | UP主:哔哩哔哩纪录片",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3201536,
+      "original_comments": 29782
+    },
+    {
+      "title": "《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」",
+      "url": "https://www.bilibili.com/video/BV1WGUpzVEkW",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:234.8万 | 弹幕:1.3万 | UP主:崩坏星穹铁道",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2348239,
+      "original_comments": 12714
+    },
+    {
+      "title": "约德尔满级大佬演唱《弗雷尔卓德民谣》【AI 音乐】",
+      "url": "https://www.bilibili.com/video/BV1YkULzzEPD",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:189.5万 | 弹幕:910 | UP主:王与也行",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1894978,
+      "original_comments": 910
+    },
+    {
+      "title": "【独家】牧神记 第114集 父与子",
+      "url": "https://www.bilibili.com/video/BV1b1UVzfEzL",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:169.9万 | 弹幕:2804 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1698944,
+      "original_comments": 2804
+    },
+    {
+      "title": "妖怪自来也PV及技能初探 | 豪杰物语 妖世新篇",
+      "url": "https://www.bilibili.com/video/BV1WYUYzzEHG",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:151.6万 | 弹幕:2.0万 | UP主:火影忍者手游情报君",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1515676,
+      "original_comments": 20048
+    },
+    {
+      "title": "《天下第一刀》【年度动画巡礼】",
+      "url": "https://www.bilibili.com/video/BV17mUGzzEYD",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:128.3万 | 弹幕:772 | UP主:Flicker2045",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1283072,
+      "original_comments": 772
+    },
+    {
+      "title": "小时候我就这样打架",
+      "url": "https://www.bilibili.com/video/BV168U7zxEkC",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:117.9万 | 弹幕:1231 | UP主:乐吔chckW7X",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1178595,
+      "original_comments": 1231
+    },
+    {
+      "title": "史密斯先生在备考",
+      "url": "https://www.bilibili.com/video/BV1oQU5zCEzG",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:117.2万 | 弹幕:6331 | UP主:快乐的台长",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1172244,
+      "original_comments": 6331
+    },
+    {
+      "title": "马嘉祺独家直播全程回顾：马嘉祺TBCake【2026时代少年团系列直播】",
+      "url": "https://www.bilibili.com/video/BV1WYUYzzEuk",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:103.2万 | 弹幕:993 | UP主:时代少年团",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1031665,
+      "original_comments": 993
+    },
+    {
+      "title": "《鸣潮》共鸣者「安娜」PV | 筹码",
+      "url": "https://www.bilibili.com/video/BV1JpUpziE3v",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:101.9万 | 弹幕:2127 | UP主:鸣潮",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1019422,
+      "original_comments": 2127
+    },
+    {
+      "title": "我们拍到了蓝鲸！",
+      "url": "https://www.bilibili.com/video/BV1dAUJzQEUs",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:100.8万 | 弹幕:9685 | UP主:亿点点不一样",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1007781,
+      "original_comments": 9685
+    },
+    {
+      "title": "我在一个县城环球旅行！被狂加微信",
+      "url": "https://www.bilibili.com/video/BV16qUJzbEb2",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:97.6万 | 弹幕:955 | UP主:-欣小萌-",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 976048,
+      "original_comments": 955
+    },
+    {
+      "title": "结局！假如每过一天，你家附近就会出现一只怪物，第二十天",
+      "url": "https://www.bilibili.com/video/BV15PU7z5ERK",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:95.0万 | 弹幕:2.2万 | UP主:烟墨JIMOJI",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 950084,
+      "original_comments": 21705
+    },
+    {
+      "title": "【全网首发!】一个猜想 颠覆你对复联五的认知！",
+      "url": "https://www.bilibili.com/video/BV1s3UezCExk",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:90.7万 | 弹幕:4157 | UP主:澜山同学",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 907250,
+      "original_comments": 4157
+    },
+    {
+      "title": "GPT6.3 Astra回答“人应该怎样度过一生？”竟然如此感性和通透！",
+      "url": "https://www.bilibili.com/video/BV1VxU8zmEXE",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:69.4万 | 弹幕:1207 | UP主:大咖视野",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 693593,
+      "original_comments": 1207
+    },
+    {
+      "title": "脑婆，你带我走吧带我走吧！！！【泛式】",
+      "url": "https://www.bilibili.com/video/BV1XjUWzbEbT",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:48.9万 | 弹幕:714 | UP主:泛式",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 488977,
+      "original_comments": 714
+    },
+    {
+      "title": "“史蒂夫，你就是独一无二的”",
+      "url": "https://www.bilibili.com/video/BV1cyU5zJEfp",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:44.8万 | 弹幕:736 | UP主:CHRIS盐",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 448158,
+      "original_comments": 736
+    },
+    {
+      "title": "复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】",
+      "url": "https://www.bilibili.com/video/BV1WSUnzgEZP",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:29.7万 | 弹幕:910 | UP主:Nero_闪灵",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 297063,
+      "original_comments": 910
+    },
+    {
+      "title": "隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！",
+      "url": "https://www.bilibili.com/video/BV1MPUpzSEiU",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:25.3万 | 弹幕:744 | UP主:手艺人-隋坡",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 253141,
+      "original_comments": 744
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Sons Of The Forest",
+      "url": "https://store.steampowered.com/app/1326470",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-73% | $8",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7400,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "url": "https://store.steampowered.com/app/4435490",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $49",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2616,
+      "original_comments": 880
+    },
+    {
+      "title": "Bodycam",
+      "url": "https://store.steampowered.com/app/2406770",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $25",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Football Manager 27",
+      "url": "https://store.steampowered.com/app/4530370",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $48",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Enshrouded",
+      "url": "https://store.steampowered.com/app/1203620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $32",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Crimson Desert Enhanced",
+      "url": "https://store.steampowered.com/app/3321460",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $56",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1611,
+      "original_comments": 485
+    },
+    {
+      "title": "Don't pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 851,
+      "original_comments": 394
+    },
+    {
+      "title": "What code looks like when you're blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 424,
+      "original_comments": 52
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 410,
+      "original_comments": 373
+    },
+    {
+      "title": "Woman experienced 'hibernation-like' state in winter for more than 30 years",
+      "url": "https://www.theguardian.com/science/2026/dec/18/woman-hibernation-syndrome-winter",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 377,
+      "original_comments": 203
+    },
+    {
+      "title": "Block Anthropic traffic from your websites",
+      "url": "https://github.com/LEXUGE/robotic",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 338,
+      "original_comments": 178
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 318,
+      "original_comments": 108
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 310,
+      "original_comments": 243
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 285,
+      "original_comments": 72
+    },
+    {
+      "title": "FLAME: Modified LAME MP3 encoder",
+      "url": "https://github.com/marcoarment/flame",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 213,
+      "original_comments": 100
+    },
+    {
+      "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 189,
+      "original_comments": 115
+    },
+    {
+      "title": "Brilliant computer chip Diné weaving",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 178,
+      "original_comments": 21
+    },
+    {
+      "title": "Show HN: A web browser for going down rabbit holes",
+      "url": "https://news.ycombinator.com/item?id=50975131",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 152,
+      "original_comments": 79
+    },
+    {
+      "title": "Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel",
+      "url": "https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 129,
+      "original_comments": 9
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 123,
+      "original_comments": 40
+    },
+    {
+      "title": "US found forever chemicals, sewage sludge in milk, beef; downplayed risk",
+      "url": "https://apnews.com/article/forever-chemicals-investigation-4645c8ca5a52ea82419a0a3601027388",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 110,
+      "original_comments": 54
+    },
+    {
+      "title": "The reconstructed Simula 1986 standard is now available",
+      "url": "https://news.ycombinator.com/item?id=50929628",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 109,
+      "original_comments": 8
+    },
+    {
+      "title": "We Still Need to Memorise",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 105,
+      "original_comments": 51
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 689.8 📈+2.62(+0.38%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 1063641,
+      "summary": "今日 689.8 | 📈 +2.62(+0.38%) | 最高 691.26 最低 687.18 | 连涨 5天 | 成交额 ¥5791万 | 成交量 1063641件 | 📈2828 ➡1704 📉3066"
+    }
+  ]
+}
