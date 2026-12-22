@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-22",
+  "commentary": "CSGO大盘连涨七天，最高冲到709，成交额6714万，成交量近95万件——这K线比我血压还硬，7天红得跟过年灯笼似的。但你们是真忘了，这盘子里涨得最猛的不是皮肤，是散户的胆子。涨三天喊牛回，涨七天开始抵押房贷，等跌那天，评论区又是一片“我早说过”。别急，历史总会重演，只是每次换一批人当接盘侠。\n\nB站这边，《七界梦谭》公测定档1月8日，播放412万，弹幕3780，看着热闹，但弹幕比播放少了三个数量级——这波热度，怀疑是买量买出来的，不是玩家吵出来的。真好的游戏，弹幕早就炸了，不会这么安静。反观康有为那条视频，播放108万，弹幕2477，这才叫“知识区爆款”，历史人物被扒皮，观众比追剧还上头，只能说营销大师到2026年依然是最顶流的“网红”。\n\n再看“灭霸请病假，贾维斯直接销户”——117万播放，AI整活已经卷到漫威宇宙了。灭霸被车裂那条也在榜上，说明什么？说明观众现在不爱看正经剧情了，就爱看英雄被整。这不是娱乐，这是集体泄压。\n\n今日金句：涨七天别急着当股神，火七天别急着当预言家，热闹是别人的，钱包是自己的。",
+  "news": [
+    {
+      "title": "《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧",
+      "url": "https://www.bilibili.com/video/BV1X4SwzKEKT",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:412.9万 | 弹幕:3780 | UP主:七界梦谭",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4129261,
+      "original_comments": 3780
+    },
+    {
+      "title": "《万家一巷》第一回｜一根面，三百里",
+      "url": "https://www.bilibili.com/video/BV1XDUJzSEvg",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:273.4万 | 弹幕:745 | UP主:令狐本狐ovo",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2734164,
+      "original_comments": 745
+    },
+    {
+      "title": "妈妈，只求你平安喜乐：",
+      "url": "https://www.bilibili.com/video/BV1EsUozAE2E",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:250.6万 | 弹幕:742 | UP主:龙女仆加的小林酱",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2505556,
+      "original_comments": 742
+    },
+    {
+      "title": "“\"男生不回消息的时候都在干嘛\"”",
+      "url": "https://www.bilibili.com/video/BV1aEUvzoERb",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:159.1万 | 弹幕:848 | UP主:我爱吃派大星",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1590581,
+      "original_comments": 848
+    },
+    {
+      "title": "《全自动考试》",
+      "url": "https://www.bilibili.com/video/BV1FJSKztEJR",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:142.8万 | 弹幕:932 | UP主:伤心欲茄222",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1428203,
+      "original_comments": 932
+    },
+    {
+      "title": "当灭霸想请一天病假，贾维斯直接给他销户了【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1AKSwzDEug",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:117.1万 | 弹幕:322 | UP主:头条号1960765322160",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1171327,
+      "original_comments": 322
+    },
+    {
+      "title": "不存在的“公车上书”！营销大师康有为卑鄙的一生",
+      "url": "https://www.bilibili.com/video/BV1JxUozaExV",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:108.8万 | 弹幕:2477 | UP主:啊粥粥啊粥",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1088303,
+      "original_comments": 2477
+    },
+    {
+      "title": "2026年，灭霸被车裂",
+      "url": "https://www.bilibili.com/video/BV1NFSwzREnr",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:84.2万 | 弹幕:924 | UP主:薪儿姐师尊",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 841510,
+      "original_comments": 924
+    },
+    {
+      "title": "【冬至】这是我第七年发《葡萄成熟时》了！又是一年冬至",
+      "url": "https://www.bilibili.com/video/BV1NwSwzWEFd",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:71.2万 | 弹幕:4950 | UP主:音乐私藏馆",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 712345,
+      "original_comments": 4950
+    },
+    {
+      "title": "《花开时见你》品牌TVC｜花开时，遇见更美的你",
+      "url": "https://www.bilibili.com/video/BV143UfzSEQK",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:59.6万 | 弹幕:5 | UP主:花开时见你手游",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 595845,
+      "original_comments": 5
+    },
+    {
+      "title": "【BLG】Diable，菠萝来啦！",
+      "url": "https://www.bilibili.com/video/BV1UnUkzzEPA",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:57.8万 | 弹幕:1301 | UP主:BLG电子竞技俱乐部",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 578122,
+      "original_comments": 1301
+    },
+    {
+      "title": "尚气：我刚加入复联没多久，我已经发现三个问题了",
+      "url": "https://www.bilibili.com/video/BV1LaSKzJE7Y",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:55.1万 | 弹幕:424 | UP主:啊Pro派",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 551155,
+      "original_comments": 424
+    },
+    {
+      "title": "追不上风的男人",
+      "url": "https://www.bilibili.com/video/BV1t3UfzSES5",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:49.0万 | 弹幕:962 | UP主:龙二井",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 489821,
+      "original_comments": 962
+    },
+    {
+      "title": "“我想守护他们，仅此而已！”",
+      "url": "https://www.bilibili.com/video/BV1FqUkzZECP",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:40.4万 | 弹幕:629 | UP主:火影忍者手游情报君",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 404340,
+      "original_comments": 629
+    },
+    {
+      "title": "第一次参加AI大会，差点让李连杰给打了！",
+      "url": "https://www.bilibili.com/video/BV1C1SFzLEN3",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:33.7万 | 弹幕:372 | UP主:GenJi是真想教会你",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 336702,
+      "original_comments": 372
+    },
+    {
+      "title": "离开中国100年，他们过得好吗？",
+      "url": "https://www.bilibili.com/video/BV1ctSczmECz",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:29.7万 | 弹幕:1422 | UP主:极速拍档",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 296545,
+      "original_comments": 1422
+    },
+    {
+      "title": "鹰角做游戏没有工时限制的吗？？😨😨😨",
+      "url": "https://www.bilibili.com/video/BV1HvSNztEEg",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:24.1万 | 弹幕:449 | UP主:哈娜hanna",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 241490,
+      "original_comments": 449
+    },
+    {
+      "title": "假如大狗每叫一次体型翻倍",
+      "url": "https://www.bilibili.com/video/BV1PLSKzwEcx",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:22.4万 | 弹幕:149 | UP主:百年基米_Official",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 223896,
+      "original_comments": 149
+    },
+    {
+      "title": "把两台 Pro Max 塞进大折叠？华为Mate X8 性能分析",
+      "url": "https://www.bilibili.com/video/BV1XQUkz7EKX",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:11.3万 | 弹幕:445 | UP主:搞机所",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 113324,
+      "original_comments": 445
+    },
+    {
+      "title": "【大鸣王潮1566】4.0更新了？真的假的",
+      "url": "https://www.bilibili.com/video/BV1dDUyzdELn",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:8.4万 | 弹幕:712 | UP主:寞桀緣才",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 83841,
+      "original_comments": 712
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Sons Of The Forest",
+      "url": "https://store.steampowered.com/app/1326470",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-73% | $8",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7400,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Kingdom Come: Deliverance II",
+      "url": "https://store.steampowered.com/app/1771300",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "url": "https://store.steampowered.com/app/3764200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-43% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4400,
+      "original_comments": 0
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "url": "https://store.steampowered.com/app/4435490",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $49",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Bodycam",
+      "url": "https://store.steampowered.com/app/2406770",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $25",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "\"I can't give you that tokenizer\"",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2553,
+      "original_comments": 705
+    },
+    {
+      "title": "Football Manager 27",
+      "url": "https://store.steampowered.com/app/4530370",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $48",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1274,
+      "original_comments": 370
+    },
+    {
+      "title": "Opus 5.6 and Sonnet 5.6",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1253,
+      "original_comments": 1337
+    },
+    {
+      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 998,
+      "original_comments": 490
+    },
+    {
+      "title": "I'm canceling my Anthropic Max subscription",
+      "url": "https://news.ycombinator.com/item?id=51002983",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 963,
+      "original_comments": 249
+    },
+    {
+      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "url": "https://news.ycombinator.com/item?id=51004044",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 884,
+      "original_comments": 381
+    },
+    {
+      "title": "Upload your agent logs to accelerate open-source LLM research",
+      "url": "https://commontraces.org/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 877,
+      "original_comments": 258
+    },
+    {
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 799,
+      "original_comments": 150
+    },
+    {
+      "title": "Ask HN: Where did you move to from Claude Code",
+      "url": "https://news.ycombinator.com/item?id=51002896",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 794,
+      "original_comments": 352
+    },
+    {
+      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+      "url": "https://news.ycombinator.com/item?id=51000903",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 706,
+      "original_comments": 107
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 623,
+      "original_comments": 96
+    },
+    {
+      "title": "Google Antigravity on Android and iOS",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 522,
+      "original_comments": 169
+    },
+    {
+      "title": "Show HN: Free EU stock prices API thanks to EU reg. MiFID II",
+      "url": "https://sparcero.com/apis/eu-uk-exchanges/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 277,
+      "original_comments": 45
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "url": "https://aurorasilicon.org/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 269,
+      "original_comments": 151
+    },
+    {
+      "title": "Bosch launches official heat pump APIs for local and remote access",
+      "url": "https://developer.bosch-homecomfortgroup.com/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 220,
+      "original_comments": 113
+    },
+    {
+      "title": "Astra Refuses to Write Code",
+      "url": "https://news.ycombinator.com/item?id=51004152",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 204,
+      "original_comments": 84
+    },
+    {
+      "title": "A simple shot shows promise to reverse osteoarthritis within weeks",
+      "url": "https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 192,
+      "original_comments": 46
+    },
+    {
+      "title": "Endometriosis: A Cancer-Like Phenomenon",
+      "url": "https://www.intechopen.com/chapters/1241764",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 164,
+      "original_comments": 33
+    },
+    {
+      "title": "Simulated Violin",
+      "url": "https://www.virtu.is/p/simulated-violin",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 130,
+      "original_comments": 32
+    },
+    {
+      "title": "Zotero 11",
+      "url": "https://www.zotero.org/blog/zotero-11/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 116,
+      "original_comments": 16
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 706.77 📈+3.37(+0.48%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 948440,
+      "summary": "今日 706.77 | 📈 +3.37(+0.48%) | 最高 709.93 最低 703.41 | 连涨 7天 | 成交额 ¥6714万 | 成交量 948440件 | 📈3119 ➡1635 📉2844"
+    }
+  ]
+}
