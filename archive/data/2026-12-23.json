@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-23",
+  "commentary": "好家伙，CSGO大盘连涨八天，719点，成交额七千多万——这哪是游戏饰品，这是理财产品啊，比A股都硬气。我就想问问，现在进场的是不是当年那批在宿舍里喊\"冲\"的老哥，如今改在交易软件里喊\"加仓\"了？别急，涨了八天不代表跌了不疼，饰品这玩意儿，左手倒右手，最后接盘的永远是觉得\"还能涨\"的那个。\n\n再看B站，宿舍办校运会，953万播放。我愿称之为当代大学生的文艺复兴——没钱没场地，但架不住人家有脑洞。比那些花几百万拍出来没人看的玩意儿强多了。还有那个《冬泳怪鸽》AI短片，230万播放，讲最穷的顶流网红。这才是真顶流：冻死迎风站，饿死不弯腰。现在多少网红是反着来的——暖风屋里装硬汉，直播间里卖惨。\n\n对了，印度还有地位吗？8505条弹幕，说明大家嘴上说不在乎，手指头比谁都诚实。\n\n今日金句：涨八天的盘和播放量破千万的宿舍校运会，本质都一样——真正的热闹不在预算表里，在人心气儿里。",
+  "news": [
+    {
+      "title": "在宿舍举办了一场校运会！",
+      "url": "https://www.bilibili.com/video/BV1sYUvz7EyQ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:953.4万 | 弹幕:1513 | UP主:小叮当的伙伴们",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 9533872,
+      "original_comments": 1513
+    },
+    {
+      "title": "微光原创寓言·古埃及系列｜替法老疼的人",
+      "url": "https://www.bilibili.com/video/BV1LmSNzJEdQ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:344.2万 | 弹幕:1138 | UP主:微光丨Glimmer",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3442465,
+      "original_comments": 1138
+    },
+    {
+      "title": "根本没有这样的复联😭【复联5平行宇宙】",
+      "url": "https://www.bilibili.com/video/BV1pgUrztETz",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:315.0万 | 弹幕:1116 | UP主:茶咩cc",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3149794,
+      "original_comments": 1116
+    },
+    {
+      "title": "AI短片《冬泳怪鸽》最穷的顶流网红，冻死迎风站，饿死不弯腰",
+      "url": "https://www.bilibili.com/video/BV1DCUezDE3g",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:230.7万 | 弹幕:381 | UP主:编导爱德华",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2306983,
+      "original_comments": 381
+    },
+    {
+      "title": "【独家】《三体短篇集：平行之境》第1集 一天【12月国创】",
+      "url": "https://www.bilibili.com/video/BV17fUrz9E6v",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:218.2万 | 弹幕:2244 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2181825,
+      "original_comments": 2244
+    },
+    {
+      "title": "如果异种病毒入侵世界，十二星座决定你的专属变身 第一期 （中）",
+      "url": "https://www.bilibili.com/video/BV1x4UkzvE5z",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:125.4万 | 弹幕:1745 | UP主:Aismr_",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1253926,
+      "original_comments": 1745
+    },
+    {
+      "title": "印度还有地位吗？",
+      "url": "https://www.bilibili.com/video/BV1Z6UkzREKV",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:115.6万 | 弹幕:8505 | UP主:燕三嘤嘤嘤",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1156494,
+      "original_comments": 8505
+    },
+    {
+      "title": "《万家一巷》第二回｜狮子坐头排",
+      "url": "https://www.bilibili.com/video/BV1HDUrzFEfD",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:113.1万 | 弹幕:242 | UP主:令狐本狐ovo",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1131271,
+      "original_comments": 242
+    },
+    {
+      "title": "就你小子叫胖虎啊？【AI MV大赛】",
+      "url": "https://www.bilibili.com/video/BV1J4UfzzETm",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:110.4万 | 弹幕:839 | UP主:Raymondsese",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1104175,
+      "original_comments": 839
+    },
+    {
+      "title": "计时器游戏之时间感知盲猜比赛！",
+      "url": "https://www.bilibili.com/video/BV1fCUyzhETi",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:103.4万 | 弹幕:1485 | UP主:三一八本人",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1033989,
+      "original_comments": 1485
+    },
+    {
+      "title": "最近有点爱上这鸭子了…",
+      "url": "https://www.bilibili.com/video/BV1P4UkzvE4f",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:88.5万 | 弹幕:751 | UP主:华南有志弹涂鱼",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 884897,
+      "original_comments": 751
+    },
+    {
+      "title": "《反向入侵》第一集",
+      "url": "https://www.bilibili.com/video/BV1HQUrzbENj",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:86.3万 | 弹幕:651 | UP主:hush别吵我睡觉",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 862790,
+      "original_comments": 651
+    },
+    {
+      "title": "「玲珑心愿」特别纪念PV",
+      "url": "https://www.bilibili.com/video/BV11fUSzdEDQ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:73.5万 | 弹幕:1.8万 | UP主:明日方舟",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 735483,
+      "original_comments": 18267
+    },
+    {
+      "title": "电影里的菜都是真的吗？国宴大厨点评美食电影",
+      "url": "https://www.bilibili.com/video/BV1ocUQzVEa3",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:61.2万 | 弹幕:1771 | UP主:影视飓风",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 612384,
+      "original_comments": 1771
+    },
+    {
+      "title": "热烈欢迎演员王一楠！“云南野生代言人”楠姐来了～这辈子没见过的云南美食都在这期视频吃上了！",
+      "url": "https://www.bilibili.com/video/BV1nzSNzRET5",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:52.0万 | 弹幕:5793 | UP主:papi酱",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 520005,
+      "original_comments": 5793
+    },
+    {
+      "title": "博人传-跨越生死的联军(第一集)",
+      "url": "https://www.bilibili.com/video/BV1VXUkzmEFP",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:41.0万 | 弹幕:493 | UP主:蜗牛不会飞gc",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 410461,
+      "original_comments": 493
+    },
+    {
+      "title": "「特别的一天」纪念录像2026",
+      "url": "https://www.bilibili.com/video/BV17QUUzkEUS",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:40.1万 | 弹幕:1.5万 | UP主:明日方舟",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 400811,
+      "original_comments": 14887
+    },
+    {
+      "title": "《阴阳师》×魔卡少女樱第二弹丨联动PV：倚梦飞行",
+      "url": "https://www.bilibili.com/video/BV14kUrzvEGp",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:30.5万 | 弹幕:88 | UP主:网易阴阳师手游",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 304991,
+      "original_comments": 88
+    },
+    {
+      "title": "夯爆了！4.0开篇都这么爆，让我怎么降低预期！",
+      "url": "https://www.bilibili.com/video/BV1doUUzME6H",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:28.7万 | 弹幕:80 | UP主:棉花大哥哥",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 286957,
+      "original_comments": 80
+    },
+    {
+      "title": "全都是杂口",
+      "url": "https://www.bilibili.com/video/BV1muUmzHEE7",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:14.8万 | 弹幕:72 | UP主:超绝可爱无邪酱",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 147818,
+      "original_comments": 72
+    },
+    {
+      "title": "It Takes Two",
+      "url": "https://store.steampowered.com/app/1426210",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-80% | $8",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 8100,
+      "original_comments": 0
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Sons Of The Forest",
+      "url": "https://store.steampowered.com/app/1326470",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-73% | $8",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7400,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-60% | $28",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Stardew Valley",
+      "url": "https://store.steampowered.com/app/413150",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $8",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "url": "https://store.steampowered.com/app/4435490",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $49",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Bodycam",
+      "url": "https://store.steampowered.com/app/2406770",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $25",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1606,
+      "original_comments": 879
+    },
+    {
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "url": "https://news.ycombinator.com/item?id=51019938",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1062,
+      "original_comments": 416
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "url": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 697,
+      "original_comments": 79
+    },
+    {
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "url": "https://news.ycombinator.com/item?id=51020354",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 325,
+      "original_comments": 227
+    },
+    {
+      "title": "Moonshot Kimi 3.2 Flash",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 317,
+      "original_comments": 99
+    },
+    {
+      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 293,
+      "original_comments": 31
+    },
+    {
+      "title": "Undocumented Hacker News Features",
+      "url": "https://github.com/minimaxir/hacker-news-undocumented",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 251,
+      "original_comments": 72
+    },
+    {
+      "title": "Baldur's Gate II",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 212,
+      "original_comments": 86
+    },
+    {
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 150,
+      "original_comments": 54
+    },
+    {
+      "title": "Microsoft's 1.4B Buildings",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 144,
+      "original_comments": 25
+    },
+    {
+      "title": "Using GitHub from IPv6-only hosts",
+      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 131,
+      "original_comments": 59
+    },
+    {
+      "title": "The PhD System in Mathematics",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 110,
+      "original_comments": 51
+    },
+    {
+      "title": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1039",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1049",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Defilade",
+      "url": "https://store.steampowered.com/app/5246700",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$19",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$419",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Ask HN: What is your experience with DeepSeek harness?",
+      "url": "https://news.ycombinator.com/item?id=51021542",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 96,
+      "original_comments": 76
+    },
+    {
+      "title": "Targeted model compression leads to compute multipliers",
+      "url": "https://www.doubleai.com/research/compression-and-mechanistic-intervention",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 95,
+      "original_comments": 20
+    },
+    {
+      "title": "GLM-5.4 Weights Released",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 92,
+      "original_comments": 16
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 719.32 📈+12.17(+1.72%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 1041000,
+      "summary": "今日 719.32 | 📈 +12.17(+1.72%) | 最高 719.34 最低 707.13 | 连涨 8天 | 成交额 ¥7839万 | 成交量 1041000件 | 📈3429 ➡1664 📉2505"
+    }
+  ]
+}
