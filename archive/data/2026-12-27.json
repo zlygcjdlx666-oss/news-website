@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-27",
+  "commentary": "今天这盘面，我先说CSGO。指数753，跌1.33%，涨的2321家、跌的3470家，成交额还挂着七千多万——这不叫回调，这叫“人还在，钱没了”。连涨两天就歇菜，说明什么？说明这市场跟某些人的恋爱观一样，刚有点起色就开始怀疑人生。玩饰品的兄弟们，别盯着K线找信仰了，那玩意儿比前任的心还难猜。\n\n再说B站。JackeyLove断开连接，126万播放、4000多弹幕，滔搏官宣一条动态顶别人一个纪录片。电竞这行当，选手的“断开连接”永远比游戏里的精彩，因为现实没有重连键。另一边，手绘785张跑起来吧鸣人，弹幕4万——你看，观众不是不爱看长的，是不爱看水的。4万弹幕说明什么？说明真诚这东西，在算法时代依然是硬通货。\n\n至于那些AI视频、AI动画挑战赛，热闹归热闹，但毕导那条“找出AI视频”能上热门，本身就挺讽刺——我们一边用AI生产内容，一边用内容教人识别AI，主打一个自己跟自己玩。\n\n今日金句：市场跌的是指数，UP主拼的是命数，唯独真诚，从来不参与内卷。",
+  "news": [
+    {
+      "title": "【纪录片】守护大三巴 01 共处之城",
+      "url": "https://www.bilibili.com/video/BV1pUSVzDEwa",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:427.2万 | 弹幕:4026 | UP主:哔哩哔哩纪录片",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4272282,
+      "original_comments": 4026
+    },
+    {
+      "title": "「极」将沸腾！极限战场二测实机公开",
+      "url": "https://www.bilibili.com/video/BV1YfSuztEdt",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:262.5万 | 弹幕:923 | UP主:极限战场",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2625199,
+      "original_comments": 923
+    },
+    {
+      "title": "【独家】牧神记 第115集 率性所行",
+      "url": "https://www.bilibili.com/video/BV1jCSjzQE1w",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:160.2万 | 弹幕:5638 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1601864,
+      "original_comments": 5638
+    },
+    {
+      "title": "一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己",
+      "url": "https://www.bilibili.com/video/BV1s7SYzCE4V",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:143.9万 | 弹幕:503 | UP主:光影记-",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1439082,
+      "original_comments": 503
+    },
+    {
+      "title": "TES.JackeyLove断开连接",
+      "url": "https://www.bilibili.com/video/BV1nT2Lz2Eka",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:126.9万 | 弹幕:4326 | UP主:滔搏电子竞技俱乐部",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1268554,
+      "original_comments": 4326
+    },
+    {
+      "title": "做题王被困在了那年苦夏【可灵AI动画百万挑战赛】",
+      "url": "https://www.bilibili.com/video/BV1NpSGzSENj",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:117.5万 | 弹幕:867 | UP主:暴风城老鼠",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1174896,
+      "original_comments": 867
+    },
+    {
+      "title": "春晚小品《美队与钢铁侠》-复联5篇",
+      "url": "https://www.bilibili.com/video/BV1cjSLzHE6F",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:116.4万 | 弹幕:284 | UP主:鲲局长",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1164112,
+      "original_comments": 284
+    },
+    {
+      "title": "手绘785张！跑起来吧鸣人！",
+      "url": "https://www.bilibili.com/video/BV1yH25z7EkD",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:100.2万 | 弹幕:4.0万 | UP主:棕与灰9",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1002119,
+      "original_comments": 40293
+    },
+    {
+      "title": "普通人防呆指南",
+      "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:86.5万 | 弹幕:683 | UP主:波比-大学观察",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 864812,
+      "original_comments": 683
+    },
+    {
+      "title": "科学不存在了？和毕导一起找出AI视频！",
+      "url": "https://www.bilibili.com/video/BV148SEzuEBj",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:72.8万 | 弹幕:5007 | UP主:影视飓风",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 727772,
+      "original_comments": 5007
+    },
+    {
+      "title": "bro以为自己开的是火箭（最帅的一集",
+      "url": "https://www.bilibili.com/video/BV1r1SFzLEEH",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:69.3万 | 弹幕:808 | UP主:非正经机长",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 692966,
+      "original_comments": 808
+    },
+    {
+      "title": "泰罗 VS EX泰兰特   版权归属圆谷官方所有 内容仅供娱乐",
+      "url": "https://www.bilibili.com/video/BV1m3SJzgEPg",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:58.5万 | 弹幕:500 | UP主:rorschach2045",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 585022,
+      "original_comments": 500
+    },
+    {
+      "title": "勇气自心而生，怀着守护的信念抵达神通境界！",
+      "url": "https://www.bilibili.com/video/BV17B2jz5ERN",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:49.5万 | 弹幕:962 | UP主:火影忍者手游情报君",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 495493,
+      "original_comments": 962
+    },
+    {
+      "title": "一份在课堂上公开播放的教学PPT",
+      "url": "https://www.bilibili.com/video/BV1vc2jzzE7V",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:38.5万 | 弹幕:12 | UP主:边学边哭的医学生",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 384620,
+      "original_comments": 12
+    },
+    {
+      "title": "偷名状",
+      "url": "https://www.bilibili.com/video/BV1oj2LzzEXg",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:32.9万 | 弹幕:2563 | UP主:京西动画",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 329131,
+      "original_comments": 2563
+    },
+    {
+      "title": "一口气了解2026全球经济",
+      "url": "https://www.bilibili.com/video/BV1ay2Gz9Eb3",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:32.1万 | 弹幕:2991 | UP主:小Lin说",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 320870,
+      "original_comments": 2991
+    },
+    {
+      "title": "鲸 叫 合 集 1-11",
+      "url": "https://www.bilibili.com/video/BV1ZX2VzTEEf",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:31.2万 | 弹幕:167 | UP主:小诚xcheng",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 312476,
+      "original_comments": 167
+    },
+    {
+      "title": "《鬼灭之刃：无限城篇·黎明倒计时篇》一人历时5天做出103分钟大结局完整版！【年度动画巡礼】",
+      "url": "https://www.bilibili.com/video/BV1dG23zdEX7",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:30.8万 | 弹幕:2000 | UP主:AIGC焦千叶",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 307947,
+      "original_comments": 2000
+    },
+    {
+      "title": "当我试图驯服AI做一条年终盘点……",
+      "url": "https://www.bilibili.com/video/BV1FG2LzVEW9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:22.5万 | 弹幕:185 | UP主:央视新闻",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 225301,
+      "original_comments": 185
+    },
+    {
+      "title": "【睡前消息1149】2026年终回顾 （一）",
+      "url": "https://www.bilibili.com/video/BV1LS2EzyEKS",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:8.3万 | 弹幕:439 | UP主:马督工",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 82501,
+      "original_comments": 439
+    },
+    {
+      "title": "Dying Light 2: Reloaded Edition",
+      "url": "https://store.steampowered.com/app/129576",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-90% | $4",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 9100,
+      "original_comments": 0
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Sons Of The Forest",
+      "url": "https://store.steampowered.com/app/1326470",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-73% | $4",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7400,
+      "original_comments": 0
+    },
+    {
+      "title": "EA SPORTS FC™ 27",
+      "url": "https://store.steampowered.com/app/4080220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-60% | $28",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6100,
+      "original_comments": 0
+    },
+    {
+      "title": "Mount & Blade II: Bannerlord",
+      "url": "https://store.steampowered.com/app/261550",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-60% | $8",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "007 First Light",
+      "url": "https://store.steampowered.com/app/3768760",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $26",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $23",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "url": "https://store.steampowered.com/app/4435490",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $49",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Bodycam",
+      "url": "https://store.steampowered.com/app/2406770",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $13",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Football Manager 27",
+      "url": "https://store.steampowered.com/app/4530370",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1110,
+      "original_comments": 438
+    },
+    {
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 448,
+      "original_comments": 32
+    },
+    {
+      "title": "The bitter lesson of biology: Compute doesn’t always win",
+      "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 435,
+      "original_comments": 436
+    },
+    {
+      "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 341,
+      "original_comments": 81
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 277,
+      "original_comments": 173
+    },
+    {
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 253,
+      "original_comments": 79
+    },
+    {
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "url": "https://eprint.iacr.org/2026/3595",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 243,
+      "original_comments": 75
+    },
+    {
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "url": "https://ukpirateradio.co.uk/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 212,
+      "original_comments": 72
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 205,
+      "original_comments": 93
+    },
+    {
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 200,
+      "original_comments": 39
+    },
+    {
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 149,
+      "original_comments": 219
+    },
+    {
+      "title": "I spent 4 days trying to fake a human mouse",
+      "url": "https://sylvestre.dev/blog/human-mouse-movement",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 141,
+      "original_comments": 47
+    },
+    {
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 140,
+      "original_comments": 32
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://www.saasmag.com/you-cant-force-people-to-fix-things-colin-percival-tarsnap/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 110,
+      "original_comments": 39
+    },
+    {
+      "title": "Prime Status Upgrade",
+      "url": "https://store.steampowered.com/app/54029",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Alpha Strike",
+      "url": "https://store.steampowered.com/app/5850630",
+      "source": "Steam",
+      "score": 5,
+      "summary": "Steam 热销游戏",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grind With Your Friends",
+      "url": "https://store.steampowered.com/app/5460950",
+      "source": "Steam",
+      "score": 5,
+      "summary": "Steam 热销游戏",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 96,
+      "original_comments": 10
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 753.37 📉-10.19(-1.33%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 1173841,
+      "summary": "今日 753.37 | 📉 -10.19(-1.33%) | 最高 763.57 最低 752.91 | 连涨 -2天 | 成交额 ¥7476万 | 成交量 1173841件 | 📈2321 ➡1807 📉3470"
+    }
+  ]
+}
