@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-28",
+  "commentary": "先说CSGO这盘，760块涨了0.31%，连涨两天，成交额668万——听着挺热闹是吧？兄弟，这玩意儿涨得比我早高峰地铁还慢，成交量十一万件搁那儿反复倒手，说白了就是一群人对着屏幕赌明天。涨两天就喊“回本有望”的，我劝你先把枪皮当装饰品看，别当理财产品供着。\n\nB站这边，复联5特效小哥372万播放，弹幕四千多条，我都能想象评论区什么样——“炸了也夸响”是吧？行，反正漫威现在这路子，观众早从“期待”进化成“看你怎么圆”。真炸了，我第一个夸响，但别拿情怀当剧本啊。再看那个“高市早苗这下玩大了”，131万播放，说明啥？说明大家嘴上骂着不看国际新闻，身体诚实得很，就爱看政客翻车现场。\n\n至于《医闹失败》132万播放，我只有一个建议：这题材别拍成段子了，现实里医闹从来不是喜剧，谁拿它当乐子谁就离离谱不远了。\n\n今日金句：涨得慢的别急着叫牛市，炸得响的未必是好片，翻车的政客永远比剧情精彩。",
+  "news": [
+    {
+      "title": "复联5这么拍！影院炸了我都夸它响！",
+      "url": "https://www.bilibili.com/video/BV1qo2LzGE4X",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:372.3万 | 弹幕:4359 | UP主:特效小哥studio",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3723331,
+      "original_comments": 4359
+    },
+    {
+      "title": "一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己",
+      "url": "https://www.bilibili.com/video/BV1s7SYzCE4V",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:289.7万 | 弹幕:969 | UP主:光影记-",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2896896,
+      "original_comments": 969
+    },
+    {
+      "title": "普通人防呆指南",
+      "url": "https://www.bilibili.com/video/BV13RSjz5EmB",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:230.6万 | 弹幕:1840 | UP主:波比-大学观察",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2306419,
+      "original_comments": 1840
+    },
+    {
+      "title": "贝利亚奥特曼：第一集",
+      "url": "https://www.bilibili.com/video/BV1ct25z5Eo2",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:168.5万 | 弹幕:2402 | UP主:ZK旅丘",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1684567,
+      "original_comments": 2402
+    },
+    {
+      "title": "《医闹失败》",
+      "url": "https://www.bilibili.com/video/BV1Fs2WzTEqC",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:132.9万 | 弹幕:1017 | UP主:伤心欲茄222",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1329325,
+      "original_comments": 1017
+    },
+    {
+      "title": "高市早苗这下玩大了",
+      "url": "https://www.bilibili.com/video/BV17B2jz5EYC",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:131.6万 | 弹幕:1144 | UP主:燕三嘤嘤嘤",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1316013,
+      "original_comments": 1144
+    },
+    {
+      "title": "《绝区零》卡芙卡角色展示 | 蛛丝码迹",
+      "url": "https://www.bilibili.com/video/BV15gSjz5Eh5",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:99.7万 | 弹幕:2736 | UP主:绝区零",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 996525,
+      "original_comments": 2736
+    },
+    {
+      "title": "互相暗恋的爱情【可灵AI动画百万挑战赛】",
+      "url": "https://www.bilibili.com/video/BV1p42jzQEK7",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:99.6万 | 弹幕:405 | UP主:椰椰笔",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 995664,
+      "original_comments": 405
+    },
+    {
+      "title": "四分钟认识15种唱法技术",
+      "url": "https://www.bilibili.com/video/BV1RSUkzUEte",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:85.6万 | 弹幕:1278 | UP主:黎俭成",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 855545,
+      "original_comments": 1278
+    },
+    {
+      "title": "【Everywhere We Go】|【“过年の小曲”】",
+      "url": "https://www.bilibili.com/video/BV18BUrzMEj8",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:79.9万 | 弹幕:666 | UP主:木落Ch",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 799180,
+      "original_comments": 666
+    },
+    {
+      "title": "史上最酷的终末地基建！以自动控制诠释何为基建深度！武陵最高产能！",
+      "url": "https://www.bilibili.com/video/BV1qc2Ez7E53",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:63.0万 | 弹幕:559 | UP主:斯改",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 630396,
+      "original_comments": 559
+    },
+    {
+      "title": "隋坡的年度top10？！",
+      "url": "https://www.bilibili.com/video/BV1eT2EzVEDT",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:62.5万 | 弹幕:558 | UP主:特厨隋坡",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 624576,
+      "original_comments": 558
+    },
+    {
+      "title": "【你尽管转生，真人】",
+      "url": "https://www.bilibili.com/video/BV1L22Ez2E56",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:57.1万 | 弹幕:727 | UP主:客秋生",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 571496,
+      "original_comments": 727
+    },
+    {
+      "title": "灭霸，你无法回去，也没人会再叫你扎啤",
+      "url": "https://www.bilibili.com/video/BV1Hh2EzoEXM",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:48.4万 | 弹幕:1404 | UP主:ReeUsage",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 484431,
+      "original_comments": 1404
+    },
+    {
+      "title": "“区”",
+      "url": "https://www.bilibili.com/video/BV1sq2pzuEBR",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:47.3万 | 弹幕:272 | UP主:十六萤Izayoi",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 473199,
+      "original_comments": 272
+    },
+    {
+      "title": "【绝区零】「艾尔妲，一起玩游戏吧！」",
+      "url": "https://www.bilibili.com/video/BV1x92GzmE4A",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:44.2万 | 弹幕:373 | UP主:Syoyo-",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 442296,
+      "original_comments": 373
+    },
+    {
+      "title": "利维坦：一场跨越十四年的深海重逢",
+      "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:43.6万 | 弹幕:204 | UP主:-小大象-",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 436199,
+      "original_comments": 204
+    },
+    {
+      "title": "番外篇：Lucius",
+      "url": "https://www.bilibili.com/video/BV1B11ZzoErR",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:41.7万 | 弹幕:1227 | UP主:Foyege弗曳哥",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 416526,
+      "original_comments": 1227
+    },
+    {
+      "title": "【剧情】良医 第六季（2022）01【弗莱迪·海默 / 菲奥娜·嘉伯曼】",
+      "url": "https://www.bilibili.com/video/BV18ZUkz5Eth",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:26.8万 | 弹幕:17 | UP主:迷影社",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 267816,
+      "original_comments": 17
+    },
+    {
+      "title": "这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO",
+      "url": "https://www.bilibili.com/video/BV1zs1fzFEyT",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:22.3万 | 弹幕:1934 | UP主:HOPICO",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 223294,
+      "original_comments": 1934
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Sons Of The Forest",
+      "url": "https://store.steampowered.com/app/1326470",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-73% | $8",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7400,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Ready or Not",
+      "url": "https://store.steampowered.com/app/1144200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-60% | $20",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 6100,
+      "original_comments": 0
+    },
+    {
+      "title": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Bodycam",
+      "url": "https://store.steampowered.com/app/2406770",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $25",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Forza Horizon 6",
+      "url": "https://store.steampowered.com/app/2483190",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $52",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2373,
+      "original_comments": 664
+    },
+    {
+      "title": "Enshrouded",
+      "url": "https://store.steampowered.com/app/1203620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $32",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Moon Sweepers",
+      "url": "https://store.steampowered.com/app/5335510",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $7",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1220,
+      "original_comments": 395
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 732,
+      "original_comments": 177
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 723,
+      "original_comments": 347
+    },
+    {
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 642,
+      "original_comments": 108
+    },
+    {
+      "title": "US launches airstrikes on Cuba",
+      "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 462,
+      "original_comments": 1427
+    },
+    {
+      "title": "OpenSSH 10.7",
+      "url": "https://www.openssh.org/releasenotes.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 386,
+      "original_comments": 92
+    },
+    {
+      "title": "SomebodyGPT – Humans Replace AI",
+      "url": "https://somebodygpt.com/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 340,
+      "original_comments": 157
+    },
+    {
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 316,
+      "original_comments": 93
+    },
+    {
+      "title": "Claymation with Three.js",
+      "url": "https://github.com/fournarin/claymation",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 242,
+      "original_comments": 58
+    },
+    {
+      "title": "Ask HN: What are you building in your Christmas holidays?",
+      "url": "https://news.ycombinator.com/item?id=51080177",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 229,
+      "original_comments": 587
+    },
+    {
+      "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 226,
+      "original_comments": 90
+    },
+    {
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 209,
+      "original_comments": 23
+    },
+    {
+      "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 193,
+      "original_comments": 25
+    },
+    {
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 180,
+      "original_comments": 56
+    },
+    {
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 164,
+      "original_comments": 60
+    },
+    {
+      "title": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 129,
+      "original_comments": 34
+    },
+    {
+      "title": "Playing chess with Astra and Fable",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 128,
+      "original_comments": 71
+    },
+    {
+      "title": "A new A.I. find in a 1968 photo from space: The flash of a nuclear test",
+      "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 119,
+      "original_comments": 54
+    },
+    {
+      "title": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 110,
+      "original_comments": 24
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 760.37 📈+2.32(+0.31%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 110205,
+      "summary": "今日 760.37 | 📈 +2.32(+0.31%) | 最高 760.37 最低 758.08 | 连涨 2天 | 成交额 ¥668万 | 成交量 110205件 | 📈1570 ➡4630 📉1398"
+    }
+  ]
+}
