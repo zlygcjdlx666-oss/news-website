@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-29",
+  "commentary": "CSGO大盘今天涨了0.09%，成交额17万——兄弟们，这数字看着像是我微信零钱余额，连个像样的零头都凑不齐。连涨两天就敢称“大盘”，这行情跟楼下便利店打折鸡蛋似的，热闹归热闹，但真没几个人上桌。\n\nB站这边倒是有点意思。利维坦深海重逢260万播放，十四年啊，够一个初中生读完大学再失业两回了，这种“活久见”的内容能火，说明大家嘴上喊着躺平，心里还是馋那口情怀。\n\n但真正让我眯起眼睛的是明日方舟终末地——一个PV、一个流浪地球联动、一个必胜客联名，三条热门里占三条。好家伙，鹰角这是把B站当自家客厅了，联动联到必胜客，下一步是不是该跟沙县小吃搞个“终末地拌面”？游戏没上线，宣发先饱和式打击，这操作我熟，跟我妈过年囤年货一个路子——先占满冰箱再说。\n\n今日金句：**情怀能续命，但联名续不了口碑；盘子再大，端上桌的还得是菜。**",
+  "news": [
+    {
+      "title": "利维坦：一场跨越十四年的深海重逢",
+      "url": "https://www.bilibili.com/video/BV1vr25zeEBR",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:260.5万 | 弹幕:1047 | UP主:-小大象-",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2605175,
+      "original_comments": 1047
+    },
+    {
+      "title": "有福同享，粉丝先吃！为了请粉丝吃皇帝蟹，大澳龙，我包下了一个商场！",
+      "url": "https://www.bilibili.com/video/BV19oSEzSEM2",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:214.0万 | 弹幕:523 | UP主:大祥哥来了",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2139860,
+      "original_comments": 523
+    },
+    {
+      "title": "Молчание",
+      "url": "https://www.bilibili.com/video/BV16J1fzYEg1",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:200.3万 | 弹幕:1161 | UP主:没劲做饭",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2002717,
+      "original_comments": 1161
+    },
+    {
+      "title": "《原神》安娜丝塔夏 动画MV -「雪落」",
+      "url": "https://www.bilibili.com/video/BV1QE1ZzLEP7",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:153.0万 | 弹幕:1.0万 | UP主:原神",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1530293,
+      "original_comments": 10395
+    },
+    {
+      "title": "《明日方舟：终末地》2.0全面革新「苍白的终结者」版本PV",
+      "url": "https://www.bilibili.com/video/BV1FZ2MzbE1B",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:149.2万 | 弹幕:1768 | UP主:明日方舟终末地",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1492376,
+      "original_comments": 1768
+    },
+    {
+      "title": "我是王八",
+      "url": "https://www.bilibili.com/video/BV1DP2czHE3V",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:93.7万 | 弹幕:677 | UP主:Z贤者",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 936999,
+      "original_comments": 677
+    },
+    {
+      "title": "今天体验：天天喊你大哥的小弟是你未来的岳父",
+      "url": "https://www.bilibili.com/video/BV11E25zJEsA",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:80.0万 | 弹幕:514 | UP主:赛博司命-",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 799901,
+      "original_comments": 514
+    },
+    {
+      "title": "《明日方舟：终末地》x 电影《流浪地球3》联动前瞻预告",
+      "url": "https://www.bilibili.com/video/BV13v2Mz5EMR",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:74.3万 | 弹幕:902 | UP主:明日方舟终末地",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 742979,
+      "original_comments": 902
+    },
+    {
+      "title": "洛圣都七星大佬完美复刻游戏里的神级操作",
+      "url": "https://www.bilibili.com/video/BV14b2pzyE9z",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:50.9万 | 弹幕:1332 | UP主:争取最后的自由",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 508761,
+      "original_comments": 1332
+    },
+    {
+      "title": "《明日方舟：终末地》× 必胜客「终末地必胜派对」合作宣传PV",
+      "url": "https://www.bilibili.com/video/BV1F92KzWEZ3",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:49.0万 | 弹幕:542 | UP主:明日方舟终末地",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 490227,
+      "original_comments": 542
+    },
+    {
+      "title": "童年国漫大乱斗【年度动画巡礼】",
+      "url": "https://www.bilibili.com/video/BV1Es1fzcEb7",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:47.3万 | 弹幕:1826 | UP主:AI小王子Jay",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 472827,
+      "original_comments": 1826
+    },
+    {
+      "title": "我能做的虽然有限但这个世界上 还有千千万万个我",
+      "url": "https://www.bilibili.com/video/BV1t82Fz1EEY",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:46.1万 | 弹幕:266 | UP主:一条蛆的使命",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 461456,
+      "original_comments": 266
+    },
+    {
+      "title": "影视飓风2026相机颁奖！",
+      "url": "https://www.bilibili.com/video/BV1DG2NzaECJ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:41.2万 | 弹幕:4143 | UP主:影视飓风",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 412249,
+      "original_comments": 4143
+    },
+    {
+      "title": "2026,你会如何描述这一年？",
+      "url": "https://www.bilibili.com/video/BV1cv1ZzeER8",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:37.9万 | 弹幕:1792 | UP主:百万剪辑狮",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 378701,
+      "original_comments": 1792
+    },
+    {
+      "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
+      "url": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:35.7万 | 弹幕:1917 | UP主:六神磊磊",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 357071,
+      "original_comments": 1917
+    },
+    {
+      "title": "暖心小故事..",
+      "url": "https://www.bilibili.com/video/BV1j9UUz3Ed2",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:35.7万 | 弹幕:209 | UP主:鲨鱼酱Oo",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 356912,
+      "original_comments": 209
+    },
+    {
+      "title": "《明日方舟：终末地》「一周年庆典」纪念曲《Symphony》",
+      "url": "https://www.bilibili.com/video/BV1uB2MzGEUJ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:28.0万 | 弹幕:3836 | UP主:明日方舟终末地",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 279717,
+      "original_comments": 3836
+    },
+    {
+      "title": "揭秘童年疯狂小人乱斗!还有隐藏角色和结局?！",
+      "url": "https://www.bilibili.com/video/BV1U62KzAEre",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:23.9万 | 弹幕:263 | UP主:日向源",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 239450,
+      "original_comments": 263
+    },
+    {
+      "title": "《明日方舟：终末地》周年庆典&2.0版本前瞻特别节目回顾",
+      "url": "https://www.bilibili.com/video/BV1Xa2MzjEvH",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:21.7万 | 弹幕:5496 | UP主:明日方舟终末地",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 217001,
+      "original_comments": 5496
+    },
+    {
+      "title": "【大鸣王潮1566】欢迎来新联邦",
+      "url": "https://www.bilibili.com/video/BV1Yq2gzDEjP",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:11.8万 | 弹幕:666 | UP主:寞桀緣才",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 118288,
+      "original_comments": 666
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "007 First Light",
+      "url": "https://store.steampowered.com/app/3768760",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $35",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "url": "https://store.steampowered.com/app/3764200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-43% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4400,
+      "original_comments": 0
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Call of Duty®: Modern Warfare® 4",
+      "url": "https://store.steampowered.com/app/4435490",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-30% | $49",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3100,
+      "original_comments": 0
+    },
+    {
+      "title": "Bodycam",
+      "url": "https://store.steampowered.com/app/2406770",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $25",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Queen's Domain",
+      "url": "https://store.steampowered.com/app/1799840",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $16",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Crimson Desert Enhanced",
+      "url": "https://store.steampowered.com/app/3321460",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $56",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Enshrouded",
+      "url": "https://store.steampowered.com/app/1203620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $32",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1953,
+      "original_comments": 485
+    },
+    {
+      "title": "Check if Claude Desktop's hidden device check ran on your computer",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1082,
+      "original_comments": 361
+    },
+    {
+      "title": "Removing a fraud prevention test from Claude",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 982,
+      "original_comments": 687
+    },
+    {
+      "title": "The Mind of a DeepSeek Engineer",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 807,
+      "original_comments": 385
+    },
+    {
+      "title": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 570,
+      "original_comments": 195
+    },
+    {
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 559,
+      "original_comments": 309
+    },
+    {
+      "title": "What will enter the public domain in 2027?",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 555,
+      "original_comments": 211
+    },
+    {
+      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 440,
+      "original_comments": 236
+    },
+    {
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 378,
+      "original_comments": 139
+    },
+    {
+      "title": "The recovery of the Morris Worm's original source code, after 38 years",
+      "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 324,
+      "original_comments": 64
+    },
+    {
+      "title": "Humane",
+      "url": "https://www.yanirnulman.com/humane",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 307,
+      "original_comments": 116
+    },
+    {
+      "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+      "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 217,
+      "original_comments": 87
+    },
+    {
+      "title": "Those times the US military tried to shoot down the planet Venus",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 194,
+      "original_comments": 45
+    },
+    {
+      "title": "Gratitude in the Time of Private Equity",
+      "url": "https://zeldman.com/2026/12/28/gratitude-in-the-time-of-private-equity/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 173,
+      "original_comments": 75
+    },
+    {
+      "title": "NetBSD: The operating system that refuses to retire",
+      "url": "https://yespress.io/netbsd",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 148,
+      "original_comments": 81
+    },
+    {
+      "title": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "url": "https://github.com/constantterm/gln/tree/main",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 138,
+      "original_comments": 16
+    },
+    {
+      "title": "Taming Reward Seeking in Inkling 2 Small and Mini",
+      "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 104,
+      "original_comments": 14
+    },
+    {
+      "title": "Steam Machine",
+      "url": "https://store.steampowered.com/app/4165910",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1049",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Steam Deck",
+      "url": "https://store.steampowered.com/app/1675200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$399",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 758.72 📈+0.67(+0.09%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 1154,
+      "summary": "今日 758.72 | 📈 +0.67(+0.09%) | 最高 758.9 最低 758.68 | 连涨 2天 | 成交额 ¥17万 | 成交量 1154件 | 📈3169 ➡1780 📉2649"
+    }
+  ]
+}
