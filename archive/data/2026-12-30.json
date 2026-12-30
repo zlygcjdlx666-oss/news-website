@@ -1,0 +1,614 @@
+{
+  "date": "2026-12-30",
+  "commentary": "今天这盘CSGO看得我直乐，指数747.71，跌了1.49%，成交额35万——这数字寒碜得跟大学生月底的饭卡余额似的。涨的2480件，跌的3333件，连涨天数还标个“-1天”，翻译成人话就是：刚涨了一天就跪了。饰品市场这玩意儿，比A股还像赌场，至少A股还有韭菜陪你一起哭。\n\n但真正让我破防的是那条“地图上显示倒闭的希望小学，还有24个学生和一个不靠谱的校长”。121万播放，弹幕才1600条——说明大家都看沉默了。什么叫“不靠谱”？在没人愿意去的地方硬撑着一所学校，这不叫不靠谱，这叫靠谱得让人心疼。对比旁边《原神》EP 164万播放、7500条弹幕的热闹，这24个孩子的声音，确实太轻了。\n\n还有六神磊磊那唐诗宋词大决战，李白苏轼李清照开麦硬刚，186万播放、5800条弹幕。古人要是知道千年后靠“开麦”翻红，估计得感慨：写诗不如直播。\n\n今日金句：这年头，涨一天就跌的叫行情，撑一天算一天的叫良心。",
+  "news": [
+    {
+      "title": "【奥德赛】马特·达蒙又要回家了",
+      "url": "https://www.bilibili.com/video/BV1seU2zjE98",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:241.9万 | 弹幕:1347 | UP主:哔哩哔哩电影",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2418764,
+      "original_comments": 1347
+    },
+    {
+      "title": "舌尖上的中庭【绯铃角魔篇】【AI全民制作人】",
+      "url": "https://www.bilibili.com/video/BV1Xt2PzYEwc",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:190.9万 | 弹幕:1278 | UP主:Xavier_白昼",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1909254,
+      "original_comments": 1278
+    },
+    {
+      "title": "不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚",
+      "url": "https://www.bilibili.com/video/BV1gE1ZzLE8B",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:186.4万 | 弹幕:5823 | UP主:六神磊磊",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1864079,
+      "original_comments": 5823
+    },
+    {
+      "title": "《原神》特别EP -「雪落」MV",
+      "url": "https://www.bilibili.com/video/BV1jH2KzLEki",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:164.9万 | 弹幕:7536 | UP主:原神",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1648813,
+      "original_comments": 7536
+    },
+    {
+      "title": "🔔他予回声StarToU |「PH:X」实机舞台",
+      "url": "https://www.bilibili.com/video/BV18h2PzhEx9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:134.8万 | 弹幕:1170 | UP主:他予回声StarToU",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1348312,
+      "original_comments": 1170
+    },
+    {
+      "title": "地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长",
+      "url": "https://www.bilibili.com/video/BV1AQ2MzYESY",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:121.7万 | 弹幕:1605 | UP主:瞎通不设计了",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1216878,
+      "original_comments": 1605
+    },
+    {
+      "title": "羊村第六季（1）",
+      "url": "https://www.bilibili.com/video/BV1Fr2rzJEni",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:109.1万 | 弹幕:2.5万 | UP主:小潮院长",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1091001,
+      "original_comments": 24925
+    },
+    {
+      "title": "她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】",
+      "url": "https://www.bilibili.com/video/BV1JU2wz3Exb",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:109.0万 | 弹幕:1283 | UP主:卡曼来福",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1090101,
+      "original_comments": 1283
+    },
+    {
+      "title": "【独家】《三体短篇集：平行之境》第3集 弥望塔【12月国创】",
+      "url": "https://www.bilibili.com/video/BV14PSKzBEpX",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:92.2万 | 弹幕:1147 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 921788,
+      "original_comments": 1147
+    },
+    {
+      "title": "还原一场没发生的车祸：智驾看见了，为什么还有可能会撞？",
+      "url": "https://www.bilibili.com/video/BV1sg2kzbErV",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:81.7万 | 弹幕:555 | UP主:老奇好好奇",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 816859,
+      "original_comments": 555
+    },
+    {
+      "title": "网上下的盗版复仇者联盟4",
+      "url": "https://www.bilibili.com/video/BV1Rg2uzJETB",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:81.6万 | 弹幕:425 | UP主:小猪要吃好果子",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 815524,
+      "original_comments": 425
+    },
+    {
+      "title": "在这个小镇上，每个人都必须串康神",
+      "url": "https://www.bilibili.com/video/BV1q22uzRE6V",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:71.1万 | 弹幕:1018 | UP主:银色波奇酱",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 711108,
+      "original_comments": 1018
+    },
+    {
+      "title": "想要你开心",
+      "url": "https://www.bilibili.com/video/BV1Sn2uzkEN9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:62.0万 | 弹幕:469 | UP主:棒棒冰1818",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 620370,
+      "original_comments": 469
+    },
+    {
+      "title": "《绝区零》世界观PV | 旧都重建计划",
+      "url": "https://www.bilibili.com/video/BV14u2kzFEwL",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:60.3万 | 弹幕:2329 | UP主:绝区零",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 602915,
+      "original_comments": 2329
+    },
+    {
+      "title": "细品一下最近的评论区，完全绷不住",
+      "url": "https://www.bilibili.com/video/BV14U2kzYEmc",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:58.3万 | 弹幕:439 | UP主:郭庆梓律师",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 582602,
+      "original_comments": 439
+    },
+    {
+      "title": "根本没有这样的超次元姐妹！！【绝区零×星穹铁道】",
+      "url": "https://www.bilibili.com/video/BV17W2MzQEww",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:53.2万 | 弹幕:164 | UP主:沐鵠",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 531909,
+      "original_comments": 164
+    },
+    {
+      "title": "春晚小品《美队与钢铁侠》-复联5 加长篇",
+      "url": "https://www.bilibili.com/video/BV1E72BzMEK1",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:51.1万 | 弹幕:270 | UP主:鲲局长",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 511171,
+      "original_comments": 270
+    },
+    {
+      "title": "【剧情】终极三国（2009）01【陈德修 / 胡宇威】",
+      "url": "https://www.bilibili.com/video/BV1AokQz5EeJ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:51.0万 | 弹幕:3762 | UP主:迷影社",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 509568,
+      "original_comments": 3762
+    },
+    {
+      "title": "在你首页上躺一会",
+      "url": "https://www.bilibili.com/video/BV1Yw22znEgh",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:42.8万 | 弹幕:2936 | UP主:逗比的雀巢",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 428318,
+      "original_comments": 2936
+    },
+    {
+      "title": "为了不挂科，我把期末复习也搞成了小组作业！",
+      "url": "https://www.bilibili.com/video/BV1Hn2yz8Evs",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:26.5万 | 弹幕:234 | UP主:Daniel_official",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 265305,
+      "original_comments": 234
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $15",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $18",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Resident Evil Requiem",
+      "url": "https://store.steampowered.com/app/3764200",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-43% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4400,
+      "original_comments": 0
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $39",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Raft",
+      "url": "https://store.steampowered.com/app/648800",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-33% | $14",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3400,
+      "original_comments": 0
+    },
+    {
+      "title": "Bodycam",
+      "url": "https://store.steampowered.com/app/2406770",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $25",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Football Manager 27",
+      "url": "https://store.steampowered.com/app/4530370",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $48",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Crimson Desert Enhanced",
+      "url": "https://store.steampowered.com/app/3321460",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $56",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Enshrouded",
+      "url": "https://store.steampowered.com/app/1203620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-20% | $32",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2100,
+      "original_comments": 0
+    },
+    {
+      "title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1722,
+      "original_comments": 859
+    },
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1306,
+      "original_comments": 581
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1049,
+      "original_comments": 458
+    },
+    {
+      "title": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 845,
+      "original_comments": 394
+    },
+    {
+      "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "url": "https://news.ycombinator.com/item?id=51090202",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 809,
+      "original_comments": 536
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 724,
+      "original_comments": 488
+    },
+    {
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 573,
+      "original_comments": 145
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 378,
+      "original_comments": 60
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 371,
+      "original_comments": 248
+    },
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 350,
+      "original_comments": 31
+    },
+    {
+      "title": "1700 rave tapes from 1988-1995 uploaded to Internet Archive",
+      "url": "https://www.reddit.com/r/jungle/comments/1ysho3i/1700_rave_tapes_from_19881995_uploaded_to",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 284,
+      "original_comments": 208
+    },
+    {
+      "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+      "url": "https://pentester.ca/blog/troomi",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 272,
+      "original_comments": 92
+    },
+    {
+      "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 256,
+      "original_comments": 110
+    },
+    {
+      "title": "We have forgotten that privacy is a means, not a goal [video]",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 254,
+      "original_comments": 162
+    },
+    {
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 241,
+      "original_comments": 147
+    },
+    {
+      "title": "String operations are evil",
+      "url": "https://boppreh.com/strings",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 241,
+      "original_comments": 120
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 228,
+      "original_comments": 83
+    },
+    {
+      "title": "A £6 radar motion sensor that detects people through a closed door",
+      "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 192,
+      "original_comments": 47
+    },
+    {
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 152,
+      "original_comments": 51
+    },
+    {
+      "title": "Steam Frame",
+      "url": "https://store.steampowered.com/app/4165890",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$1049",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 747.71 📉-11.34(-1.49%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 4511,
+      "summary": "今日 747.71 | 📉 -11.34(-1.49%) | 最高 747.73 最低 746.48 | 连涨 -1天 | 成交额 ¥35万 | 成交量 4511件 | 📈2480 ➡1785 📉3333"
+    }
+  ]
+}
