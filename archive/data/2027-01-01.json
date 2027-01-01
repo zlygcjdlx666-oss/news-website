@@ -1,0 +1,614 @@
+{
+  "date": "2027-01-01",
+  "commentary": "好家伙，今天这新闻看得我直乐。先说CSGO大盘，727.68，跌了2.07%，连涨三天就熄火，成交额才32万——兄弟，这盘子薄得跟我月底钱包似的，轻轻一碰就碎。炒皮肤的各位，别把游戏当股市，庄家一撤，你连跑都跑不掉。\n\n再看B站，跨年晚会单品刷屏，方锦龙弹琵琶、希林娜依·高唱P5战歌，播放量几百万起跳。这叫啥？叫\"内容为王\"四个字还没死透，只是得靠真本事。反观那个\"咩霸被灰太狼炖了\"的AI整活，196万播放——我懂了，观众要的不是精致，是乐子。\n\n最扎心的是\"年度最讨厌歌曲TOP10\"，112万播放、1.7万弹幕。大家骂得越狠，看得越起劲，这不就是互联网的照妖镜吗？\n\n今日金句：**股票会跌，晚会会散，只有你想看别人挨骂的心，永远坚挺。**",
+  "news": [
+    {
+      "title": "🔔他予回声StarToU |「PH:X」实机舞台",
+      "url": "https://www.bilibili.com/video/BV18h2PzhEx9",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:354.2万 | 弹幕:1840 | UP主:他予回声StarToU",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3541980,
+      "original_comments": 1840
+    },
+    {
+      "title": "在高中元旦联欢会上跳宅舞是什么感觉？",
+      "url": "https://www.bilibili.com/video/BV1ZY2xzBEGa",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:267.1万 | 弹幕:855 | UP主:兔安团",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2671015,
+      "original_comments": 855
+    },
+    {
+      "title": "【4K 60帧】千年乡音指引归途！燕云十六声携手方锦龙、刘迦演绎《归》，一曲琵琶此夜共归家【2026B站跨年晚会单品】",
+      "url": "https://www.bilibili.com/video/BV1mq2mzLEW6",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:203.6万 | 弹幕:1782 | UP主:燕云十六声官方",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2036492,
+      "original_comments": 1782
+    },
+    {
+      "title": "咩霸都被灰太狼炖了，怎么才请两节课的假？【AI整活放映厅】",
+      "url": "https://www.bilibili.com/video/BV1GM2tzeECa",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:196.9万 | 弹幕:260 | UP主:头条号1960765322160",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1968536,
+      "original_comments": 260
+    },
+    {
+      "title": "第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】",
+      "url": "https://www.bilibili.com/video/BV1JpUozeEW2",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:172.4万 | 弹幕:1.8万 | UP主:哔哩哔哩晚会",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1723698,
+      "original_comments": 17803
+    },
+    {
+      "title": "替法老疼的人，是怎么做出来的？设计思路分享",
+      "url": "https://www.bilibili.com/video/BV1Mx2azBEcV",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:134.5万 | 弹幕:544 | UP主:微光丨Glimmer",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1345156,
+      "original_comments": 544
+    },
+    {
+      "title": "【4K 60帧】怪盗团发来预告信！希林娜依·高唱响《女神异闻录5》经典战歌《Life Will Change》【2026B站跨年晚会单品】",
+      "url": "https://www.bilibili.com/video/BV14522zGEaz",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:113.7万 | 弹幕:6166 | UP主:SEGA_ATLUS官方",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1137084,
+      "original_comments": 6166
+    },
+    {
+      "title": "《蓝色星原：旅谣》丁香PV | 艺多当真不压身？",
+      "url": "https://www.bilibili.com/video/BV1mx2CzTELE",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:113.1万 | 弹幕:1192 | UP主:蓝色星原旅谣",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1131449,
+      "original_comments": 1192
+    },
+    {
+      "title": "2026年度最令人讨厌歌曲TOP10！",
+      "url": "https://www.bilibili.com/video/BV1k12szrExA",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:112.4万 | 弹幕:1.7万 | UP主:阿张RayZhang",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1123790,
+      "original_comments": 17245
+    },
+    {
+      "title": "扔飞镖决定旅行目的地，结果扎中无人区深处，走到一半进退两难！",
+      "url": "https://www.bilibili.com/video/BV1DH21zmEmn",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:98.7万 | 弹幕:9082 | UP主:巡游轨迹",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 986834,
+      "original_comments": 9082
+    },
+    {
+      "title": "[大电影]朋友说我的家像后室…",
+      "url": "https://www.bilibili.com/video/BV1m52AzpEZ6",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:98.3万 | 弹幕:1460 | UP主:小影大大是xy",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 982579,
+      "original_comments": 1460
+    },
+    {
+      "title": "普通人生活存档指南",
+      "url": "https://www.bilibili.com/video/BV1ER24zVE2f",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:95.6万 | 弹幕:160 | UP主:波比-新派观察",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 955699,
+      "original_comments": 160
+    },
+    {
+      "title": "替奶蛙唐的人【鬼畜星探】",
+      "url": "https://www.bilibili.com/video/BV1mZ2xzpEih",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:94.5万 | 弹幕:590 | UP主:青时晚",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 945337,
+      "original_comments": 590
+    },
+    {
+      "title": "【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】",
+      "url": "https://www.bilibili.com/video/BV1yn2xzmEbX",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:88.9万 | 弹幕:6392 | UP主:哔哩哔哩国创",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 888997,
+      "original_comments": 6392
+    },
+    {
+      "title": "《真正の信息位》",
+      "url": "https://www.bilibili.com/video/BV1w42tzHE9j",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:71.0万 | 弹幕:734 | UP主:伤心欲茄222",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 709636,
+      "original_comments": 734
+    },
+    {
+      "title": "我有一个超能力，可以身体互换90秒",
+      "url": "https://www.bilibili.com/video/BV1cZ2kz4ErQ",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:58.8万 | 弹幕:262 | UP主:呆毛王喵喵",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 587689,
+      "original_comments": 262
+    },
+    {
+      "title": "新年有喜",
+      "url": "https://www.bilibili.com/video/BV1Nb2aziEtW",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:48.7万 | 弹幕:1070 | UP主:俊俊和朗朗",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 487339,
+      "original_comments": 1070
+    },
+    {
+      "title": "【炎拳/AI动画】耗时一年！藤本树最为精神病的作品动画化！！【年度动画巡礼】",
+      "url": "https://www.bilibili.com/video/BV1rK2szMEeP",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:47.1万 | 弹幕:1906 | UP主:半吊子Bill_",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 470920,
+      "original_comments": 1906
+    },
+    {
+      "title": "下课先别走，耽误大家一分钟～【可灵AI动画百万挑战赛】",
+      "url": "https://www.bilibili.com/video/BV1332tzaELy",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:41.0万 | 弹幕:323 | UP主:麻子蹲",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 410204,
+      "original_comments": 323
+    },
+    {
+      "title": "拷打隐身女鸣人？大战三挡武装色路飞？还得是官方会整活啊！",
+      "url": "https://www.bilibili.com/video/BV12P26zRECp",
+      "source": "B站热门",
+      "score": 5,
+      "summary": "播放:38.9万 | 弹幕:136 | UP主:日向源",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 388988,
+      "original_comments": 136
+    },
+    {
+      "title": "It Takes Two",
+      "url": "https://store.steampowered.com/app/1426210",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-80% | $40",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 8100,
+      "original_comments": 0
+    },
+    {
+      "title": "Overcooked! 2",
+      "url": "https://store.steampowered.com/app/728880",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $24",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Red Dead Redemption 2",
+      "url": "https://store.steampowered.com/app/1174180",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-75% | $70",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7600,
+      "original_comments": 0
+    },
+    {
+      "title": "Sons Of The Forest",
+      "url": "https://store.steampowered.com/app/1326470",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-73% | $29",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7400,
+      "original_comments": 0
+    },
+    {
+      "title": "Cyberpunk 2077",
+      "url": "https://store.steampowered.com/app/1091500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-70% | $89",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 7100,
+      "original_comments": 0
+    },
+    {
+      "title": "Grand Theft Auto V Enhanced",
+      "url": "https://store.steampowered.com/app/3240220",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-50% | $74",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 5100,
+      "original_comments": 0
+    },
+    {
+      "title": "Stardew Valley",
+      "url": "https://store.steampowered.com/app/413150",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $29",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "Split Fiction",
+      "url": "https://store.steampowered.com/app/2001120",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-40% | $119",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 4100,
+      "original_comments": 0
+    },
+    {
+      "title": "Baldur's Gate 3",
+      "url": "https://store.steampowered.com/app/1086940",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $174",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "ELDEN RING",
+      "url": "https://store.steampowered.com/app/1245620",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-35% | $194",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 3600,
+      "original_comments": 0
+    },
+    {
+      "title": "Big Walk",
+      "url": "https://store.steampowered.com/app/1478500",
+      "source": "Steam",
+      "score": 5,
+      "summary": "-25% | $58",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 2600,
+      "original_comments": 0
+    },
+    {
+      "title": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 1150,
+      "original_comments": 799
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 987,
+      "original_comments": 250
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 881,
+      "original_comments": 215
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+      "url": "https://thelastshelf.org/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 881,
+      "original_comments": 192
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 830,
+      "original_comments": 585
+    },
+    {
+      "title": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 439,
+      "original_comments": 89
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 430,
+      "original_comments": 139
+    },
+    {
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "url": "https://news.ycombinator.com/item?id=51145835",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 277,
+      "original_comments": 180
+    },
+    {
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 245,
+      "original_comments": 350
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 237,
+      "original_comments": 79
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 210,
+      "original_comments": 41
+    },
+    {
+      "title": "Open Problems in History",
+      "url": "https://historyproblems.com/about",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 210,
+      "original_comments": 56
+    },
+    {
+      "title": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 197,
+      "original_comments": 90
+    },
+    {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 155,
+      "original_comments": 25
+    },
+    {
+      "title": "Another jaguar spotted in Arizona, raising hope for species in US",
+      "url": "https://apnews.com/article/jaguar-cat-arizona-mexico-habitat-wildlife-e240d2941b9e2d561b449fbe5e732c91",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 143,
+      "original_comments": 64
+    },
+    {
+      "title": "Silicon Valley's Obsession with AI Looks a Lot Like Religion (2024)",
+      "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+      "source": "Hacker News",
+      "score": 5,
+      "summary": "",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 116,
+      "original_comments": 36
+    },
+    {
+      "title": "UNFIT",
+      "url": "https://store.steampowered.com/app/5402540",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$33",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "Stuck On Me",
+      "url": "https://store.steampowered.com/app/5589670",
+      "source": "Steam",
+      "score": 5,
+      "summary": "$19",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "ArcMages",
+      "url": "https://store.steampowered.com/app/5305850",
+      "source": "Steam",
+      "score": 5,
+      "summary": "Steam 热销游戏",
+      "categories": [
+        "其他"
+      ],
+      "original_score": 100,
+      "original_comments": 0
+    },
+    {
+      "title": "🔫 CS:GO 大盘指数 727.68 📉-15.41(-2.07%)",
+      "url": "https://firepulse.com.cn/#/home",
+      "source": "CSGO大盘",
+      "score": 9,
+      "comments": 11842,
+      "summary": "今日 727.68 | 📉 -15.41(-2.07%) | 最高 727.68 最低 727.4 | 连涨 -3天 | 成交额 ¥32万 | 成交量 11842件 | 📈2400 ➡1788 📉3410"
+    }
+  ]
+}
